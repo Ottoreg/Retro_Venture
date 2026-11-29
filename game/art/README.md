@@ -70,7 +70,9 @@ barre de vie se place juste au-dessus du sprite (`Sprites.height`).
 
 Produits le 29/11/2026 par `python3 docs/design/interieurs/produire.py` à partir des zip PixelLab de l'auteur
 (`assets/tilesets.zip`, `assets/<pièce>-room-pack.zip`) :
-- `sol/herbe_<palette>.png` : 16 tuiles de 64 × 40 (losange de 64 × 32 centré) ; `MapView._draw_ground` tire une
+- `sol/herbe_<palette>.png` : tuiles de 64 × 40 (losange de 64 × 32 centré), seulement celles proches de la teinte de
+  leur planche (`SEUIL`, pas de damier), bord adouci pour Sylvebrume (`BORDS_ADOUCIS`) ; les plus foncées de Crasse-Roc
+  sont gardées à part dans `sol/boue_crasse_roc.png` pour de futures zones boueuses (pas encore dessinées) ; `MapView._draw_ground` tire une
   tuile par case (palette vide = `brumerive`), sur le fond uni gardé pour les demi-cases du bord et les palettes sans
   planche (Cendre). Les taches SVG ne sont plus semées sur ces cartes, les touffes, fleurs et cailloux restent.
 - `interieurs/<maison>/` : la pièce sans meubles (`piece.png`) et les meubles détourés, décrits dans le fragment

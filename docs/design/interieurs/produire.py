@@ -1,16 +1,19 @@
 """Intérieurs des maisons et herbe des zones en pixel art (zip PixelLab de l'auteur dans assets/, 29/11/2026).
 Depuis la racine du dépôt : python3 docs/design/interieurs/produire.py
-- herbe : 16 tuiles par palette → game/art/sol/herbe_<palette>.png (bande de 16 cases de 64 × HAUT, losange centré) ;
+- herbe : tuiles proches de la teinte de leur planche → game/art/sol/herbe_<palette>.png (bande de cases de 64 × HAUT,
+  losange centré), les plus foncées de Crasse-Roc → boue_crasse_roc.png (réserve pour des zones boueuses) ;
 - maisons : une pièce par race → game/art/interieurs/<maison>/ (pièce sans meubles + meubles détourés),
   fragment art/manifestes/interieurs.json (position de l'image, meubles par case) et plan de la carte refait à la
   forme de la pièce (coffre, lit, enclume, porte, départ). À relancer après forge/produire.py ou
   sous_zones/produire_sous_zone.py, qui recopient l'ancien plan des maisons."""
 import io, json, os, re, runpy, zipfile
-from PIL import Image, ImageChops
+from PIL import Image, ImageChops, ImageFilter, ImageStat
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.join(ICI, "..", "..", "..")
 JEU, ASSETS = os.path.join(RACINE, "game"), os.path.join(RACINE, "assets")
+SEUIL = 20  # écart de teinte (somme R + V + B) au-delà duquel une tuile d'herbe tranche sur sa planche
+BORDS_ADOUCIS = {"sylvebrume"}  # planches au liseré sombre trop marqué (demande de l'auteur du 29/11/2026)
 HAUT = 40  # hauteur d'une tuile d'herbe dans la bande (losange de 32 px et son épaisseur)
 HERBES = {"8db5": "brumerive", "93a8": "hautepierre", "7c84": "cendree", "6e7": "crasse_roc", "7fb8": "sylvebrume",
           "5a": "forges", "e8ee": "celeste"}  # début de la couleur dans le nom du fichier → palette
@@ -32,18 +35,47 @@ def ecrire_json(chemin, donnees):
         f.write("\n")
 
 
+def adoucir(tuile, largeur=3):
+    """Bord du losange repeint avec l'herbe un peu plus au centre : plus de liseré sombre entre les cases."""
+    tuile, cx, cy = tuile.copy(), tuile.width / 2, tuile.height / 2
+    interieur = tuile.split()[3].point(lambda v: 255 * (v > 0)).filter(ImageFilter.MinFilter(2 * largeur + 1))
+    for y in range(tuile.height):
+        for x in range(tuile.width):
+            if tuile.getpixel((x, y))[3] and not interieur.getpixel((x, y)):
+                dx, dy = cx - x, (cy - y) * 2  # vers le centre, à l'échelle du losange 2:1
+                n = max(abs(dx), abs(dy), 1)
+                for pas in range(largeur + 1, 4 * largeur):
+                    sx, sy = int(x + dx / n * pas), int(y + dy / n * pas / 2)
+                    if 0 <= sx < tuile.width and 0 <= sy < tuile.height and interieur.getpixel((sx, sy)):
+                        tuile.putpixel((x, y), tuile.getpixel((sx, sy))[:3] + (tuile.getpixel((x, y))[3],))
+                        break
+    return tuile
+
+
 # --- Herbe ----------------------------------------------------------------------------------------------
 with zipfile.ZipFile(os.path.join(ASSETS, "tilesets.zip")) as z:
     for nom in z.namelist():
         cle = next((k for k in HERBES if re.search(r"_%s[0-9a-f]*(_|\.png)" % k, nom)), None)
         if cle is None:
             continue
-        planche, bande = Image.open(io.BytesIO(z.read(nom))).convert("RGBA"), Image.new("RGBA", (64 * 16, HAUT))
-        for i in range(16):  # 4 × 4 cases de 65 px
-            tuile = planche.crop((65 * (i % 4), 65 * (i // 4), 65 * (i % 4) + 64, 65 * (i // 4) + 65))
-            tuile = tuile.crop(tuile.getbbox())
-            bande.alpha_composite(tuile, (64 * i, (HAUT - tuile.height) // 2))
-        bande.save(os.path.join(JEU, "art", "sol", f"herbe_{HERBES[cle]}.png"))
+        planche = Image.open(io.BytesIO(z.read(nom))).convert("RGBA")
+        tuiles = [planche.crop((65 * (i % 4), 65 * (i // 4), 65 * (i % 4) + 64, 65 * (i // 4) + 65)) for i in range(16)]  # 4 × 4 cases
+        teintes = [ImageStat.Stat(t.convert("RGB"), mask=t.split()[3]).mean for t in tuiles]
+        mediane = [sorted(c)[8] for c in zip(*teintes)]
+        ecart = [sum(abs(a - b) for a, b in zip(t, mediane)) for t in teintes]
+        # Seulement les tuiles proches de la teinte de la planche (pas de damier) ; les plus foncées de Crasse-Roc
+        # mises de côté pour des zones boueuses (art/sol/boue_crasse_roc.png, pas encore dessinées sur les cartes).
+        lots = {f"herbe_{HERBES[cle]}": [t for t, e in zip(tuiles, ecart) if e <= SEUIL]}
+        if HERBES[cle] == "crasse_roc":
+            lots["boue_crasse_roc"] = [t for t, e, m in zip(tuiles, ecart, teintes) if e > SEUIL and sum(m) < sum(mediane)]
+        for fichier, garde in lots.items():
+            bande = Image.new("RGBA", (64 * len(garde), HAUT))
+            for i, tuile in enumerate(garde):
+                tuile = tuile.crop(tuile.getbbox())
+                tuile = adoucir(tuile) if HERBES[cle] in BORDS_ADOUCIS else tuile
+                bande.alpha_composite(tuile, (64 * i, (HAUT - tuile.height) // 2))
+            bande.save(os.path.join(JEU, "art", "sol", f"{fichier}.png"))
+            print(fichier, len(garde), "tuiles")
 
 
 # --- Maisons --------------------------------------------------------------------------------------------

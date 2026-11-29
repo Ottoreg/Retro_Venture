@@ -2535,12 +2535,12 @@ func _draw_ground(map: GameMap) -> void:
 		return
 	# Un fond uni (herbe ou plancher) : pas de liseré entre les cases.
 	draw_rect(map.screen_rect(), Art.color("bois") if indoor else Art.color("herbe"))
-	# Herbe en pixel art (16 tuiles par palette, art/sol/herbe_<palette>.png), tirée par case.
+	# Herbe en pixel art (tuiles de 64 px de large, art/sol/herbe_<palette>.png), tirée par case.
 	var grass := Art.png("sol/herbe_%s.png" % (map.palette if map.palette != "" else "brumerive")) if not indoor else null
 	if grass != null:
 		var tile := Vector2(64, grass.get_height())
 		for cell: Vector2i in map.cells():
-			draw_texture_rect_region(grass, Rect2(IsoGrid.cell_to_screen(cell) - tile / 2, tile), Rect2(Vector2(posmod((cell.x * 73856093) ^ (cell.y * 19349663), 16) * 64, 0), tile))
+			draw_texture_rect_region(grass, Rect2(IsoGrid.cell_to_screen(cell) - tile / 2, tile), Rect2(Vector2(posmod((cell.x * 73856093) ^ (cell.y * 19349663), grass.get_width() / 64) * 64, 0), tile))
 	for polygon in _border_polygons:
 		draw_colored_polygon(polygon, Color("2b2118") if indoor else Color(0, 0, 0, 0.12))
 	var water: Array[Vector2i] = []
