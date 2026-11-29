@@ -52,6 +52,13 @@ static func _merge_fragment(target: Dictionary, fragment: Variant, path: String)
 				target[section][key] = entries[key]
 
 
+## Image PNG de `res://art` (pixel art : herbe, intérieurs), `null` si absente ; chargée une fois.
+static func png(path: String) -> Texture2D:
+	if not _textures.has(path):
+		_textures[path] = load(ROOT.path_join(path)) if ResourceLoader.exists(ROOT.path_join(path)) else null
+	return _textures[path]
+
+
 static func has_image(image_name: String) -> bool:
 	return manifest()["images"].has(image_name)
 

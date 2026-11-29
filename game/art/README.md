@@ -66,6 +66,20 @@ ventre de braise du Loup cendreux) ne s'appliquent pas aux planches. L'élite d'
 art fait 1,2 fois l'`echelle` de sa famille (vérifié par `tests/data/test_art.gd`) ; en combat, la
 barre de vie se place juste au-dessus du sprite (`Sprites.height`).
 
+## Herbe et intérieurs en pixel art (`sol/`, `interieurs/`)
+
+Produits le 29/11/2026 par `python3 docs/design/interieurs/produire.py` à partir des zip PixelLab de l'auteur
+(`assets/tilesets.zip`, `assets/<pièce>-room-pack.zip`) :
+- `sol/herbe_<palette>.png` : 16 tuiles de 64 × 40 (losange de 64 × 32 centré) ; `MapView._draw_ground` tire une
+  tuile par case (palette vide = `brumerive`), sur le fond uni gardé pour les demi-cases du bord et les palettes sans
+  planche (Cendre). Les taches SVG ne sont plus semées sur ces cartes, les touffes, fleurs et cailloux restent.
+- `interieurs/<maison>/` : la pièce sans meubles (`piece.png`) et les meubles détourés, décrits dans le fragment
+  `manifestes/interieurs.json` (section `interieurs`, par id de carte : `image` et `coin` en pixels par rapport au
+  centre de la case (0, 0), `meubles` par case « x,y »). Le plan de chaque maison est refait à la forme de la pièce
+  (7 × 6 cases) : coffre et lit du jeu sur ceux de la pièce, autres meubles en murs `M`, enclume au fond, porte dans
+  l'ouverture du muret de devant. `Art.png` charge ces images. À relancer après `forge/produire.py` ou
+  `sous_zones/produire_sous_zone.py`, qui recopient l'ancien plan des maisons.
+
 ## Conventions de dessin
 
 - 1 unité SVG = 1 pixel à l'écran (le jeu rend les SVG en 2× puis les réduit).

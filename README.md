@@ -41,7 +41,7 @@ a été ajouté depuis, avant de retravailler le fond des mécaniques, des class
 - **Quêtes** : tutoriels, actes I et II, quêtes secondaires, journal et suivi avec repères sur la carte.
 - **Multijoueur (prototype)** : serveur Godot qui fait autorité, comptes Supabase, groupes et combats de
   groupe, spectateurs, chat par canaux, amis et ignorés, signalement, échange entre joueurs (jalons M0 à M4).
-- **Graphismes** : sprites en pixel art pour les neuf races (avec les 4 variantes de l'Arkhé et 2 du Mycélien) et quelques monstres (loup, rat, morille).
+- **Graphismes** : sprites en pixel art pour les neuf races (avec les 4 variantes de l'Arkhé et 2 du Mycélien) et quelques monstres (loup, rat, morille) ; herbe en tuiles pour 7 des 8 palettes de zone et intérieur dessiné pour les 9 maisons de race.
 
 **Sur `dev`** : tacle et fuite, esquive des retraits de PA / PM, épines, réduction de dégâts fixe, dégâts
 spectraux et dommages de mêlée (statistiques et lignes de forge) ; infusion d'essences et infusion miroir à

@@ -2528,8 +2528,19 @@ func _draw_cells(cells: Array, color: Color) -> void:
 
 func _draw_ground(map: GameMap) -> void:
 	var indoor := map.floor_kind == "parquet"
+	var room: Dictionary = Art.manifest().get("interieurs", {}).get(map.id, {})
+	if not room.is_empty():  # Intérieur en pixel art : la pièce entière, ses meubles posés par `_draw_obstacle`.
+		draw_rect(map.screen_rect(), Color("1a140f"))
+		draw_texture(Art.png(room["image"]), Vector2(room["coin"][0], room["coin"][1]))
+		return
 	# Un fond uni (herbe ou plancher) : pas de liseré entre les cases.
 	draw_rect(map.screen_rect(), Art.color("bois") if indoor else Art.color("herbe"))
+	# Herbe en pixel art (16 tuiles par palette, art/sol/herbe_<palette>.png), tirée par case.
+	var grass := Art.png("sol/herbe_%s.png" % (map.palette if map.palette != "" else "brumerive")) if not indoor else null
+	if grass != null:
+		var tile := Vector2(64, grass.get_height())
+		for cell: Vector2i in map.cells():
+			draw_texture_rect_region(grass, Rect2(IsoGrid.cell_to_screen(cell) - tile / 2, tile), Rect2(Vector2(posmod((cell.x * 73856093) ^ (cell.y * 19349663), 16) * 64, 0), tile))
 	for polygon in _border_polygons:
 		draw_colored_polygon(polygon, Color("2b2118") if indoor else Color(0, 0, 0, 0.12))
 	var water: Array[Vector2i] = []
@@ -2545,7 +2556,7 @@ func _draw_ground(map: GameMap) -> void:
 			var pick := posmod(cell.x * 31 + cell.y * 17, 23)
 			var offset := Vector2(posmod(cell.x * 13 + cell.y * 7, 21) - 10, posmod(cell.x * 5 + cell.y * 11, 9) - 4)
 			var spot := IsoGrid.cell_to_screen(cell) + offset
-			if pick < 5:
+			if pick < 5 and grass == null:
 				Art.draw(self, "tache_claire" if pick % 2 == 0 else "tache_sombre", spot)
 			elif pick < 9 and not map.ground.has(cell):
 				Art.draw(self, Art.substitute("touffes"), spot)
@@ -2577,6 +2588,11 @@ func _draw_obstacle(cell: Vector2i, kind: String) -> void:
 		return
 	if _map.resource_nodes.has(cell):
 		_draw_resource(cell, base)
+		return
+	var room: Dictionary = Art.manifest().get("interieurs", {}).get(_map.id, {})
+	if not room.is_empty() and kind in ["mur", "coffre", "lit"]:  # Murs dans l'image de la pièce ; meubles détourés.
+		for piece: Dictionary in room["meubles"].get("%d,%d" % [cell.x, cell.y], []):
+			draw_texture(Art.png(piece["image"]), Vector2(piece["coin"][0], piece["coin"][1]))
 		return
 	if kind == "mur" and _map.floor_kind == "parquet":
 		# Dans une maison, les murs du devant sont bas, pour voir l'intérieur.

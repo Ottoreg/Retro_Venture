@@ -7,14 +7,20 @@
     "sylvebrume_0_-1"
   ],
   "plan": [
-    "MMMMMMMMMMM",
-    " M$..&...=M",
-    "M.........M",
-    " M........M",
-    "M.........M",
-    " M...@....M",
-    "M.........M",
-    " M........M",
-    "MMMMM+MMMMM"
+    "MMMMMMMMMM",
+    " MMMMMMMMM",
+    "MMMM..MMMM",
+    " MMM...MMM",
+    "MMM...MMMM",
+    " MM....&MM",
+    "MM.M....MM",
+    " MM.@...$M",
+    "MMM+....MM",
+    " MMM....MM",
+    "MMMM..=MMM",
+    " MMMM..MMM",
+    "MMMMM.MMMM",
+    " MMMMMMMMM",
+    "MMMMMMMMMM"
   ]
 }

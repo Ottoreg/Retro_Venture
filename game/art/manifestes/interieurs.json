@@ -1,0 +1,571 @@
+{
+  "interieurs": {
+    "maison_joueur": {
+      "image": "interieurs/maison_joueur/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "6,-4": [
+          {
+            "image": "interieurs/maison_joueur/01-cooking-cauldron-on-spit.png",
+            "coin": [
+              282,
+              -18
+            ]
+          }
+        ],
+        "7,-3": [
+          {
+            "image": "interieurs/maison_joueur/02-stone-fire-pit.png",
+            "coin": [
+              267,
+              14
+            ]
+          }
+        ],
+        "9,-4": [
+          {
+            "image": "interieurs/maison_joueur/03-weapon-rack-with-two-swords.png",
+            "coin": [
+              396,
+              14
+            ]
+          }
+        ],
+        "7,0": [
+          {
+            "image": "interieurs/maison_joueur/04-bed-with-red-blanket-and-pillow.png",
+            "coin": [
+              145,
+              49
+            ]
+          }
+        ],
+        "12,-4": [
+          {
+            "image": "interieurs/maison_joueur/05-treasure-chest.png",
+            "coin": [
+              470,
+              82
+            ]
+          }
+        ],
+        "9,0": [
+          {
+            "image": "interieurs/maison_joueur/06-round-table-with-jug-and-bread.png",
+            "coin": [
+              263,
+              91
+            ]
+          }
+        ],
+        "10,0": [
+          {
+            "image": "interieurs/maison_joueur/07-wooden-stool.png",
+            "coin": [
+              306,
+              136
+            ]
+          }
+        ],
+        "12,1": [
+          {
+            "image": "interieurs/maison_joueur/08-wooden-barrel.png",
+            "coin": [
+              335,
+              156
+            ]
+          }
+        ]
+      }
+    },
+    "maison_crasse_roc": {
+      "image": "interieurs/maison_crasse_roc/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "8,-4": [
+          {
+            "image": "interieurs/maison_crasse_roc/01-treasure-chest.png",
+            "coin": [
+              335,
+              23
+            ]
+          }
+        ],
+        "7,-2": [
+          {
+            "image": "interieurs/maison_crasse_roc/02-burlap-sack-pile.png",
+            "coin": [
+              238,
+              20
+            ]
+          }
+        ],
+        "11,-4": [
+          {
+            "image": "interieurs/maison_crasse_roc/03-rock-pile.png",
+            "coin": [
+              417,
+              71
+            ]
+          }
+        ],
+        "7,0": [
+          {
+            "image": "interieurs/maison_crasse_roc/04-lantern-on-wooden-post.png",
+            "coin": [
+              149,
+              58
+            ]
+          }
+        ],
+        "12,-1": [
+          {
+            "image": "interieurs/maison_crasse_roc/05-a-frame-wooden-sign.png",
+            "coin": [
+              364,
+              122
+            ]
+          }
+        ]
+      }
+    },
+    "maison_sylvebrume": {
+      "image": "interieurs/maison_sylvebrume/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "6,-4": [
+          {
+            "image": "interieurs/maison_sylvebrume/01-lectern-with-open-book.png",
+            "coin": [
+              284,
+              -24
+            ]
+          }
+        ],
+        "7,0": [
+          {
+            "image": "interieurs/maison_sylvebrume/02-harp.png",
+            "coin": [
+              180,
+              34
+            ]
+          }
+        ],
+        "12,-2": [
+          {
+            "image": "interieurs/maison_sylvebrume/03-canopy-bed-with-curtains.png",
+            "coin": [
+              392,
+              2
+            ]
+          }
+        ],
+        "11,-2": [
+          {
+            "image": "interieurs/maison_sylvebrume/04-treasure-chest.png",
+            "coin": [
+              377,
+              105
+            ]
+          }
+        ],
+        "12,1": [
+          {
+            "image": "interieurs/maison_sylvebrume/05-potted-fern.png",
+            "coin": [
+              285,
+              139
+            ]
+          }
+        ]
+      }
+    },
+    "maison_barbe_fendue": {
+      "image": "interieurs/maison_barbe_fendue/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "6,-4": [
+          {
+            "image": "interieurs/maison_barbe_fendue/01-treasure-chest.png",
+            "coin": [
+              296,
+              -5
+            ]
+          }
+        ],
+        "9,-4": [
+          {
+            "image": "interieurs/maison_barbe_fendue/02-pickaxes.png",
+            "coin": [
+              401,
+              14
+            ]
+          }
+        ],
+        "6,1": [
+          {
+            "image": "interieurs/maison_barbe_fendue/03-bed.png",
+            "coin": [
+              138,
+              34
+            ]
+          }
+        ],
+        "7,0": [
+          {
+            "image": "interieurs/maison_barbe_fendue/04-stone-table-with-lit-lamp-book-and-abacus.png",
+            "coin": [
+              186,
+              40
+            ]
+          }
+        ],
+        "12,-3": [
+          {
+            "image": "interieurs/maison_barbe_fendue/05-minecart-full-of-rocks.png",
+            "coin": [
+              435,
+              78
+            ]
+          }
+        ],
+        "12,1": [
+          {
+            "image": "interieurs/maison_barbe_fendue/06-barrel.png",
+            "coin": [
+              336,
+              154
+            ]
+          }
+        ]
+      }
+    },
+    "maison_bois_farceur": {
+      "image": "interieurs/maison_bois_farceur/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "7,-4": [
+          {
+            "image": "interieurs/maison_bois_farceur/01-notice-board-on-stand.png",
+            "coin": [
+              291,
+              -17
+            ]
+          }
+        ],
+        "9,-4": [
+          {
+            "image": "interieurs/maison_bois_farceur/02-hollow-log-with-roots.png",
+            "coin": [
+              410,
+              -10
+            ]
+          }
+        ],
+        "11,-4": [
+          {
+            "image": "interieurs/maison_bois_farceur/03-large-red-mushroom-house.png",
+            "coin": [
+              484,
+              38
+            ]
+          }
+        ],
+        "6,-1": [
+          {
+            "image": "interieurs/maison_bois_farceur/04-small-red-mushroom-stool-left.png",
+            "coin": [
+              219,
+              75
+            ]
+          }
+        ],
+        "6,1": [
+          {
+            "image": "interieurs/maison_bois_farceur/05-mushroom-stool-with-brown-cap-chest.png",
+            "coin": [
+              137,
+              68
+            ]
+          }
+        ],
+        "7,0": [
+          {
+            "image": "interieurs/maison_bois_farceur/06-tree-stump.png",
+            "coin": [
+              233,
+              31
+            ]
+          }
+        ],
+        "8,-1": [
+          {
+            "image": "interieurs/maison_bois_farceur/07-small-red-mushroom-stool-right.png",
+            "coin": [
+              290,
+              100
+            ]
+          }
+        ],
+        "12,-3": [
+          {
+            "image": "interieurs/maison_bois_farceur/08-quilted-bed.png",
+            "coin": [
+              408,
+              61
+            ]
+          }
+        ],
+        "12,1": [
+          {
+            "image": "interieurs/maison_bois_farceur/09-pale-mushroom-cluster.png",
+            "coin": [
+              333,
+              159
+            ]
+          }
+        ]
+      }
+    },
+    "maison_braillards": {
+      "image": "interieurs/maison_braillards/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "6,-4": [
+          {
+            "image": "interieurs/maison_braillards/01-drum-on-stand.png",
+            "coin": [
+              289,
+              -21
+            ]
+          }
+        ],
+        "8,-4": [
+          {
+            "image": "interieurs/maison_braillards/02-horn-on-stand.png",
+            "coin": [
+              331,
+              9
+            ]
+          }
+        ],
+        "12,-4": [
+          {
+            "image": "interieurs/maison_braillards/03-coal-cauldron-on-stand.png",
+            "coin": [
+              467,
+              87
+            ]
+          }
+        ],
+        "7,1": [
+          {
+            "image": "interieurs/maison_braillards/04-bed-with-bearskin.png",
+            "coin": [
+              141,
+              57
+            ]
+          }
+        ],
+        "12,-1": [
+          {
+            "image": "interieurs/maison_braillards/05-treasure-chest.png",
+            "coin": [
+              336,
+              95
+            ]
+          }
+        ]
+      }
+    },
+    "maison_hauts_perches": {
+      "image": "interieurs/maison_hauts_perches/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "7,-3": [
+          {
+            "image": "interieurs/maison_hauts_perches/01-treasure-chest.png",
+            "coin": [
+              254,
+              -23
+            ]
+          }
+        ],
+        "6,-1": [
+          {
+            "image": "interieurs/maison_hauts_perches/02-shepherd-s-crook.png",
+            "coin": [
+              187,
+              -59
+            ]
+          }
+        ],
+        "6,1": [
+          {
+            "image": "interieurs/maison_hauts_perches/03-wicker-basket-of-wool.png",
+            "coin": [
+              142,
+              74
+            ]
+          }
+        ],
+        "9,-1": [
+          {
+            "image": "interieurs/maison_hauts_perches/04-wooden-chair.png",
+            "coin": [
+              315,
+              85
+            ]
+          }
+        ],
+        "12,-3": [
+          {
+            "image": "interieurs/maison_hauts_perches/05-bed-with-bedding.png",
+            "coin": [
+              412,
+              53
+            ]
+          }
+        ]
+      }
+    },
+    "maison_ossuaire": {
+      "image": "interieurs/maison_ossuaire/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "7,-1": [
+          {
+            "image": "interieurs/maison_ossuaire/01-open-stone-sarcophagus-with-bedding.png",
+            "coin": [
+              195,
+              14
+            ]
+          }
+        ],
+        "8,-2": [
+          {
+            "image": "interieurs/maison_ossuaire/02-cracked-stone-sarcophagus-lid.png",
+            "coin": [
+              255,
+              36
+            ]
+          }
+        ],
+        "6,1": [
+          {
+            "image": "interieurs/maison_ossuaire/03-armor-stand-with-helmet-and-breastplate.png",
+            "coin": [
+              141,
+              23
+            ]
+          }
+        ],
+        "10,-3": [
+          {
+            "image": "interieurs/maison_ossuaire/04-purple-topped-stone-sarcophagus.png",
+            "coin": [
+              376,
+              38
+            ]
+          }
+        ],
+        "12,0": [
+          {
+            "image": "interieurs/maison_ossuaire/05-purple-candelabra.png",
+            "coin": [
+              376,
+              115
+            ]
+          }
+        ],
+        "11,1": [
+          {
+            "image": "interieurs/maison_ossuaire/06-stone-table-with-urn-and-skulls.png",
+            "coin": [
+              277,
+              128
+            ]
+          }
+        ]
+      }
+    },
+    "maison_sources": {
+      "image": "interieurs/maison_sources/piece.png",
+      "coin": [
+        92,
+        -100
+      ],
+      "meubles": {
+        "6,-4": [
+          {
+            "image": "interieurs/maison_sources/01-purple-crystal-on-stone-pedestal.png",
+            "coin": [
+              297,
+              -31
+            ]
+          }
+        ],
+        "9,-4": [
+          {
+            "image": "interieurs/maison_sources/02-ice-covered-stone-altar-with-bowl.png",
+            "coin": [
+              371,
+              26
+            ]
+          }
+        ],
+        "7,0": [
+          {
+            "image": "interieurs/maison_sources/03-runed-stone-well-with-water-basin.png",
+            "coin": [
+              164,
+              63
+            ]
+          }
+        ],
+        "12,-4": [
+          {
+            "image": "interieurs/maison_sources/04-ice-chest.png",
+            "coin": [
+              465,
+              81
+            ]
+          }
+        ],
+        "12,-1": [
+          {
+            "image": "interieurs/maison_sources/05-snow-covered-stone-slab.png",
+            "coin": [
+              341,
+              122
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -371,6 +371,10 @@ Dernière session (retours de la passe de l'auteur) :
   un peu de bois et de minerai) ; Courses d'Ampas (`grandesplaines_-1_0`) : 4 bandes de course et 2 enclos entre barrières (caractère `|`, obstacle `barriere`, `art/decor/barriere.svgt`) ; `docs/design/grandes_plaines/plaines.py`. **Ampas** (lot 1 de `docs/design/elevage/etapes.md`, 24/11/2026) : 8 ampas `ampa_<couleur>` et élites `grand_ampa_<couleur>`, sorts `ampa_*`, plumes `plume_d_ampa_<couleur>`, pixel art `assets/ampa/` → planche `art/sprites/ampa.png` recoloriée par robe en `ampa_<couleur>.png` par `ampas.py` (ancien dessin `art/monstre/ampa.svgt` gardé en secours ; fragment `art/manifestes/ampas.json`), groupes sur les 15 cartes (`docs/design/grandes_plaines/ampas.py`, relancé par `plaines.py`) ; valeurs provisoires. **Lot 2** (24/11/2026) : métier `eleveur` (artisanat, compétences propres `Profession.SKILLS["eleveur"]` via `Profession.skill_set`), Maître Plumard (marchand) aux Courses d'Ampas, objet `licol`. **Lot 3** (25/11/2026) : sort `apprivoiser` donné par le licol (`Combat.TAME_*`, `tame_blocker`, `tame_chance`, `_tame`),
   champ `monture` des ampas, `Fighter.tamed` (sans butin), objet `monture_sauvage` (champ `monture` de l'entrée, `Inventory.add`), `World._receive_mount`,
   événement `apprivoisement`, protocole v27 ; lots 4 à 7 (enclos, monture) à faire.
+- **Herbe et intérieurs en pixel art** (29/11/2026, zip PixelLab de l'auteur dans `assets/`) : herbe tirée par case
+  (`art/sol/herbe_<palette>.png`, Cendre manque), 9 maisons de race dessinées d'une image (`art/manifestes/interieurs.json`,
+  plans refaits à 7 × 6 cases) ; script `docs/design/interieurs/produire.py`, à relancer après tout script qui recopie les
+  plans des maisons ; `game/art/README.md`.
 - **Tailles des groupes** (25/11/2026, demande de l'auteur, GDD § 6) : hors donjons, chaque carte à monstres a un petit
   (1 à 2), un moyen (3 à 4) et un grand groupe (5 à 6), `GameMap.MAX_GROUP_SIZE` 6 ; `docs/design/groupes/tailles.py`
   (à relancer après tout script qui produit des cartes ; `test_petit_moyen_et_grand_groupe_par_carte`).

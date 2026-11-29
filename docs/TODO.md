@@ -653,7 +653,9 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
   entrée des galeries, pavillon elfe, Pierre de Passage, fougères et champignons
 - [x] Personnages réduits à 80 % (taille validée)
 - [ ] **(MVP)** *(alpha 2)* Tileset : intérieurs, clôtures, ponts, murets (Brumerive et Hautepierre
-  sont dessinées, avec les décors de la ville)
+  sont dessinées, avec les décors de la ville) ; **intérieurs des 9 maisons de race et herbe de 7 palettes en pixel
+  art faits le 29/11/2026** (`docs/design/interieurs/produire.py`) ; restent l'herbe de la palette Cendre, les autres
+  sols de `assets/sols/PROMPTS.md` (détails, chemin, eau, récolte, combat) et les extérieurs des maisons
 - [ ] **(MVP)** *(alpha 2)* Sprites des 3 races × 2 sexes (repos, marche, attaque, sort, dégât, mort,
   récolte) (fait : humain, elfe, gobelin, repos / marche / attaque ; reste : femmes, dégât, mort,
   récolte)
