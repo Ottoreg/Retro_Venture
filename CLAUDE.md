@@ -372,7 +372,7 @@ Dernière session (retours de la passe de l'auteur) :
   champ `monture` des ampas, `Fighter.tamed` (sans butin), objet `monture_sauvage` (champ `monture` de l'entrée, `Inventory.add`), `World._receive_mount`,
   événement `apprivoisement`, protocole v27 ; lots 4 à 7 (enclos, monture) à faire.
 - **Herbe et intérieurs en pixel art** (29/11/2026, zip PixelLab de l'auteur dans `assets/`) : herbe tirée par case
-  (`art/sol/herbe_<palette>.png`, Cendre manque), 9 maisons de race dessinées d'une image (`art/manifestes/interieurs.json`,
+  (`art/sol/herbe_<palette>.png`, Cendre manque) et chemins en terre battue recolorée (`chemin_<palette>.png`), 9 maisons de race dessinées d'une image (`art/manifestes/interieurs.json`,
   plans refaits à 7 × 6 cases) ; script `docs/design/interieurs/produire.py`, à relancer après tout script qui recopie les
   plans des maisons ; `game/art/README.md`.
 - **Tailles des groupes** (25/11/2026, demande de l'auteur, GDD § 6) : hors donjons, chaque carte à monstres a un petit

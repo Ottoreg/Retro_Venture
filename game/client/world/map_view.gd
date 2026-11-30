@@ -2568,8 +2568,13 @@ func _draw_ground(map: GameMap) -> void:
 	# Chemins et eau : d'abord les bords, puis l'intérieur (les bords ne restent qu'au contour).
 	for cell: Vector2i in map.ground:
 		Art.draw(self, "chemin_bord", IsoGrid.cell_to_screen(cell))
-	for cell: Vector2i in map.ground:
-		Art.draw(self, "chemin", IsoGrid.cell_to_screen(cell))
+	var path := Art.png("sol/chemin_%s.png" % (map.palette if map.palette != "" else "brumerive")) if grass != null else null
+	for cell: Vector2i in map.ground:  # Terre battue en pixel art là où l'herbe l'est aussi, sinon le dessin uni.
+		if path == null:
+			Art.draw(self, "chemin", IsoGrid.cell_to_screen(cell))
+		else:
+			var tile := Vector2(64, path.get_height())
+			draw_texture_rect_region(path, Rect2(IsoGrid.cell_to_screen(cell) - tile / 2, tile), Rect2(Vector2(posmod((cell.x * 19349663) ^ (cell.y * 83492791), path.get_width() / 64) * 64, 0), tile))
 	for cell in water:
 		Art.draw(self, "eau_rive", IsoGrid.cell_to_screen(cell))
 	for cell in water:

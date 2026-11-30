@@ -2,6 +2,7 @@
 Depuis la racine du dépôt : python3 docs/design/interieurs/produire.py
 - herbe : tuiles proches de la teinte de leur planche → game/art/sol/herbe_<palette>.png (bande de cases de 64 × HAUT,
   losange centré), les plus foncées de Crasse-Roc → boue_crasse_roc.png (réserve pour des zones boueuses) ;
+- chemins : sol craquelé des Forges recoloré à la « terre » de chaque palette → game/art/sol/chemin_<palette>.png ;
 - maisons : une pièce par race → game/art/interieurs/<maison>/ (pièce sans meubles + meubles détourés),
   fragment art/manifestes/interieurs.json (position de l'image, meubles par case) et plan de la carte refait à la
   forme de la pièce (coffre, lit, enclume, porte, départ). À relancer après forge/produire.py ou
@@ -14,6 +15,7 @@ RACINE = os.path.join(ICI, "..", "..", "..")
 JEU, ASSETS = os.path.join(RACINE, "game"), os.path.join(RACINE, "assets")
 SEUIL = 20  # écart de teinte (somme R + V + B) au-delà duquel une tuile d'herbe tranche sur sa planche
 BORDS_ADOUCIS = {"sylvebrume"}  # planches au liseré sombre trop marqué (demande de l'auteur du 29/11/2026)
+CONTRASTE = 0.45  # part du relief des tuiles de sol craquelé gardée dans les chemins
 HAUT = 40  # hauteur d'une tuile d'herbe dans la bande (losange de 32 px et son épaisseur)
 HERBES = {"8db5": "brumerive", "93a8": "hautepierre", "7c84": "cendree", "6e7": "crasse_roc", "7fb8": "sylvebrume",
           "5a": "forges", "e8ee": "celeste"}  # début de la couleur dans le nom du fichier → palette
@@ -76,6 +78,29 @@ with zipfile.ZipFile(os.path.join(ASSETS, "tilesets.zip")) as z:
                 bande.alpha_composite(tuile, (64 * i, (HAUT - tuile.height) // 2))
             bande.save(os.path.join(JEU, "art", "sol", f"{fichier}.png"))
             print(fichier, len(garde), "tuiles")
+
+
+# --- Chemins (case « : ») : le sol craquelé des Forges recoloré en terre battue, à la couleur « terre » de chaque palette ---
+art = json.load(open(os.path.join(JEU, "art", "art.json"), encoding="utf-8"))
+palettes = {"brumerive": {}} | art["palettes"]
+for fragment_json in sorted(f for f in os.listdir(os.path.join(JEU, "art", "manifestes")) if f.endswith(".json")):
+    palettes |= json.load(open(os.path.join(JEU, "art", "manifestes", fragment_json), encoding="utf-8")).get("palettes", {})
+craquele = Image.open(os.path.join(JEU, "art", "sol", "herbe_forges.png")).convert("RGBA")
+for i in range(craquele.width // 64):  # bord des tuiles adouci : pas de pavés
+    case = craquele.crop((64 * i, 0, 64 * i + 64, HAUT))
+    craquele.paste(adoucir(case, 4), (64 * i, 0))
+gris = craquele.convert("L")
+moyenne = ImageStat.Stat(gris, mask=craquele.split()[3]).mean[0]
+for nom_palette, palette in palettes.items():
+    terre = bytes.fromhex(palette.get("couleurs", {}).get("terre", art["couleurs"]["terre"]))
+    chemin = Image.new("RGBA", craquele.size)
+    for x in range(craquele.width):
+        for y in range(craquele.height):
+            alpha = craquele.getpixel((x, y))[3]
+            if alpha:  # relief du sol gardé à moitié (CONTRASTE), teinte de la terre de la zone
+                k = 1 + CONTRASTE * (gris.getpixel((x, y)) / moyenne - 1)
+                chemin.putpixel((x, y), tuple(min(255, int(c * k)) for c in terre) + (alpha,))
+    chemin.save(os.path.join(JEU, "art", "sol", f"chemin_{nom_palette}.png"))
 
 
 # --- Maisons --------------------------------------------------------------------------------------------

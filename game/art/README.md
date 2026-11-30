@@ -72,7 +72,10 @@ Produits le 29/11/2026 par `python3 docs/design/interieurs/produire.py` à parti
 (`assets/tilesets.zip`, `assets/<pièce>-room-pack.zip`) :
 - `sol/herbe_<palette>.png` : tuiles de 64 × 40 (losange de 64 × 32 centré), seulement celles proches de la teinte de
   leur planche (`SEUIL`, pas de damier), bord adouci pour Sylvebrume (`BORDS_ADOUCIS`) ; les plus foncées de Crasse-Roc
-  sont gardées à part dans `sol/boue_crasse_roc.png` pour de futures zones boueuses (pas encore dessinées) ; `MapView._draw_ground` tire une
+  sont gardées à part dans `sol/boue_crasse_roc.png` pour de futures zones boueuses (pas encore dessinées) ;
+- `sol/chemin_<palette>.png` : chemins (case `:`) en terre battue, tuiles de sol craquelé des Forges au bord adouci,
+  recolorées à la couleur `terre` de chaque palette (`CONTRASTE`) ; dessinées là où l'herbe est en pixel art, sur le
+  `chemin_bord` SVG gardé pour le contour ; `MapView._draw_ground` tire une
   tuile par case (palette vide = `brumerive`), sur le fond uni gardé pour les demi-cases du bord et les palettes sans
   planche (Cendre). Les taches SVG ne sont plus semées sur ces cartes, les touffes, fleurs et cailloux restent.
 - `interieurs/<maison>/` : la pièce sans meubles (`piece.png`) et les meubles détourés, décrits dans le fragment
