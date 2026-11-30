@@ -3,35 +3,35 @@
     "souche_chene": {
       "fichier": "recolte/souche_chene.png",
       "ancre": [
-        59,
+        60,
         111
       ]
     },
     "souche_frene": {
       "fichier": "recolte/souche_frene.png",
       "ancre": [
-        61,
+        59,
         114
       ]
     },
     "souche_hetre": {
       "fichier": "recolte/souche_hetre.png",
       "ancre": [
-        63,
+        59,
         111
       ]
     },
     "souche_if": {
       "fichier": "recolte/souche_if.png",
       "ancre": [
-        58,
+        59,
         112
       ]
     },
     "souche_malorme": {
       "fichier": "recolte/souche_malorme.png",
       "ancre": [
-        58,
+        59,
         114
       ]
     }
