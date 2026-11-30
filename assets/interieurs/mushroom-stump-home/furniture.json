@@ -1,0 +1,70 @@
+{
+  "room": "Mushroom Stump Home",
+  "picture": "mushroom-stump-home.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "notice board on stand",
+      "file": "furniture/01-notice-board-on-stand.png",
+      "x": 199,
+      "y": 83,
+      "foot": 160
+    },
+    {
+      "name": "hollow log with roots",
+      "file": "furniture/02-hollow-log-with-roots.png",
+      "x": 318,
+      "y": 90,
+      "foot": 166
+    },
+    {
+      "name": "large red mushroom house",
+      "file": "furniture/03-large-red-mushroom-house.png",
+      "x": 392,
+      "y": 138,
+      "foot": 186
+    },
+    {
+      "name": "small red mushroom stool (left)",
+      "file": "furniture/04-small-red-mushroom-stool-left.png",
+      "x": 127,
+      "y": 175,
+      "foot": 199
+    },
+    {
+      "name": "mushroom stool with brown cap (chest)",
+      "file": "furniture/05-mushroom-stool-with-brown-cap-chest.png",
+      "x": 45,
+      "y": 168,
+      "foot": 215
+    },
+    {
+      "name": "tree stump",
+      "file": "furniture/06-tree-stump.png",
+      "x": 141,
+      "y": 131,
+      "foot": 225
+    },
+    {
+      "name": "small red mushroom stool (right)",
+      "file": "furniture/07-small-red-mushroom-stool-right.png",
+      "x": 198,
+      "y": 200,
+      "foot": 225
+    },
+    {
+      "name": "quilted bed",
+      "file": "furniture/08-quilted-bed.png",
+      "x": 316,
+      "y": 161,
+      "foot": 252
+    },
+    {
+      "name": "pale mushroom cluster",
+      "file": "furniture/09-pale-mushroom-cluster.png",
+      "x": 241,
+      "y": 259,
+      "foot": 305
+    }
+  ]
+}

@@ -18,6 +18,10 @@ eau et lave, coins de pêche, cases changées en combat), écrits le 28/11/2026 
 `arkhes/PROMPT.md` : prompts PixelLab des 4 variantes des Arkhés (Flamme, Acier, Tempête, Givre), race d'élémentaires
 à l'étude ; les sprites sont rangés dans `arkhes/<variante>/` comme ceux de l'orc (`arkhes/flamme/` déposé le 19/11/2026).
 
+Zip déjà intégrés, décompressés le 30/11/2026 (les scripts lisent les dossiers) : `sols/tilesets/` (herbe, 7 planches),
+`interieurs/<pièce>/` (9 maisons de race), `pierre_passage/` (portalstone), `recoltables/arbres/<bois>/` (arbre + souche).
+Les 3 packs de grotte (`cave-entrance`, `cave-gallery`, `crystal-grotto`) restent en zip : pas encore utilisés.
+
 `PROMPTS_RACES.md` : prompts PixelLab de l'humain et du gobelin (regénérés le 20/11/2026, dossiers `humain/` et `gobelin/`).
 `PROMPTS_ANIMATIONS.md` : prompts PixelLab des animations des races (touché, mort, assis, travailler, attente).
 

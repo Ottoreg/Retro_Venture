@@ -2621,7 +2621,8 @@ func _draw_resource(cell: Vector2i, base: Vector2) -> void:
 	var manifest := Art.manifest()
 	var image: String = manifest.get("ressources", {}).get(_map.resource_nodes.get(cell, ""), "rocher")
 	if world.map == _map and world.is_depleted(cell):
-		image = manifest.get("epuisees", {}).get(node.get("apparence", "rocher"), "minerai_vide")
+		var depleted: Dictionary = manifest.get("epuisees", {})  # d'abord propre à l'image (souche de chaque arbre), sinon à l'apparence
+		image = depleted.get(image, depleted.get(node.get("apparence", "rocher"), "minerai_vide"))
 	Art.draw(self, image, base, {}, false, _fade_if_hiding(cell))
 
 

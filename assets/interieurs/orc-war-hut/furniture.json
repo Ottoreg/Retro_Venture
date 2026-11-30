@@ -1,0 +1,42 @@
+{
+  "room": "Orc War Hut",
+  "picture": "orc-war-hut.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "drum on stand",
+      "file": "furniture/01-drum-on-stand.png",
+      "x": 197,
+      "y": 79,
+      "foot": 151
+    },
+    {
+      "name": "horn on stand",
+      "file": "furniture/02-horn-on-stand.png",
+      "x": 239,
+      "y": 109,
+      "foot": 164
+    },
+    {
+      "name": "coal cauldron on stand",
+      "file": "furniture/03-coal-cauldron-on-stand.png",
+      "x": 375,
+      "y": 187,
+      "foot": 236
+    },
+    {
+      "name": "bed with bearskin",
+      "file": "furniture/04-bed-with-bearskin.png",
+      "x": 49,
+      "y": 157,
+      "foot": 243
+    },
+    {
+      "name": "treasure chest",
+      "file": "furniture/05-treasure-chest.png",
+      "x": 244,
+      "y": 195,
+      "foot": 279
+    }
+  ]
+}

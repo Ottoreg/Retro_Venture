@@ -1,0 +1,42 @@
+{
+  "room": "Birch Reading Room",
+  "picture": "birch-reading-room.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "lectern with open book",
+      "file": "furniture/01-lectern-with-open-book.png",
+      "x": 192,
+      "y": 76,
+      "foot": 144
+    },
+    {
+      "name": "harp",
+      "file": "furniture/02-harp.png",
+      "x": 88,
+      "y": 134,
+      "foot": 210
+    },
+    {
+      "name": "canopy bed with curtains",
+      "file": "furniture/03-canopy-bed-with-curtains.png",
+      "x": 300,
+      "y": 102,
+      "foot": 256
+    },
+    {
+      "name": "treasure chest",
+      "file": "furniture/04-treasure-chest.png",
+      "x": 285,
+      "y": 205,
+      "foot": 256
+    },
+    {
+      "name": "potted fern",
+      "file": "furniture/05-potted-fern.png",
+      "x": 193,
+      "y": 239,
+      "foot": 312
+    }
+  ]
+}

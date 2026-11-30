@@ -1,0 +1,37 @@
+{
+  "group_id": "76746fcd-fbda-4fab-af10-f1aa73ae6319",
+  "objects": [
+    {
+      "id": "baee2f96-1dd5-4266-85fd-6a7df732e9de",
+      "name": "base",
+      "prompt": "72x120 canvas. A tall slender ash tree, straight light-brown trunk (#9a7650), airy oval crown of small fresh green leaves (#86b84e, light #a8d26a, shadow #62923a), a few gaps showing branches.",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/72x120_canvas._A_tall_slender.png"
+      },
+      "animations": {}
+    },
+    {
+      "id": "2716414f-d47f-46b3-ba3e-0088baff8247",
+      "name": "stump",
+      "prompt": "A low cut tree stump with a flat top of light-brown wood (#9a7650) showing visible growth rings, rough bark along its sides, and a few scattered wood chips lying around its base.",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/stump.png"
+      },
+      "animations": {}
+    }
+  ],
+  "export_version": "1.1",
+  "export_date": "2026-11-30T10:43:21.486157"
+}

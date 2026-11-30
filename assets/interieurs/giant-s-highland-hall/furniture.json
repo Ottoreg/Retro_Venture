@@ -1,0 +1,42 @@
+{
+  "room": "Giant's Highland Hall",
+  "picture": "giant-s-highland-hall.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "treasure chest",
+      "file": "furniture/01-treasure-chest.png",
+      "x": 162,
+      "y": 77,
+      "foot": 165
+    },
+    {
+      "name": "shepherd's crook",
+      "file": "furniture/02-shepherd-s-crook.png",
+      "x": 95,
+      "y": 41,
+      "foot": 189
+    },
+    {
+      "name": "wicker basket of wool",
+      "file": "furniture/03-wicker-basket-of-wool.png",
+      "x": 50,
+      "y": 174,
+      "foot": 220
+    },
+    {
+      "name": "wooden chair",
+      "file": "furniture/04-wooden-chair.png",
+      "x": 223,
+      "y": 185,
+      "foot": 236
+    },
+    {
+      "name": "bed with bedding",
+      "file": "furniture/05-bed-with-bedding.png",
+      "x": 320,
+      "y": 153,
+      "foot": 254
+    }
+  ]
+}

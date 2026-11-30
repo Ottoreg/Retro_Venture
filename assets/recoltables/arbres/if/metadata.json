@@ -1,0 +1,37 @@
+{
+  "group_id": "7f8eb83f-57b0-4fb5-a80b-52381a93995d",
+  "objects": [
+    {
+      "id": "462d1f73-9f2e-4fbd-aa8a-dc4685558b88",
+      "name": "base",
+      "prompt": "72x120 canvas. A tall dark yew tree, reddish-brown flaky trunk (#6a3a2a), dense conical crown of very dark green needles (#2a5a34, light #3e7a46, shadow #1a3e24), a few small red berries.",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/72x120_canvas._A_tall_dark_yew.png"
+      },
+      "animations": {}
+    },
+    {
+      "id": "b03f0256-4877-45cb-9177-7111d8532431",
+      "name": "stump",
+      "prompt": "A low cut stump with reddish-brown flaky bark sides (#6a3a2a), a pale cut top with visible growth rings, and a few wood chips scattered around its base.",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/stump.png"
+      },
+      "animations": {}
+    }
+  ],
+  "export_version": "1.1",
+  "export_date": "2026-11-30T10:43:24.008551"
+}

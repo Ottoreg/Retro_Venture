@@ -1,0 +1,171 @@
+{
+  "name": "Elemental Sanctum building kit",
+  "image": "elemental-sanctum-tiles.png",
+  "tile_type": "isometric",
+  "frame_width": 64,
+  "frame_height": 128,
+  "diamond_height": 32,
+  "corner_bits": {
+    "NW": 8,
+    "NE": 4,
+    "SW": 2,
+    "SE": 1
+  },
+  "how": "Frame i is the tile whose corners' floor bits are i (1 floor, 0 rock; NW is the diamond's top corner, NE its right, SW its left, SE its bottom). A frame's bottom edge is its diamond's bottom corner: tile (q, r) stands with its bottom centre at ((q - r) * frame_width / 2, (q + r) * diamond_height / 2). Draw them back to front, by q + r, then q - r; rock is transparent.",
+  "tiles": [
+    {
+      "index": 0,
+      "floor_bits": 0,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "index": 1,
+      "floor_bits": 1,
+      "x": 64,
+      "y": 0
+    },
+    {
+      "index": 2,
+      "floor_bits": 2,
+      "x": 128,
+      "y": 0
+    },
+    {
+      "index": 3,
+      "floor_bits": 3,
+      "x": 192,
+      "y": 0
+    },
+    {
+      "index": 4,
+      "floor_bits": 4,
+      "x": 0,
+      "y": 128
+    },
+    {
+      "index": 5,
+      "floor_bits": 5,
+      "x": 64,
+      "y": 128
+    },
+    {
+      "index": 6,
+      "floor_bits": 6,
+      "x": 128,
+      "y": 128
+    },
+    {
+      "index": 7,
+      "floor_bits": 7,
+      "x": 192,
+      "y": 128
+    },
+    {
+      "index": 8,
+      "floor_bits": 8,
+      "x": 0,
+      "y": 256
+    },
+    {
+      "index": 9,
+      "floor_bits": 9,
+      "x": 64,
+      "y": 256
+    },
+    {
+      "index": 10,
+      "floor_bits": 10,
+      "x": 128,
+      "y": 256
+    },
+    {
+      "index": 11,
+      "floor_bits": 11,
+      "x": 192,
+      "y": 256
+    },
+    {
+      "index": 12,
+      "floor_bits": 12,
+      "x": 0,
+      "y": 384
+    },
+    {
+      "index": 13,
+      "floor_bits": 13,
+      "x": 64,
+      "y": 384
+    },
+    {
+      "index": 14,
+      "floor_bits": 14,
+      "x": 128,
+      "y": 384
+    },
+    {
+      "index": 15,
+      "floor_bits": 15,
+      "x": 192,
+      "y": 384
+    }
+  ],
+  "tile_rules": {
+    "rule_type": "corner",
+    "arity": 4,
+    "tiles": {
+      "tile_0": {
+        "mask": 0
+      },
+      "tile_1": {
+        "mask": 1
+      },
+      "tile_2": {
+        "mask": 2
+      },
+      "tile_3": {
+        "mask": 3
+      },
+      "tile_4": {
+        "mask": 4
+      },
+      "tile_5": {
+        "mask": 5
+      },
+      "tile_6": {
+        "mask": 6
+      },
+      "tile_7": {
+        "mask": 7
+      },
+      "tile_8": {
+        "mask": 8
+      },
+      "tile_9": {
+        "mask": 9
+      },
+      "tile_10": {
+        "mask": 10
+      },
+      "tile_11": {
+        "mask": 11
+      },
+      "tile_12": {
+        "mask": 12
+      },
+      "tile_13": {
+        "mask": 13
+      },
+      "tile_14": {
+        "mask": 14
+      },
+      "tile_15": {
+        "mask": 15
+      }
+    },
+    "terrains": [
+      "dark grey basalt slabs, each square with thin orange cracks",
+      "dark basalt rock with seams of orange lava, riveted steel plates set between the rock, and ice-blue frost in the crevices"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "room": "Goblin Scrap Shack",
+  "picture": "goblin-scrap-shack.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "treasure chest",
+      "file": "furniture/01-treasure-chest.png",
+      "x": 243,
+      "y": 123,
+      "foot": 170
+    },
+    {
+      "name": "burlap sack pile",
+      "file": "furniture/02-burlap-sack-pile.png",
+      "x": 146,
+      "y": 120,
+      "foot": 175
+    },
+    {
+      "name": "rock pile",
+      "file": "furniture/03-rock-pile.png",
+      "x": 325,
+      "y": 171,
+      "foot": 214
+    },
+    {
+      "name": "lantern on wooden post",
+      "file": "furniture/04-lantern-on-wooden-post.png",
+      "x": 57,
+      "y": 158,
+      "foot": 217
+    },
+    {
+      "name": "A-frame wooden sign",
+      "file": "furniture/05-a-frame-wooden-sign.png",
+      "x": 272,
+      "y": 222,
+      "foot": 295
+    }
+  ]
+}

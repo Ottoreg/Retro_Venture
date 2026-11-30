@@ -1,0 +1,46 @@
+{
+  "images": {
+    "souche_chene": {
+      "fichier": "recolte/souche_chene.png",
+      "ancre": [
+        59,
+        111
+      ]
+    },
+    "souche_frene": {
+      "fichier": "recolte/souche_frene.png",
+      "ancre": [
+        61,
+        114
+      ]
+    },
+    "souche_hetre": {
+      "fichier": "recolte/souche_hetre.png",
+      "ancre": [
+        63,
+        111
+      ]
+    },
+    "souche_if": {
+      "fichier": "recolte/souche_if.png",
+      "ancre": [
+        58,
+        112
+      ]
+    },
+    "souche_malorme": {
+      "fichier": "recolte/souche_malorme.png",
+      "ancre": [
+        58,
+        114
+      ]
+    }
+  },
+  "epuisees": {
+    "chene": "souche_chene",
+    "frene": "souche_frene",
+    "hetre": "souche_hetre",
+    "if": "souche_if",
+    "malorme": "souche_malorme"
+  }
+}

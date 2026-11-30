@@ -1,0 +1,49 @@
+{
+  "room": "Skeleton Barracks",
+  "picture": "skeleton-barracks.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "open stone sarcophagus with bedding",
+      "file": "furniture/01-open-stone-sarcophagus-with-bedding.png",
+      "x": 103,
+      "y": 114,
+      "foot": 207
+    },
+    {
+      "name": "cracked stone sarcophagus lid",
+      "file": "furniture/02-cracked-stone-sarcophagus-lid.png",
+      "x": 163,
+      "y": 136,
+      "foot": 207
+    },
+    {
+      "name": "armor stand with helmet and breastplate",
+      "file": "furniture/03-armor-stand-with-helmet-and-breastplate.png",
+      "x": 49,
+      "y": 123,
+      "foot": 216
+    },
+    {
+      "name": "purple-topped stone sarcophagus",
+      "file": "furniture/04-purple-topped-stone-sarcophagus.png",
+      "x": 284,
+      "y": 138,
+      "foot": 221
+    },
+    {
+      "name": "purple candelabra",
+      "file": "furniture/05-purple-candelabra.png",
+      "x": 284,
+      "y": 215,
+      "foot": 287
+    },
+    {
+      "name": "stone table with urn and skulls",
+      "file": "furniture/06-stone-table-with-urn-and-skulls.png",
+      "x": 185,
+      "y": 228,
+      "foot": 296
+    }
+  ]
+}

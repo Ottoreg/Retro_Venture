@@ -1,43 +1,25 @@
 {
   "images": {
     "if": {
-      "fichier": "decor/arbre_haut.svgt",
+      "fichier": "recolte/if.png",
       "ancre": [
-        36,
-        114
-      ],
-      "couleurs": {
-        "feuillage": "2a5a34",
-        "feuillage_ombre": "1a3e24",
-        "feuillage_clair": "3e7a46",
-        "tronc": "6a3a2a"
-      }
+        58,
+        111
+      ]
     },
     "hetre": {
-      "fichier": "decor/arbre_large.svgt",
+      "fichier": "recolte/hetre.png",
       "ancre": [
-        50,
-        106
-      ],
-      "couleurs": {
-        "feuillage": "8ab84a",
-        "feuillage_ombre": "6a9a3a",
-        "feuillage_clair": "aad46a",
-        "tronc": "a8a8a0"
-      }
+        60,
+        111
+      ]
     },
     "malorme": {
-      "fichier": "decor/arbre_haut.svgt",
+      "fichier": "recolte/malorme.png",
       "ancre": [
-        36,
-        114
-      ],
-      "couleurs": {
-        "feuillage": "e0b830",
-        "feuillage_ombre": "b88a20",
-        "feuillage_clair": "f8e070",
-        "tronc": "c8c8c0"
-      }
+        54,
+        113
+      ]
     },
     "minerai_etain": {
       "fichier": "decor/minerai.svgt",

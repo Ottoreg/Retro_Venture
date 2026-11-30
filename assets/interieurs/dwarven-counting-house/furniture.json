@@ -1,0 +1,49 @@
+{
+  "room": "Dwarven Counting House",
+  "picture": "dwarven-counting-house.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "treasure chest",
+      "file": "furniture/01-treasure-chest.png",
+      "x": 204,
+      "y": 95,
+      "foot": 139
+    },
+    {
+      "name": "pickaxes",
+      "file": "furniture/02-pickaxes.png",
+      "x": 309,
+      "y": 114,
+      "foot": 177
+    },
+    {
+      "name": "bed",
+      "file": "furniture/03-bed.png",
+      "x": 46,
+      "y": 134,
+      "foot": 218
+    },
+    {
+      "name": "stone table with lit lamp, book and abacus",
+      "file": "furniture/04-stone-table-with-lit-lamp-book-and-abacus.png",
+      "x": 94,
+      "y": 140,
+      "foot": 244
+    },
+    {
+      "name": "minecart full of rocks",
+      "file": "furniture/05-minecart-full-of-rocks.png",
+      "x": 343,
+      "y": 178,
+      "foot": 246
+    },
+    {
+      "name": "barrel",
+      "file": "furniture/06-barrel.png",
+      "x": 244,
+      "y": 254,
+      "foot": 303
+    }
+  ]
+}

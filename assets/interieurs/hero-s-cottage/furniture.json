@@ -1,0 +1,63 @@
+{
+  "room": "Hero's Cottage",
+  "picture": "hero-s-cottage.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "cooking cauldron on spit",
+      "file": "furniture/01-cooking-cauldron-on-spit.png",
+      "x": 190,
+      "y": 82,
+      "foot": 141
+    },
+    {
+      "name": "stone fire pit",
+      "file": "furniture/02-stone-fire-pit.png",
+      "x": 175,
+      "y": 114,
+      "foot": 166
+    },
+    {
+      "name": "weapon rack with two swords",
+      "file": "furniture/03-weapon-rack-with-two-swords.png",
+      "x": 304,
+      "y": 114,
+      "foot": 190
+    },
+    {
+      "name": "bed with red blanket and pillow",
+      "file": "furniture/04-bed-with-red-blanket-and-pillow.png",
+      "x": 53,
+      "y": 149,
+      "foot": 226
+    },
+    {
+      "name": "treasure chest",
+      "file": "furniture/05-treasure-chest.png",
+      "x": 378,
+      "y": 182,
+      "foot": 231
+    },
+    {
+      "name": "round table with jug and bread",
+      "file": "furniture/06-round-table-with-jug-and-bread.png",
+      "x": 171,
+      "y": 191,
+      "foot": 251
+    },
+    {
+      "name": "wooden stool",
+      "file": "furniture/07-wooden-stool.png",
+      "x": 214,
+      "y": 236,
+      "foot": 262
+    },
+    {
+      "name": "wooden barrel",
+      "file": "furniture/08-wooden-barrel.png",
+      "x": 243,
+      "y": 256,
+      "foot": 309
+    }
+  ]
+}

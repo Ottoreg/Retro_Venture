@@ -1,0 +1,37 @@
+{
+  "group_id": "37aa13b2-14a2-4b8f-9e07-53b16b24ac51",
+  "objects": [
+    {
+      "id": "f5f3abfe-f9be-4885-b5b3-14c4406d13c4",
+      "name": "base",
+      "prompt": "100x112 canvas. A wide elegant beech tree, smooth silver-grey trunk (#a8a8a0), broad crown of bright spring-green leaves (#8ab84a, light #aad46a, shadow #6a9a3a), slightly layered foliage.",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/100x112_canvas._A_wide_elegant.png"
+      },
+      "animations": {}
+    },
+    {
+      "id": "f5606e56-cb1d-4c83-a1bd-f796e9bbf6bc",
+      "name": "stump",
+      "prompt": "A low cut tree stump with a flat top showing visible growth rings, smooth silver-grey bark (#a8a8a0) on its sides, and a few wood chips scattered around its base.",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/stump.png"
+      },
+      "animations": {}
+    }
+  ],
+  "export_version": "1.1",
+  "export_date": "2026-11-30T10:43:20.351255"
+}

@@ -1,0 +1,42 @@
+{
+  "room": "Elemental Sanctum",
+  "picture": "elemental-sanctum.png",
+  "about": "Each piece over its shadow, cut out of the room. x, y: the top-left of its image in the room's picture. Draw them in the order listed (by foot, the larger nearer) over the picture without furniture.",
+  "pieces": [
+    {
+      "name": "purple crystal on stone pedestal",
+      "file": "furniture/01-purple-crystal-on-stone-pedestal.png",
+      "x": 205,
+      "y": 69,
+      "foot": 147
+    },
+    {
+      "name": "ice-covered stone altar with bowl",
+      "file": "furniture/02-ice-covered-stone-altar-with-bowl.png",
+      "x": 279,
+      "y": 126,
+      "foot": 193
+    },
+    {
+      "name": "runed stone well with water basin",
+      "file": "furniture/03-runed-stone-well-with-water-basin.png",
+      "x": 72,
+      "y": 163,
+      "foot": 225
+    },
+    {
+      "name": "ice chest",
+      "file": "furniture/04-ice-chest.png",
+      "x": 373,
+      "y": 181,
+      "foot": 232
+    },
+    {
+      "name": "snow-covered stone slab",
+      "file": "furniture/05-snow-covered-stone-slab.png",
+      "x": 249,
+      "y": 222,
+      "foot": 288
+    }
+  ]
+}

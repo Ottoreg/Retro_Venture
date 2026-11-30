@@ -13,7 +13,7 @@ PNJ ou essences d'arbres.
   SVG), `couleurs` (remplacements propres à l'image), `emprise` (cases couvertes par un bâtiment). Un `fichier` PNG
   est du pixel art agrandi sans lissage (`Sprites.texture`) ; avec `images` (nombre d'images côte à côte), `Art.draw`
   les fait défiler à `Art.FPS` images par seconde : Pierre de Passage (`decor/pierre_passage.png`, runes qui pulsent,
-  7 images de 64 × 96 tirées de `assets/portalstone.zip` par `python3 docs/design/pierre_passage/produire.py`).
+  7 images de 64 × 96 tirées de `assets/pierre_passage/` (zip `portalstone` décompressé) par `python3 docs/design/pierre_passage/produire.py`).
 - `personnages` : assemblages articulés, une liste de pièces par vue (`face` : de 3/4 vers le bas de
   l'écran, `dos` : vers le haut), dans l'ordre de dessin. Chaque pièce a un `role` (`jambe_avant`,
   `jambe_arriere`, `torse`, `tete`, `bras_arme`, `bras_libre`), une `image`, la `position` de son
@@ -27,7 +27,7 @@ PNJ ou essences d'arbres.
 - `palettes` : couleurs par zone (`couleurs`), couleurs propres à une image dans cette zone
   (`images`), et images remplacées (`remplacer` : des champignons au lieu des fleurs à Crasse-Roc,
   des fougères au lieu des touffes à Sylvebrume). La carte choisit sa palette (`"palette"`).
-- `ressources` (caractère du plan → image), `epuisees` (image après récolte), `decor` (variantes des
+- `ressources` (caractère du plan → image), `epuisees` (image après récolte : par nom d'image d'abord, comme la souche propre à chaque arbre, sinon par apparence), `decor` (variantes des
   arbres et rochers de décor).
 - `icones_armes` : objet arme → icône de son attaque dans la barre de sorts. Les icônes de sorts
   sont les images `sort_<id du sort>` (`sorts/`, 44 × 44, fond de la couleur de l'élément : acier
@@ -72,7 +72,7 @@ barre de vie se place juste au-dessus du sprite (`Sprites.height`).
 ## Herbe et intérieurs en pixel art (`sol/`, `interieurs/`)
 
 Produits le 29/11/2026 par `python3 docs/design/interieurs/produire.py` à partir des zip PixelLab de l'auteur
-(`assets/tilesets.zip`, `assets/<pièce>-room-pack.zip`) :
+(décompressés le 30/11/2026 dans `assets/sols/tilesets/` et `assets/interieurs/<pièce>/`) :
 - `sol/herbe_<palette>.png` : tuiles de 64 × 40 (losange de 64 × 32 centré), seulement celles proches de la teinte de
   leur planche (`SEUIL`, pas de damier), bord adouci pour Sylvebrume (`BORDS_ADOUCIS`) ; les plus foncées de Crasse-Roc
   sont gardées à part dans `sol/boue_crasse_roc.png` pour de futures zones boueuses (pas encore dessinées) ;
@@ -128,3 +128,11 @@ arc rouge de Cupidon, assemblages `cupidon` et `archange` à leur taille, décor
 ## Musique
 
 `musique/` : musique de fond du jeu (MP3, importée par Godot, jouée en boucle par `Options.apply`).
+
+## Arbres du bûcheron en pixel art (`recolte/`)
+
+Frêne, chêne, if, hêtre et malorme, chacun avec sa souche (`souche_<bois>.png`, montrée après la coupe), 120 × 120 px,
+tirés le 30/11/2026 des zip PixelLab de l'auteur (rangés dans `assets/recoltables/arbres/<bois>/`) par
+`python3 docs/design/recoltables/arbres.py` : ancre au pied du tronc, entrées des arbres dans `art.json` et
+`manifestes/metiers.json`, souches et `epuisees` par arbre dans le fragment `manifestes/arbres.json`. Les arbres de
+décor (`A`) gardent leurs SVG.

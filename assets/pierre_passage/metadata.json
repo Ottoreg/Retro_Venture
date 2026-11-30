@@ -1,0 +1,39 @@
+{
+  "group_id": "257fa3bf-e332-4267-9e85-3692eccce13b",
+  "objects": [
+    {
+      "id": "6d7be293-b136-4d7d-8388-815d0bfcb1f9",
+      "name": "base",
+      "prompt": "Pixel art RPG map object, 64x96 canvas, transparent background, 3/4 top-down view, single object standing on one isometric tile. A tall weathered grey standing stone (menhir), slightly rounded and tapering to a blunt top, about 48 pixels wide and 80 pixels tall, with two small grey rocks at its base. Three ancient runes are carved down its front face and glow soft cyan-blue (#7ee0ff) with a pale white core, and a tiny bright blue light shines near the top. A few patches of moss at the bottom. Light from the top left, right side in shadow, dark brown-black outline (#3a2618), limited palette of warm greys and cyan, gritty fantasy style matching the characters. No glow or circle on the ground, no text, no people, no plants around it.",
+      "size": {
+        "width": 64,
+        "height": 96
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/Pixel_art_RPG_map_object_64x96_canvas_transparen.png"
+      },
+      "animations": {
+        "The_carved_runes_slowly_pulse_brighter_and_dimmer": {
+          "directions": {
+            "unknown": {
+              "frames": [
+                "animations/The_carved_runes_slowly_pulse_brighter_and_dimmer/unknown/frame_000.png",
+                "animations/The_carved_runes_slowly_pulse_brighter_and_dimmer/unknown/frame_001.png",
+                "animations/The_carved_runes_slowly_pulse_brighter_and_dimmer/unknown/frame_002.png",
+                "animations/The_carved_runes_slowly_pulse_brighter_and_dimmer/unknown/frame_003.png",
+                "animations/The_carved_runes_slowly_pulse_brighter_and_dimmer/unknown/frame_004.png",
+                "animations/The_carved_runes_slowly_pulse_brighter_and_dimmer/unknown/frame_005.png",
+                "animations/The_carved_runes_slowly_pulse_brighter_and_dimmer/unknown/frame_006.png"
+              ],
+              "frame_count": 7
+            }
+          }
+        }
+      }
+    }
+  ],
+  "export_version": "1.1",
+  "export_date": "2026-11-30T07:14:15.080511"
+}

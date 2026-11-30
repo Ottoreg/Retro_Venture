@@ -1,4 +1,4 @@
-"""Intérieurs des maisons et herbe des zones en pixel art (zip PixelLab de l'auteur dans assets/, 29/11/2026).
+"""Intérieurs des maisons et herbe des zones en pixel art (zip PixelLab de l'auteur du 29/11/2026, décompressés dans assets/sols/tilesets/ et assets/interieurs/<pack>/).
 Depuis la racine du dépôt : python3 docs/design/interieurs/produire.py
 - herbe : tuiles proches de la teinte de leur planche → game/art/sol/herbe_<palette>.png (bande de cases de 64 × HAUT,
   losange centré), les plus foncées de Crasse-Roc → boue_crasse_roc.png (réserve pour des zones boueuses) ;
@@ -7,7 +7,7 @@ Depuis la racine du dépôt : python3 docs/design/interieurs/produire.py
   fragment art/manifestes/interieurs.json (position de l'image, meubles par case) et plan de la carte refait à la
   forme de la pièce (coffre, lit, enclume, porte, départ). À relancer après forge/produire.py ou
   sous_zones/produire_sous_zone.py, qui recopient l'ancien plan des maisons."""
-import io, json, os, re, runpy, zipfile
+import io, json, os, re, runpy
 from PIL import Image, ImageChops, ImageFilter, ImageStat
 
 ICI = os.path.dirname(os.path.abspath(__file__))
@@ -55,29 +55,29 @@ def adoucir(tuile, largeur=3):
 
 
 # --- Herbe ----------------------------------------------------------------------------------------------
-with zipfile.ZipFile(os.path.join(ASSETS, "tilesets.zip")) as z:
-    for nom in z.namelist():
-        cle = next((k for k in HERBES if re.search(r"_%s[0-9a-f]*(_|\.png)" % k, nom)), None)
-        if cle is None:
-            continue
-        planche = Image.open(io.BytesIO(z.read(nom))).convert("RGBA")
-        tuiles = [planche.crop((65 * (i % 4), 65 * (i // 4), 65 * (i % 4) + 64, 65 * (i // 4) + 65)) for i in range(16)]  # 4 × 4 cases
-        teintes = [ImageStat.Stat(t.convert("RGB"), mask=t.split()[3]).mean for t in tuiles]
-        mediane = [sorted(c)[8] for c in zip(*teintes)]
-        ecart = [sum(abs(a - b) for a, b in zip(t, mediane)) for t in teintes]
-        # Seulement les tuiles proches de la teinte de la planche (pas de damier) ; les plus foncées de Crasse-Roc
-        # mises de côté pour des zones boueuses (art/sol/boue_crasse_roc.png, pas encore dessinées sur les cartes).
-        lots = {f"herbe_{HERBES[cle]}": [t for t, e in zip(tuiles, ecart) if e <= SEUIL]}
-        if HERBES[cle] == "crasse_roc":
-            lots["boue_crasse_roc"] = [t for t, e, m in zip(tuiles, ecart, teintes) if e > SEUIL and sum(m) < sum(mediane)]
-        for fichier, garde in lots.items():
-            bande = Image.new("RGBA", (64 * len(garde), HAUT))
-            for i, tuile in enumerate(garde):
-                tuile = tuile.crop(tuile.getbbox())
-                tuile = adoucir(tuile) if HERBES[cle] in BORDS_ADOUCIS else tuile
-                bande.alpha_composite(tuile, (64 * i, (HAUT - tuile.height) // 2))
-            bande.save(os.path.join(JEU, "art", "sol", f"{fichier}.png"))
-            print(fichier, len(garde), "tuiles")
+TILESETS = os.path.join(ASSETS, "sols", "tilesets")
+for nom in sorted(os.listdir(TILESETS)):
+    cle = next((k for k in HERBES if re.search(r"_%s[0-9a-f]*(_|\.png)" % k, nom)), None)
+    if cle is None:
+        continue
+    planche = Image.open(os.path.join(TILESETS, nom)).convert("RGBA")
+    tuiles = [planche.crop((65 * (i % 4), 65 * (i // 4), 65 * (i % 4) + 64, 65 * (i // 4) + 65)) for i in range(16)]  # 4 × 4 cases
+    teintes = [ImageStat.Stat(t.convert("RGB"), mask=t.split()[3]).mean for t in tuiles]
+    mediane = [sorted(c)[8] for c in zip(*teintes)]
+    ecart = [sum(abs(a - b) for a, b in zip(t, mediane)) for t in teintes]
+    # Seulement les tuiles proches de la teinte de la planche (pas de damier) ; les plus foncées de Crasse-Roc
+    # mises de côté pour des zones boueuses (art/sol/boue_crasse_roc.png, pas encore dessinées sur les cartes).
+    lots = {f"herbe_{HERBES[cle]}": [t for t, e in zip(tuiles, ecart) if e <= SEUIL]}
+    if HERBES[cle] == "crasse_roc":
+        lots["boue_crasse_roc"] = [t for t, e, m in zip(tuiles, ecart, teintes) if e > SEUIL and sum(m) < sum(mediane)]
+    for fichier, garde in lots.items():
+        bande = Image.new("RGBA", (64 * len(garde), HAUT))
+        for i, tuile in enumerate(garde):
+            tuile = tuile.crop(tuile.getbbox())
+            tuile = adoucir(tuile) if HERBES[cle] in BORDS_ADOUCIS else tuile
+            bande.alpha_composite(tuile, (64 * i, (HAUT - tuile.height) // 2))
+        bande.save(os.path.join(JEU, "art", "sol", f"{fichier}.png"))
+        print(fichier, len(garde), "tuiles")
 
 
 # --- Chemins (case « : ») : le sol craquelé des Forges recoloré en terre battue, à la couleur « terre » de chaque palette ---
@@ -104,7 +104,7 @@ for nom_palette, palette in palettes.items():
 
 
 # --- Maisons --------------------------------------------------------------------------------------------
-def piece(z, pack, n, m, tuiles):
+def piece(pack, n, m, tuiles):
     """Pièce de n × m cases construite avec le kit (murs hauts au fond, bas devant), comme l'image du pack."""
     sol = lambda x, y: 0 <= x < n and 0 <= y < m
     img = Image.new("RGBA", (32 * (n + m) + 64, 16 * (n + m) + 160))
@@ -120,43 +120,43 @@ def piece(z, pack, n, m, tuiles):
 
 fragment = {"interieurs": {}}
 for maison, (pack, coffre, lit) in MAISONS.items():
-    with zipfile.ZipFile(os.path.join(ASSETS, f"{pack}-room-pack.zip")) as z:
-        lire = lambda nom: Image.open(io.BytesIO(z.read(nom))).convert("RGBA")
-        tuiles, image = lire(f"kit/{pack}-tiles.png"), lire(f"{pack}-no-furniture.png")
-        cadre = image.getbbox()
-        somme = (cadre[2] - cadre[0] - 64) // 32  # n + m
-        masque = lambda a: a.split()[3].point(lambda v: 255 * (v > 0))  # taille de la pièce : même silhouette
-        ecart = lambda a, b: sum(ImageChops.difference(a, b).convert("L").get_flattened_data())
-        n, (kit, case_px) = min(((n, piece(z, pack, n, somme - n, tuiles)) for n in range(2, somme - 1)),
-                               key=lambda c: ecart(masque(c[1][0]), masque(image.crop(cadre))))
-        m = somme - n
-        px = lambda x, y: (case_px(x, y)[0] + cadre[0], case_px(x, y)[1] + cadre[1])  # centre de la case
-        porte = (2, m - 1, 0, 1)  # l'ouverture du muret de devant, à gauche, la même dans toutes les pièces (vue sur l'image)
-        depart = (porte[0] - porte[2], porte[1] - porte[3])
-        # Meubles : la case sous leur pied ; le coffre et le lit du jeu, les autres bloquent seulement.
-        meubles, cases = json.loads(z.read("furniture.json"))["pieces"], {}
-        dossier = os.path.join(JEU, "art", "interieurs", maison)
-        os.makedirs(dossier, exist_ok=True)
-        image.save(os.path.join(dossier, "piece.png"))
-        x0, y0 = px(0, 0)
-        for meuble in meubles:
-            dessin = lire(meuble["file"])
-            fx, fy = meuble["x"] + dessin.width / 2 - x0, meuble["foot"] - 8 - y0
-            case = (round((fx / 32 + fy / 16) / 2), round((fy / 16 - fx / 32) / 2))
-            case = (min(max(case[0], 0), n - 1), min(max(case[1], 0), m - 1))
-            role = "coffre" if coffre in meuble["file"] else "lit" if lit in meuble["file"] else "meuble"
-            if case in [porte[:2], depart] or role != "meuble" and case in cases:  # case prise : la libre la plus proche
-                case = min(((x, y) for x in range(n) for y in range(m) if (x, y) not in cases and (x, y) not in [porte[:2], depart]),
-                           key=lambda c: abs(c[0] - case[0]) + abs(c[1] - case[1]))
-            fichier = os.path.basename(meuble["file"])
-            dessin.save(os.path.join(dossier, fichier))
-            liste = cases.setdefault(case, {"role": "meuble", "dessins": []})
-            liste["role"] = role if role != "meuble" else liste["role"]
-            liste["dessins"].append({"image": f"interieurs/{maison}/{fichier}", "coin": [meuble["x"] - x0, meuble["y"] - y0]})
-        assert {"coffre", "lit"} <= {c["role"] for c in cases.values()}, maison
-        # Enclume : case libre du fond la plus au milieu.
-        libres = [(x, 0) for x in range(n)] + [(0, y) for y in range(m)]
-        enclume = min((c for c in libres if c not in cases and c != depart), key=lambda c: abs(c[0] - n / 2) + abs(c[1] - m / 2))
+    dossier_pack = os.path.join(ASSETS, "interieurs", pack)
+    lire = lambda nom: Image.open(os.path.join(dossier_pack, nom)).convert("RGBA")
+    tuiles, image = lire(f"kit/{pack}-tiles.png"), lire(f"{pack}-no-furniture.png")
+    cadre = image.getbbox()
+    somme = (cadre[2] - cadre[0] - 64) // 32  # n + m
+    masque = lambda a: a.split()[3].point(lambda v: 255 * (v > 0))  # taille de la pièce : même silhouette
+    ecart = lambda a, b: sum(ImageChops.difference(a, b).convert("L").get_flattened_data())
+    n, (kit, case_px) = min(((n, piece(pack, n, somme - n, tuiles)) for n in range(2, somme - 1)),
+                           key=lambda c: ecart(masque(c[1][0]), masque(image.crop(cadre))))
+    m = somme - n
+    px = lambda x, y: (case_px(x, y)[0] + cadre[0], case_px(x, y)[1] + cadre[1])  # centre de la case
+    porte = (2, m - 1, 0, 1)  # l'ouverture du muret de devant, à gauche, la même dans toutes les pièces (vue sur l'image)
+    depart = (porte[0] - porte[2], porte[1] - porte[3])
+    # Meubles : la case sous leur pied ; le coffre et le lit du jeu, les autres bloquent seulement.
+    meubles, cases = json.load(open(os.path.join(dossier_pack, "furniture.json")))["pieces"], {}
+    dossier = os.path.join(JEU, "art", "interieurs", maison)
+    os.makedirs(dossier, exist_ok=True)
+    image.save(os.path.join(dossier, "piece.png"))
+    x0, y0 = px(0, 0)
+    for meuble in meubles:
+        dessin = lire(meuble["file"])
+        fx, fy = meuble["x"] + dessin.width / 2 - x0, meuble["foot"] - 8 - y0
+        case = (round((fx / 32 + fy / 16) / 2), round((fy / 16 - fx / 32) / 2))
+        case = (min(max(case[0], 0), n - 1), min(max(case[1], 0), m - 1))
+        role = "coffre" if coffre in meuble["file"] else "lit" if lit in meuble["file"] else "meuble"
+        if case in [porte[:2], depart] or role != "meuble" and case in cases:  # case prise : la libre la plus proche
+            case = min(((x, y) for x in range(n) for y in range(m) if (x, y) not in cases and (x, y) not in [porte[:2], depart]),
+                       key=lambda c: abs(c[0] - case[0]) + abs(c[1] - case[1]))
+        fichier = os.path.basename(meuble["file"])
+        dessin.save(os.path.join(dossier, fichier))
+        liste = cases.setdefault(case, {"role": "meuble", "dessins": []})
+        liste["role"] = role if role != "meuble" else liste["role"]
+        liste["dessins"].append({"image": f"interieurs/{maison}/{fichier}", "coin": [meuble["x"] - x0, meuble["y"] - y0]})
+    assert {"coffre", "lit"} <= {c["role"] for c in cases.values()}, maison
+    # Enclume : case libre du fond la plus au milieu.
+    libres = [(x, 0) for x in range(n)] + [(0, y) for y in range(m)]
+    enclume = min((c for c in libres if c not in cases and c != depart), key=lambda c: abs(c[0] - n / 2) + abs(c[1] - m / 2))
     # Plan : cases du kit décalées pour que la pièce et son mur tiennent dans le rectangle de la carte.
     k = m + 3 + (m + 1) % 2  # écart dx − dy impair, assez grand pour éviter la demi-case du bord gauche
     dx, dy = (3 + k) // 2, (3 - k) // 2  # le mur du haut sur la 1re ligne du plan

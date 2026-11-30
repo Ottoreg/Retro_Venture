@@ -1,0 +1,67 @@
+{
+  "name": "Birch Reading Room building kit doors",
+  "image": "birch-reading-room-doors.png",
+  "view": "isometric",
+  "tile_px": 64,
+  "how": "Each door is drawn right after the tile frame `tile` (the frame whose NW corner is the door's floor cell moved tile[0] columns and tile[1] rows; a west door opens from two floor cells, the one named and the one below it) and before the next frame in drawing order: its top left at offset_x, offset_y from that frame's top left. South and east doorways are openings: paint the floor through the wall.",
+  "doors": [
+    {
+      "side": "north",
+      "x": 0,
+      "y": 0,
+      "width": 120,
+      "height": 148,
+      "tile": [
+        1,
+        -1
+      ],
+      "offset_x": -76,
+      "offset_y": -33
+    },
+    {
+      "side": "west",
+      "x": 120,
+      "y": 0,
+      "width": 120,
+      "height": 141,
+      "tile": [
+        -1,
+        2
+      ],
+      "offset_x": 36,
+      "offset_y": -36
+    }
+  ],
+  "door_tiles": {
+    "image": "birch-reading-room-door-tiles.png",
+    "how": "The same door as one piece, instead of the sprite: the wall's face and top a cell either side of the door's middle, with the door drawn in; the north and west pieces are the same size, mirror images. Draw it over the wall right after the tile frame `tile` (from the door's floor cell, as above): its top left at offset_x, offset_y from that frame's top left. Its wall is the tiles' own, so it changes nothing there but the door.",
+    "tiles": [
+      {
+        "side": "north",
+        "x": 0,
+        "y": 0,
+        "width": 79,
+        "height": 136,
+        "tile": [
+          0,
+          -1
+        ],
+        "offset_x": -16,
+        "offset_y": -16
+      },
+      {
+        "side": "west",
+        "x": 79,
+        "y": 0,
+        "width": 79,
+        "height": 136,
+        "tile": [
+          -1,
+          1
+        ],
+        "offset_x": 17,
+        "offset_y": -24
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "group_id": "1029f562-a175-4050-b771-c54311ffdbc7",
+  "objects": [
+    {
+      "id": "8bd6f08c-d716-429e-ab94-98c21d6010a8",
+      "name": "base",
+      "prompt": "100x112 canvas. A broad sturdy oak, thick gnarled dark-brown trunk (#6a4526) with exposed roots, wide dense rounded crown of deep green leaves (#3a6b30, light #548a3e, shadow #2a5024).",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/100x112_canvas._A_broad_sturdy.png"
+      },
+      "animations": {}
+    },
+    {
+      "id": "380bc909-1947-4fbd-9688-4ab30410a449",
+      "name": "stump",
+      "prompt": "A low cut tree stump, thick gnarled dark-brown bark (#6a4526) with exposed roots at its base, flat top showing visible growth rings, a few wood chips scattered around it.",
+      "size": {
+        "width": 120,
+        "height": 120
+      },
+      "directions": 1,
+      "view": "low top-down",
+      "rotations": {
+        "unknown": "rotations/stump.png"
+      },
+      "animations": {}
+    }
+  ],
+  "export_version": "1.1",
+  "export_date": "2026-11-30T10:43:22.943806"
+}

@@ -128,30 +128,18 @@
       }
     },
     "frene": {
-      "fichier": "decor/arbre_haut.svgt",
+      "fichier": "recolte/frene.png",
       "ancre": [
-        36,
-        114
-      ],
-      "couleurs": {
-        "feuillage": "86b84e",
-        "feuillage_ombre": "62923a",
-        "feuillage_clair": "a8d26a",
-        "tronc": "9a7650"
-      }
+        57,
+        111
+      ]
     },
     "chene": {
-      "fichier": "decor/arbre_large.svgt",
+      "fichier": "recolte/chene.png",
       "ancre": [
-        50,
-        106
-      ],
-      "couleurs": {
-        "feuillage": "3a6b30",
-        "feuillage_ombre": "2a5024",
-        "feuillage_clair": "548a3e",
-        "tronc": "6a4526"
-      }
+        59,
+        111
+      ]
     },
     "souche": {
       "fichier": "decor/souche.svgt",
