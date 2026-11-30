@@ -656,6 +656,9 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
   sont dessinées, avec les décors de la ville) ; **intérieurs des 9 maisons de race et herbe de 7 palettes en pixel
   art faits le 29/11/2026** (`docs/design/interieurs/produire.py`) ; restent l'herbe de la palette Cendre, les autres
   sols de `assets/sols/PROMPTS.md` (détails, chemin, eau, récolte, combat) et les extérieurs des maisons
+- [ ] Herbe en tuiles : encore un peu en damier malgré le tri par teinte et le bord adouci de Sylvebrume (avis de
+  l'auteur du 30/11/2026, « on fait avec pour le moment ») ; à reprendre plus tard (pistes : tuiles plus homogènes chez
+  PixelLab, transitions entre tuiles, tirage moins aléatoire, plus de variantes proches)
 - [ ] **(MVP)** *(alpha 2)* Sprites des 3 races × 2 sexes (repos, marche, attaque, sort, dégât, mort,
   récolte) (fait : humain, elfe, gobelin, repos / marche / attaque ; reste : femmes, dégât, mort,
   récolte)
