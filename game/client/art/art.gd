@@ -14,6 +14,8 @@ const MANIFEST := "res://art/art.json"
 const FRAGMENTS := "res://art/manifestes"
 ## Facteur de rendu des SVG.
 const SCALE := 2.0
+## Images par seconde des planches animées.
+const FPS := 6
 
 static var _manifest: Dictionary = {}
 ## Palette de la zone affichée (voir « palettes » dans art.json), "" pour les couleurs de base.
@@ -76,6 +78,9 @@ static func texture(image_name: String, colors: Dictionary = {}) -> Texture2D:
 	var key := image_name + palette + str(colors)
 	if _textures.has(key):
 		return _textures[key]
+	var file := str(manifest()["images"].get(image_name, {}).get("fichier", ""))
+	if file.ends_with(".png"):
+		return Sprites.texture(file)  # Pixel art agrandi sans lissage (planche de `images` images côte à côte).
 	var svg := _svg(image_name, colors)
 	if svg.is_empty():
 		return null
@@ -126,17 +131,17 @@ static func color(color_name: String) -> Color:
 
 
 ## Dessine l'image sur `canvas`, son ancre en `position`, retournée si `flip`, à la taille
-## `size_factor`.
+## `size_factor`. Une planche de pixel art (`images` > 1, comme la Pierre de Passage) défile à `FPS` images par seconde.
 static func draw(canvas: CanvasItem, image_name: String, position: Vector2, colors: Dictionary = {},
 		flip := false, modulate := Color.WHITE, size_factor := 1.0) -> void:
 	var tex := texture(image_name, colors)
 	if tex == null:
 		return
-	var size := tex.get_size() / SCALE * size_factor
+	var frames: int = manifest()["images"][image_name].get("images", 1)
+	var source := Rect2(Vector2.ZERO, tex.get_size() / Vector2(frames, 1))
+	source.position.x = source.size.x * (Time.get_ticks_msec() * FPS / 1000 % frames)
+	var size := source.size / SCALE * size_factor
 	var origin := anchor(image_name) * size_factor
-	if flip:
-		# Taille négative : Godot retourne l'image mais garde le bord gauche du rectangle à sa place ;
-		# on part donc du bord gauche de l'image retournée (miroir autour de l'ancre).
-		canvas.draw_texture_rect(tex, Rect2(position + Vector2(origin.x - size.x, -origin.y), Vector2(-size.x, size.y)), false, modulate)
-	else:
-		canvas.draw_texture_rect(tex, Rect2(position - origin, size), false, modulate)
+	# Retournée : taille négative, en partant du bord gauche de l'image retournée (miroir autour de l'ancre).
+	var rect := Rect2(position + Vector2(origin.x - size.x, -origin.y), Vector2(-size.x, size.y)) if flip else Rect2(position - origin, size)
+	canvas.draw_texture_rect_region(tex, rect, source, modulate)

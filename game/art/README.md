@@ -10,7 +10,10 @@ PNJ ou essences d'arbres.
 
 - `couleurs` : couleur par défaut de chaque `{{nom}}` (sans `#`).
 - `images` : nom → `fichier`, `ancre` (le point posé au sol, ou le pivot d'une pièce, en pixels du
-  SVG), `couleurs` (remplacements propres à l'image), `emprise` (cases couvertes par un bâtiment).
+  SVG), `couleurs` (remplacements propres à l'image), `emprise` (cases couvertes par un bâtiment). Un `fichier` PNG
+  est du pixel art agrandi sans lissage (`Sprites.texture`) ; avec `images` (nombre d'images côte à côte), `Art.draw`
+  les fait défiler à `Art.FPS` images par seconde : Pierre de Passage (`decor/pierre_passage.png`, runes qui pulsent,
+  7 images de 64 × 96 tirées de `assets/portalstone.zip` par `python3 docs/design/pierre_passage/produire.py`).
 - `personnages` : assemblages articulés, une liste de pièces par vue (`face` : de 3/4 vers le bas de
   l'écran, `dos` : vers le haut), dans l'ordre de dessin. Chaque pièce a un `role` (`jambe_avant`,
   `jambe_arriere`, `torse`, `tete`, `bras_arme`, `bras_libre`), une `image`, la `position` de son

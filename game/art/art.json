@@ -399,10 +399,11 @@
       ]
     },
     "pierre_passage": {
-      "fichier": "decor/pierre_passage.svgt",
+      "fichier": "decor/pierre_passage.png",
+      "images": 7,
       "ancre": [
-        24,
-        74
+        32,
+        76
       ]
     },
     "oreille_elfe": {

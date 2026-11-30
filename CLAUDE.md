@@ -375,6 +375,9 @@ Dernière session (retours de la passe de l'auteur) :
   (`art/sol/herbe_<palette>.png`, Cendre manque) et chemins en terre battue recolorée (`chemin_<palette>.png`), 9 maisons de race dessinées d'une image (`art/manifestes/interieurs.json`,
   plans refaits à 7 × 6 cases) ; script `docs/design/interieurs/produire.py`, à relancer après tout script qui recopie les
   plans des maisons ; `game/art/README.md`.
+- **Pierre de Passage animée** (30/11/2026, zip PixelLab de l'auteur `assets/portalstone.zip`) : planche de 7 images
+  `art/decor/pierre_passage.png` (runes qui pulsent) à la place du SVG ; champ `images` du manifeste, défilé par `Art.draw`
+  (`Art.FPS`) ; script `docs/design/pierre_passage/produire.py`.
 - **Tailles des groupes** (25/11/2026, demande de l'auteur, GDD § 6) : hors donjons, chaque carte à monstres a un petit
   (1 à 2), un moyen (3 à 4) et un grand groupe (5 à 6), `GameMap.MAX_GROUP_SIZE` 6 ; `docs/design/groupes/tailles.py`
   (à relancer après tout script qui produit des cartes ; `test_petit_moyen_et_grand_groupe_par_carte`).
