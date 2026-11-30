@@ -9,7 +9,7 @@ pas et qu'ils ne soient pas publiés avec le jeu. Les planches utilisées par le
 `retirer_contours.py` en tire `planche_sans_contour.png` (contour noir remplacé par les couleurs voisines).
 Pas encore utilisée par le jeu.
 
-`recoltables/PROMPTS.md` : prompts PixelLab des récoltables (arbres, minerais en pan de paroi, remous, céréales)
+`recoltables/PROMPTS.md` : prompts PixelLab des récoltables (arbres, minerais en pan de paroi, remous, céréales, plantes)
 et de leurs versions épuisées, écrits le 30/11/2026.
 
 `sols/PROMPTS.md` : prompts PixelLab de tous les sols et cases d'extérieur (herbe par palette, détails semés, chemins,

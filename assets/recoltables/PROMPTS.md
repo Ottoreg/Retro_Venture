@@ -1,7 +1,7 @@
 # Récoltables : prompts PixelLab
 
-Arbres (bûcheron), minerais (mineur), remous (pêcheur) et céréales (agriculteur), pour passer du SVG
-(`game/art/decor/`) au pixel art. Les plantes de l'herboriste ne sont pas encore traitées.
+Arbres (bûcheron), minerais (mineur), remous (pêcheur), céréales (agriculteur) et plantes (herboriste), pour passer du SVG
+(`game/art/decor/`) au pixel art. Plantes (herboriste) ajoutées le 30/11/2026 : toutes les ressources récoltables du monde sont couvertes.
 
 Chaque récoltable occupe **une case** (losange de 64 × 32), bloque le passage (sauf le remous, posé sur l'eau) et a
 une **version épuisée**, affichée en attendant la repousse (`epuisees` dans `art.json`). Un arbre devient
@@ -153,9 +153,33 @@ Puis la ligne de la céréale :
 loose straws, nothing taller than 6 pixels.
 ```
 
+## 5. Plantes (herboriste)
+
+Une **touffe sauvage** qui pousse seule dans l'herbe (canevas 44 × 40, ancre (22, 34)), plus basse et plus
+irrégulière que les céréales, qui sont en carré cultivé : on distingue le champ (agriculteur) de la cueillette
+(herboriste) au premier coup d'œil.
+
+```
+44x40 canvas. A single wild herb plant growing on its own, a loose bushy clump about 22 pixels tall,
+a few leaves touching the ground, no soil patch, no pot.
+```
+Puis la ligne de la plante :
+
+- **Ortie** (palier 1) : `Stinging nettle: upright stems with pointed serrated dark green leaves (#4a8a3a), tiny pale green-yellow flower tassels (#c8d890) hanging under the leaves, fine stinging hairs.`
+- **Trèfle** (palier 1) : `Low clover patch: many round three-lobed leaves (#5aa84a) with a pale chevron mark, a few fluffy white flower balls (#f0f0f0).`
+- **Menthe poivrée** (palier 2) : `Peppermint: square stems with fresh aromatic mint-green leaves (#3ac0a0), small spikes of lilac flowers (#c8a8e8).`
+- **Sauge** (palier 3) : `Sage: soft velvety silver-grey-green oval leaves (#8aa898), tall spikes of violet flowers (#8a6ac8).`
+- **Piment des forges** (palier 4) : `Forge pepper: a small dark green bush (#3a6a2a) bearing glossy bright red chili peppers (#e04020) with a faint glowing orange tip, a tiny wisp of heat shimmer above them, slightly comical.`
+
+**Plante cueillie** (`plante_coupee`, même canevas)
+```
+44x40 canvas. The same wild herb cut down to a few short bare stems and one or two small leaves at
+ground level, nothing taller than 8 pixels.
+```
+
 ## Après le dépôt
 
 Déposer les images dans `assets/recoltables/<ressource>/` (par exemple `assets/recoltables/chene/chene.png`),
 puis demander de les brancher : il suffira de remplacer les entrées de `art.json` (`frene`, `minerai_cuivre`,
-`noeud_ble`, `noeud_goujon`…) par les PNG, les SVG restant en secours. Si les minerais passent en paroi, il faudra
+`noeud_ble`, `noeud_ortie`, `noeud_goujon`…) par les PNG, les SVG restant en secours. Si les minerais passent en paroi, il faudra
 aussi revoir leur place sur les cartes (contre les rochers).
