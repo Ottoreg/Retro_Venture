@@ -13,6 +13,28 @@
       }
     ]
   },
+  "passifs_suivants": [
+    {
+      "nom": "Pas d'estomac",
+      "description": "−50 % de dégâts de poison.",
+      "effets": [
+        {
+          "type": "reduction_poison",
+          "valeur": 50
+        }
+      ]
+    },
+    {
+      "nom": "Sans muscles à fatiguer",
+      "description": "−10 % de temps de récolte.",
+      "effets": [
+        {
+          "type": "temps_recolte",
+          "valeur": 10
+        }
+      ]
+    }
+  ],
   "sort": "squelette_remonter_les_os",
   "carte_depart": "crasse_roc_0_-1",
   "apparence": {

@@ -37,6 +37,11 @@ const NAME_MAX_LENGTH := 20
 
 var display_name := "Aventurier"
 var race_id := "humain"
+## Passif de race actif (index dans `GameData.race_passives`), changé hors combat (GDD § 4.2).
+var race_passive := 0
+## Palier qu'une classe du personnage doit atteindre pour débloquer chaque passif de race : dès la création,
+## Compagnon, Maître.
+const RACE_PASSIVE_TIERS := [0, 2, 4]
 ## Classe active (une seule à la fois, changée hors combat).
 var voie_id := "guerrier"
 ## Classes commencées : id de Voie → { reputation, points (de maîtrise, pas encore placés),
@@ -140,7 +145,7 @@ func set_bonus(stat_name: String, data: GameData) -> int:
 ## Prospection : 100 + équipement + passif de race (plus de lien avec une caractéristique, GDD § 4.4).
 ## Augmente les chances de butin.
 func prospection(data: GameData = null) -> int:
-	var passive := data.passive_value(race_id, "prospection") if data != null else 0
+	var passive := data.passive_value(self, "prospection") if data != null else 0
 	return BASE_PROSPECTION + extra("prospection", data) + passive
 
 
@@ -162,6 +167,14 @@ func _start_class(class_id: String) -> void:
 ## Réputation dans une classe (la classe active par défaut ; 0 si elle n'est pas commencée).
 func reputation(class_id := "") -> int:
 	return int(classes.get(voie_id if class_id.is_empty() else class_id, {}).get("reputation", 0))
+
+
+## Nombre de passifs de race débloqués : selon le meilleur palier de ses classes (`RACE_PASSIVE_TIERS`).
+func unlocked_race_passives() -> int:
+	var best := 0
+	for class_id: String in classes:
+		best = maxi(best, tier_index(reputation(class_id)))
+	return RACE_PASSIVE_TIERS.filter(func(needed: int) -> bool: return best >= needed).size()
 
 
 ## Palier de réputation de la classe active (index dans `REPUTATION_TIERS`).
@@ -322,9 +335,10 @@ func job_rank(job_id: String, skill_id: String) -> int:
 	return int(jobs.get(job_id, {}).get("competences", {}).get(skill_id, 0))
 
 
-## Bonus de réputation de métier en % (passif de race « reputation_metier »).
-func job_reputation_bonus(data: GameData) -> int:
-	return data.passive_value(race_id, "reputation_metier") if data != null else 0
+## Bonus de réputation de métier en % (passifs de race « reputation_metier », « reputation_recolte », « reputation_forgeron »).
+func job_reputation_bonus(data: GameData, job_id := "") -> int:
+	return data.passive_value(self, "reputation_metier") + (data.passive_value(self, "reputation_forgeron") if job_id == Forge.JOB else 0) \
+		+ (data.passive_value(self, "reputation_recolte") if data.jobs.get(job_id, {}).get("type") == Profession.TYPE_HARVEST else 0) if data != null else 0
 
 
 ## Ajoute de la réputation de métier, avec ses points de maîtrise ; renvoie les paliers atteints.
@@ -393,6 +407,8 @@ func sheet(data: GameData) -> Dictionary:
 		"nom": display_name,
 		"race": race_id,
 		"race_nom": race.get("nom", race_id),
+		"passif_race": race_passive,
+		"passifs_debloques": unlocked_race_passives(),
 		"voie": voie_id,
 		"voie_nom": voie.get("nom", voie_id),
 		"reputation": reputation(),
@@ -497,13 +513,14 @@ func max_hp(data: GameData) -> int:
 		return 0
 	# Passif « pv_max » (Carrure du Géant) : % de PV max en plus.
 	var base := int(data.voies[voie_id]["caracteristiques"]["pv"]) + stat("vitalite", data)
-	return base * (100 + data.passive_value(race_id, "pv_max")) / 100
+	return base * (100 + data.passive_value(self, "pv_max")) / 100
 
 
 func to_dict() -> Dictionary:
 	return {
 		"nom": display_name,
 		"race": race_id,
+		"passif_race": race_passive,
 		"voie": voie_id,
 		"classes": classes.duplicate(true),
 		"caracteristiques": earned.duplicate(),
@@ -538,6 +555,8 @@ static func from_dict(data: Dictionary, known_items: Dictionary = {}) -> Charact
 	elif typeof(data.get("xp")) in [TYPE_INT, TYPE_FLOAT]:
 		character.add_reputation(_from_levels(int(data["xp"])))
 	character._start_class(character.voie_id)
+	character.race_passive = clampi(int(data.get("passif_race", 0)) if typeof(data.get("passif_race")) in [TYPE_INT, TYPE_FLOAT] else 0,
+		0, RACE_PASSIVE_TIERS.size() - 1)
 	var stats: Variant = data.get("caracteristiques", {})
 	if typeof(stats) == TYPE_DICTIONARY:
 		for stat_name: Variant in stats:

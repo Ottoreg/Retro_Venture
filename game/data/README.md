@@ -863,7 +863,19 @@ avec 20 brumes (`GameData.STARTING_ECUS`).
 par la validation depuis le 29/10/2026) : seulement son passif et son sort. `passif.effets` est optionnel (liste de
 `{type, valeur}`) ; types gérés : `portee` (portée des sorts à distance), `reputation_metier` (% de réputation de
 métier), `prospection` (points de prospection), `ecus` (% de brumes de fin de combat), `reduction_melee` (% de dégâts reçus
-au contact en moins) `deja_mort` (une fois par combat, survit à un coup fatal avec 1 PV) `pv_max` (% de PV max en plus), `coeur_elementaire` (avec un champ `element` : % de dégâts et de résistance dans cet élément), `sporee` (poison Impie de cette valeur, 2 tours, à l'ennemi qui le frappe au contact, une fois par ennemi et par tour) et `retrait_pa` / `retrait_pm` (esquive des retraits en plus). `sort` : sort racial, ajouté aux sorts de la Voie. `variante` / `variante_de` : variante d'une race (les Arkhés : `arkhe_givre` a `variante_de: arkhe`), une race à part
+au contact en moins) `deja_mort` (une fois par combat, survit à un coup fatal avec 1 PV) `pv_max` (% de PV max en plus), `coeur_elementaire` (avec un champ `element` : % de dégâts et de résistance dans cet élément), `sporee` (poison Impie de cette valeur, 2 tours, à l'ennemi qui le frappe au contact, une fois par ennemi et par tour) et `retrait_pa` / `retrait_pm` (esquive des retraits en plus). `passifs_suivants` : les 2e et 3e passifs
+(GDD § 4.2, même format), débloqués quand une classe du personnage atteint Compagnon puis Maître
+(`Character.RACE_PASSIVE_TIERS`) ; un seul passif actif, choisi hors combat (commande `choisir_passif`, champ
+`passif_race` du personnage). Types en plus : `reputation_classe`, `reputation_recolte`, `reputation_forgeron` (% de
+réputation), `prix_marchands` (% de prix d'achat en moins), `temps_recolte` (% de temps de récolte en moins),
+`vitesse_marche` (% de vitesse de marche hors combat, client), `brique_premiere` (avec `element` : % de score à la forge et
+à l'infusion sur les lignes `dommages_` et `resistance_` de l'élément), `radio_mycelium` (groupes des cartes voisines sur la
+minicarte, retour des mini-boss de la zone dans le chat) ; en combat : `dernier_espoir` (% de dégâts, seul debout d'un camp
+d'au moins 2 joueurs ou héros), `droit_de_retrait` (PM au début du tour au contact d'un ennemi), `de_haut` (% de dégâts à
+5 cases ou plus), `reduction_critique` (% de dégâts des critiques reçus en moins), `rancunier` (% de dégâts sur le dernier
+ennemi qui l'a frappé), `tacle_pourcent`, `coeur_emballe` (avec `element` : % de dégâts par sort de l'élément lancé, 5 crans
+au plus), `inebranlable` (ni poussé ni attiré), `reduction_poison` (% de dégâts de poison en moins), `repousse` (% des PV max
+au début du tour, le double sans avoir marché au tour d'avant). `sort` : sort racial, ajouté aux sorts de la Voie. `variante` / `variante_de` : variante d'une race (les Arkhés : `arkhe_givre` a `variante_de: arkhe`), une race à part
 entière dans les données, choisie sous le carrousel de création à la place du choix mâle / femelle.
 
 Les tests vérifient tous ces fichiers (format, `id` égal au nom du fichier, sorts et monstres

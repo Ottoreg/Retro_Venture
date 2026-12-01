@@ -987,7 +987,7 @@ func test_barre_d_action_et_fenetre_des_sorts() -> void:
 
 	# Onglet de la race, puis fermeture par le bouton de menu de la barre.
 	spells._tabs.current_tab = 1
-	assert_eq(spells._list.item_count, 1, "le sort racial")
+	assert_eq(spells._list.item_count, 4, "le sort racial et les 3 passifs de race")
 	assert_eq(spells._selected, world.data.races[world.character.race_id]["sort"])
 	hud.menu_pressed.emit("sorts")
 	assert_false(spells.is_open())

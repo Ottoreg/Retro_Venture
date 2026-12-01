@@ -27,6 +27,7 @@ const COLOR_PIN := Color("ff6a3d")
 const COLOR_OBJECTIVE := Color("ffd23f")
 ## Membres du groupe de joueurs (point) et leurs repères (épingle).
 const COLOR_PARTY := Color("5fd38a")
+const COLOR_RADIO := Color("e0503c")
 ## Largeur / hauteur d'une case, sur la minicarte comme sur la carte du monde (une carte est plus
 ## large que haute) : toujours la même, quitte à faire défiler.
 const MAP_RATIO := 1.6
@@ -77,6 +78,8 @@ class ZoneGrid extends Control:
 	var pin: Dictionary = {}
 	## Objectif de la quête suivie { carte, nom } (voir `QuestLinks.objective_pin`), ou {}.
 	var objective: Dictionary = {}
+	## Radio-mycélium : nombre de groupes de monstres par carte voisine (`ClientState.radio`).
+	var radio: Dictionary = {}
 	## Autres membres du groupe de joueurs : [{ nom, carte, repere }] (voir `party_markers`).
 	var party: Array = []
 	## Copie de l'état du jeu (`ClientState`) : vignettes des cartes (`MapThumbnail`) et icônes
@@ -317,6 +320,7 @@ class ZoneGrid extends Control:
 		_draw_pin(objective, COLOR_OBJECTIVE)
 		_draw_pin(pin, COLOR_PIN, 1)
 		_draw_party()
+		_draw_radio()
 
 	## Grille du monde : le contour des cartes d'une zone (celle de la carte survolée), à mi-écart
 	## autour d'elles, en suivant sa forme.
@@ -350,6 +354,15 @@ class ZoneGrid extends Control:
 			var tall := maxf(0.0, font.get_height(text_size) * 2.0 - box.size.y) / 2.0 if spill > 0.0 else 0.0
 			box = box.grow_individual(spill, tall, spill, tall)
 			_centered_text(font, box, str(zone["nom"]), text_size, GOLD, 2, true)
+
+	## Radio-mycélium : un point rouge par groupe de monstres (6 au plus) en bas à gauche de chaque carte voisine.
+	func _draw_radio() -> void:
+		for map_id: String in radio:
+			if pin_in_grid({"carte": map_id}):
+				var rect := cell_rect(pin_cell({"carte": map_id}))
+				var radius := clampf(minf(rect.size.x, rect.size.y) * 0.06, 1.5, 3.0)
+				for i in mini(6, int(radio[map_id])):
+					draw_circle(rect.position + Vector2(radius * (2.6 * i + 2), rect.size.y - radius * 2), radius, COLOR_RADIO)
 
 	## Membres du groupe : un point vert dans leur case (en bas à droite), leurs repères en épingle verte.
 	func _draw_party() -> void:

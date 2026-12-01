@@ -17,6 +17,28 @@
       }
     ]
   },
+  "passifs_suivants": [
+    {
+      "nom": "Naindustriel",
+      "description": "+10 % de réputation de forgeron.",
+      "effets": [
+        {
+          "type": "reputation_forgeron",
+          "valeur": 10
+        }
+      ]
+    },
+    {
+      "nom": "Barbe protectrice",
+      "description": "−10 % de dégâts des coups critiques reçus.",
+      "effets": [
+        {
+          "type": "reduction_critique",
+          "valeur": 10
+        }
+      ]
+    }
+  ],
   "sort": "nain_fureur_des_profondeurs",
   "carte_depart": "brumerive_1_-1",
   "apparence": {

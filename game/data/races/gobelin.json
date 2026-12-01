@@ -3,9 +3,45 @@
   "nom": "Gobelin",
   "camp": "ennemi",
   "description": "Main-d'œuvre corvéable du Souverain Cendré. Payé en cailloux, nourri de promesses, et franchement pas convaincu par le projet.",
-  "passif": {"nom": "Chapardeur", "description": "+20 prospection et +20 % de brumes en fin de combat.",
-    "effets": [{"type": "prospection", "valeur": 20}, {"type": "ecus", "valeur": 20}]},
+  "passif": {
+    "nom": "Chapardeur",
+    "description": "+20 prospection et +20 % de brumes en fin de combat.",
+    "effets": [
+      {
+        "type": "prospection",
+        "valeur": 20
+      },
+      {
+        "type": "ecus",
+        "valeur": 20
+      }
+    ]
+  },
+  "passifs_suivants": [
+    {
+      "nom": "Syndiqué",
+      "description": "−10 % sur les prix d'achat des marchands (convention collective).",
+      "effets": [
+        {
+          "type": "prix_marchands",
+          "valeur": 10
+        }
+      ]
+    },
+    {
+      "nom": "Droit de retrait",
+      "description": "+1 PM au début de son tour s'il est au contact d'un ennemi.",
+      "effets": [
+        {
+          "type": "droit_de_retrait",
+          "valeur": 1
+        }
+      ]
+    }
+  ],
   "sort": "gobelin_coup_bas",
   "carte_depart": "crasse_roc_0_0",
-  "apparence": {"peau": "6f9a3e"}
+  "apparence": {
+    "peau": "6f9a3e"
+  }
 }

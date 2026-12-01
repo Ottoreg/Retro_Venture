@@ -16,6 +16,30 @@
       }
     ]
   },
+  "passifs_suivants": [
+    {
+      "nom": "Brique première",
+      "description": "+5 % de score à la forge et à l'infusion sur les lignes de Dommages et de Résistance Givre.",
+      "effets": [
+        {
+          "type": "brique_premiere",
+          "element": "givre",
+          "valeur": 5
+        }
+      ]
+    },
+    {
+      "nom": "Cœur qui s'emballe",
+      "description": "Chaque sort Givre lancé donne +2 % de dégâts Givre, 5 fois au plus, tout le combat.",
+      "effets": [
+        {
+          "type": "coeur_emballe",
+          "element": "givre",
+          "valeur": 2
+        }
+      ]
+    }
+  ],
   "sort": "arkhe_eruption_givre",
   "carte_depart": "sylvebrume_0_-1",
   "apparence": {

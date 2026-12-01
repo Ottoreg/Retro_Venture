@@ -513,12 +513,33 @@ func snapshot(id := player_id) -> Dictionary:
 		"relations": relations_view(p),
 		"epuisees": p.instance.depleted.keys(),
 		"parcelles": plots_view(p),
+		"radio": radio_view(p),
 		"admin": p.admin,
 		"pierres_toutes_connues": all_passages_known,
 		"combat": shown.snapshot(fighter.team if fighter != null else Fighter.TEAM_PLAYERS) if shown != null else null,
 		"spectateur": p.watching != null,
 		"chef_combat": p.instance.fighting.get(p.combat_group, "") if p.combat != null else "",
 	}
+
+
+## Radio-mycélium (passif du Mycélien) : groupes de monstres des cartes voisines de sa zone (id → nombre), {} sans le passif.
+@warning_ignore("integer_division")
+func radio_view(p: PlayerState) -> Dictionary:
+	var view := {}
+	var here := _map_coordinates(p.map.id)
+	if here.is_empty() or data.passive_value(p.character, "radio_mycelium") <= 0:
+		return view
+	for step: int in 9:
+		var map_id := "%s_%d_%d" % [here[0], here[1].x + step % 3 - 1, here[1].y + step / 3 - 1]
+		if map_id in map_ids and map_id != p.map.id:
+			view[map_id] = instances[map_id].groups.size() if instances.has(map_id) else available_groups(_load_map(map_id)).size()
+	return view
+
+
+## Zone et position d'une carte d'après son id (« zone_x_y ») : [zone, Vector2i], [] pour une maison ou un donjon.
+static func _map_coordinates(map_id: String) -> Array:
+	var found := RegEx.create_from_string("^(.+)_(-?\\d+)_(-?\\d+)$").search(map_id)
+	return [] if found == null else [found.get_string(1), Vector2i(int(found.get_string(2)), int(found.get_string(3)))]
 
 
 ## Ce que les clients voient d'un groupe : une copie, avec l'âge de son élite plutôt que l'instant
@@ -610,6 +631,8 @@ func _execute_exploration(p: PlayerState, command: Dictionary) -> Array[Dictiona
 			return _sit(p, command)
 		if type == Protocol.CMD_SWITCH_CLASS:
 			return _switch_class(p, command)
+		if type == Protocol.CMD_CHOOSE_RACE_PASSIVE:
+			return _choose_race_passive(p, command)
 		if type == Protocol.CMD_RAISE_SPELL:
 			return _raise_spell(p, command)
 		if type == Protocol.CMD_EQUIP:
@@ -816,7 +839,7 @@ func _talk(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 			"nom": npc["nom"],
 			"case": npc_cell,
 			"repliques": npc["repliques"].duplicate(),
-			"articles": _shop_articles(),
+			"articles": _shop_articles(p.character),
 			"taux_revente": Item.RESALE_RATE,
 		})
 		return events
@@ -1919,14 +1942,15 @@ func _reward(p: PlayerState, ended: Dictionary, gains: Dictionary, factor: float
 			raised[stat_name] = points
 	ended["caracteristiques"] = raised
 	if int(gains["reputation"]) > 0:
-		ended["paliers"] = reputation_events(p.character, int(gains["reputation"]), events)
+		ended["paliers"] = reputation_events(p.character, int(gains["reputation"]), events, data)
 	if int(gains["reputation"]) > 0 or not raised.is_empty():
 		events.append(_character_event(p))
 
 
-## Ajoute de la réputation à la classe active et décrit le gain (EVT_REPUTATION, puis un
-## EVT_REPUTATION_TIER par palier atteint) ; renvoie les paliers atteints.
-static func reputation_events(character: Character, gain: int, events: Array[Dictionary]) -> Array[int]:
+## Ajoute de la réputation à la classe active (+ Héros autoproclamé, passif de race) et décrit le gain (EVT_REPUTATION,
+## puis un EVT_REPUTATION_TIER par palier atteint) ; renvoie les paliers atteints.
+static func reputation_events(character: Character, gain: int, events: Array[Dictionary], data: GameData = null) -> Array[int]:
+	gain = gain * (100 + (data.passive_value(character, "reputation_classe") if data != null else 0)) / 100
 	var reached := character.add_reputation(gain)
 	events.append({"type": Protocol.EVT_REPUTATION, "gain": gain, "reputation": character.reputation(),
 		"palier": character.tier(), "voie": character.voie_id})
@@ -1940,7 +1964,7 @@ static func reputation_events(character: Character, gain: int, events: Array[Dic
 ## passif de race « ecus »). Rien ne se perd : si le sac est plein, le butin y entre en surplus
 ## (`surcharge` dans l'événement) et les combats sont refusés tant qu'on n'a pas fait de la place.
 func _loot(p: PlayerState, ended: Dictionary, drops: Array, coins: int, rng: RandomNumberGenerator, events: Array[Dictionary]) -> void:
-	coins = roundi(coins * (100 + data.passive_value(p.character.race_id, "ecus")) / 100.0)
+	coins = roundi(coins * (100 + data.passive_value(p.character, "ecus")) / 100.0)
 	var found: Array[Dictionary] = []
 	for drop: Dictionary in drops:
 		var template: Dictionary = data.items[drop["objet"]]
@@ -2013,8 +2037,13 @@ func _drop(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 
 # --- Marchands ----------------------------------------------------------------------------------
 
-## Tous les objets du jeu en vente (voir `Item.is_sold`), avec leur prix d'achat.
-func _shop_articles() -> Array:
+## Prix d'achat d'un objet pour ce personnage (Syndiqué, passif de race : % en moins).
+func buy_price(character: Character, template: Dictionary) -> int:
+	return maxi(1, Item.buy_price(template) * (100 - data.passive_value(character, "prix_marchands")) / 100)
+
+
+## Tous les objets du jeu en vente (voir `Item.is_sold`), avec leur prix d'achat pour ce personnage.
+func _shop_articles(character: Character) -> Array:
 	var articles: Array = []
 	for template: Dictionary in data.items.values():
 		if not Item.is_sold(template):
@@ -2027,7 +2056,7 @@ func _shop_articles() -> Array:
 			"niveau": int(template.get("niveau", 1)),
 			"description": template.get("description", ""),
 			"bonus": template.get("bonus", {}).duplicate(true),
-			"prix": Item.buy_price(template),
+			"prix": buy_price(character, template),
 		})
 	articles.sort_custom(_article_order)
 	return articles
@@ -2083,7 +2112,7 @@ func _buy(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 		return _refused(command, Protocol.REASON_UNKNOWN_ITEM)
 	var template: Dictionary = data.items[item_id]
 	var inventory := p.character.inventory
-	var price := Item.buy_price(template) * quantity
+	var price := buy_price(p.character, template) * quantity
 	if price > inventory.ecus:
 		return _refused(command, Protocol.REASON_NOT_ENOUGH_ECUS)
 	# Chaque équipement prend une place ; une ressource s'ajoute à sa pile si on en a déjà.
@@ -2479,6 +2508,16 @@ func _respawn_groups(events: Array[Dictionary]) -> void:
 			instance.wander_times.erase(group_id)
 			if here:
 				events.append({"type": Protocol.EVT_GROUP_RESPAWNED, "carte": map_id, "groupe": composed.duplicate(true)})
+			for boss_id: String in composed["monstres"].filter(func(id: String) -> bool: return data.monsters.get(id, {}).get("boss", false)):
+				_radio_notice(map_id, "%s est de retour : %s." % [data.monsters[boss_id]["nom"], instance.map.display_name], events)
+
+
+## Radio-mycélium : un message aux joueurs de la même zone (préfixe de l'id de carte) qui ont le passif.
+func _radio_notice(map_id: String, text: String, events: Array[Dictionary]) -> void:
+	var zone := _map_coordinates(map_id).slice(0, 1)
+	for p: PlayerState in players.values():
+		if not zone.is_empty() and _map_coordinates(p.map.id).slice(0, 1) == zone and data.passive_value(p.character, "radio_mycelium") > 0:
+			events.append({"type": Protocol.EVT_CHAT, "canal": Chat.LOCAL, "de": "", "auteur": "Radio-mycélium", "texte": text, Protocol.FIELD_FOR: p.id})
 
 
 ## Ressource de la carte du joueur sur cette case (voir `GameData.nodes`), ou {}.
@@ -2660,7 +2699,7 @@ func _harvest(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 		return _refused(command, Protocol.REASON_TOO_FAR)
 	var node := _resource_node(p.instance, cell)
 	p.harvesting = {"case": cell, "fin": clock + Profession.harvest_time(int(node.get("niveau", 1)),
-		p.character.job_rank(node["metier"], "celerite"), p.character.tool_stat(node["metier"], "dexterite") + _plot_bonus(p, 4))}
+		p.character.job_rank(node["metier"], "celerite"), p.character.tool_stat(node["metier"], "dexterite") + _plot_bonus(p, 4) + data.passive_value(p.character, "temps_recolte"))}
 	var events: Array[Dictionary] = [{"type": Protocol.EVT_HARVEST_STARTED, "entite": p.id, "case": cell,
 		"duree": p.harvesting["fin"] - clock}]
 	return events
@@ -2744,7 +2783,7 @@ func _forge(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	var resources: Variant = plan.get("ressources", command.get("ressources"))
 	if typeof(type) != TYPE_STRING or typeof(resources) != TYPE_DICTIONARY:
 		return _refused(command, Protocol.REASON_INVALID_COMMAND)
-	var preview := Forge.preview(type, resources, data.items, p.character, false)
+	var preview := Forge.preview(type, resources, data.items, p.character, false, data.forge_boosts(p.character))
 	var places := {}
 	for key: String in preview["lieux"]:
 		places[key] = Forge.place_word(key, data)
@@ -2811,7 +2850,7 @@ func _infuse(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 		if resource.is_empty() or typeof(command.get("caracteristique")) != TYPE_STRING:
 			return _refused(command, Protocol.REASON_INVALID_COMMAND)
 		var mirror := Character.tier_index(p.character.job_reputation(Forge.JOB)) >= Infusion.MIRROR_TIER
-		var result := Infusion.essence(resource, command["caracteristique"], command.get("parfaite") == true, mirror)
+		var result := Infusion.essence(resource, command["caracteristique"], command.get("parfaite") == true, mirror, data.forge_boosts(p.character))
 		if not result["erreur"].is_empty():
 			return _refused(command, result["erreur"])
 		if inventory.quantity_of(resource["id"]) < int(result["quantite"]):
@@ -3061,7 +3100,7 @@ func _chest_event(p: PlayerState, cell: Vector2i) -> Dictionary:
 ## action de ce palier, et décrit le résultat.
 func _job_event(p: PlayerState, job_id: String, base_gain: int, tier: int, tiered := false) -> Dictionary:
 	var gain := Profession.reputation_gain(base_gain, tier, p.character.job_reputation(job_id),
-		p.character.job_reputation_bonus(data) + p.character.tool_stat(job_id, "sagacite"), tiered)
+		p.character.job_reputation_bonus(data, job_id) + p.character.tool_stat(job_id, "sagacite"), tiered)
 	return _job_view(p, job_id, gain, p.character.add_job_reputation(job_id, gain))
 
 
@@ -3101,6 +3140,18 @@ func _switch_class(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	var events: Array[Dictionary] = [{"type": Protocol.EVT_CLASS_SWITCHED, "entite": p.id, "voie": class_id}]
 	events.append(_character_event(p))
 	return events
+
+
+## Rend actif un passif de race débloqué (hors combat, comme le kit de sorts).
+func _choose_race_passive(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
+	var index: Variant = command.get("passif")
+	if not _is_player_command(p, command) or typeof(index) not in [TYPE_INT, TYPE_FLOAT] or int(index) < 0 \
+			or int(index) >= data.race_passives(p.character.race_id).size():
+		return _refused(command, Protocol.REASON_INVALID_COMMAND)
+	if int(index) >= p.character.unlocked_race_passives():
+		return _refused(command, Protocol.REASON_REPUTATION_TOO_LOW)
+	p.character.race_passive = int(index)
+	return [_character_event(p)]
 
 
 ## Place des points de maîtrise dans un sort de la classe active, ou (`metier`, `competence`) dans une

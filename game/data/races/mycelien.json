@@ -14,6 +14,28 @@
       }
     ]
   },
+  "passifs_suivants": [
+    {
+      "nom": "Radio-mycélium",
+      "description": "Voit sur la minicarte les groupes de monstres des cartes voisines et apprend quand un mini-boss de la zone réapparaît.",
+      "effets": [
+        {
+          "type": "radio_mycelium",
+          "valeur": 1
+        }
+      ]
+    },
+    {
+      "nom": "Repousse",
+      "description": "Régénère 3 % de ses PV max au début de son tour, 6 % s'il n'a pas marché à son tour d'avant.",
+      "effets": [
+        {
+          "type": "repousse",
+          "valeur": 3
+        }
+      ]
+    }
+  ],
   "sort": "mycelien_ragot",
   "carte_depart": "sylvebrume_3_0",
   "apparence": {

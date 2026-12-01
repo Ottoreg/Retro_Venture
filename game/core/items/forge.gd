@@ -195,7 +195,7 @@ static func reveals(character: Character, tier: int) -> bool:
 ## ressources différentes à caractéristique) }.
 ## Le plancher des jets suit la Précision de `character` ; `hide` : cacher ce qu'il ne sait pas lire
 ## (faux pour le serveur et pour un plan, qui montre tout).
-static func preview(type: String, resources: Dictionary, items: Dictionary, character: Character = null, hide := true) -> Dictionary:
+static func preview(type: String, resources: Dictionary, items: Dictionary, character: Character = null, hide := true, boosts := {}) -> Dictionary:
 	var result := {"erreur": "", "palier": 1, "bonus": {}, "cachees": 0, "manquantes": [], "perdues": {}, "lieux": []}
 	if not TYPES.has(type) or not items.has(template_id(type)):
 		result["erreur"] = Protocol.REASON_INVALID_COMMAND
@@ -252,8 +252,8 @@ static func preview(type: String, resources: Dictionary, items: Dictionary, char
 	result["lieux"] = places.keys().filter(func(key: String) -> bool: return 2 * places[key] >= described)
 	var low := ROLL_LOW + ((Profession.skill_value(Profession.TYPE_CRAFT, "precision", character.job_rank(JOB, "precision"))
 		+ character.tool_stat(JOB, "minutie")) / 100.0 if character != null else 0.0)
-	for stat: String in totals:
-		var total: int = mini(line_cap(stat, forge_tier), totals[stat])
+	for stat: String in totals:  # `boosts` : % de score en plus par ligne (`GameData.forge_boosts`).
+		var total: int = mini(line_cap(stat, forge_tier), roundi(totals[stat] * (100 + int(boosts.get(stat, 0))) / 100.0))
 		if tool:
 			total = mini(total, floori(budget * STAT_WEIGHTS[stat]))
 			budget -= ceili(Infusion.score(stat, total))

@@ -61,6 +61,9 @@ func _initialize() -> void:
 		Session.new_character = Character.create("Pendulette", "elfe", "chronomancien")
 		if _action == "sorts_chronomancien":
 			_action = "sorts"  # Fenêtre des sorts du Chronomancien (fiche longue de l'Horloge).
+	if _action == "passifs_race":  # Onglet Race de la fenêtre des sorts : un orc dont une classe est Compagnon.
+		Session.new_character = Character.create("Grokk", "orc", "guerrier")
+		Session.new_character.add_reputation(5000)
 	if _action.begins_with("gobelin") or _action.begins_with("perso_"):
 		# Personnage d'une race et d'une Voie (« perso_elfe_theologue », « gobelin » : gobelin guerrier),
 		# « _combat » au bout : le même en combat.
@@ -427,6 +430,8 @@ func _process(_delta: float) -> bool:
 				jobs._instance_button.button_pressed = true
 		elif _action == "sorts":
 			_scene.get_node("SpellsWindow").toggle()
+		elif _action == "passifs_race":
+			_scene.get_node("SpellsWindow").show_spell(SpellsWindow.RACE_PASSIVE + "1")
 		elif _action in ["carte", "monde"]:
 			if _action == "monde":
 				Options.world_map_zoom = 0

@@ -13,6 +13,28 @@
       }
     ]
   },
+  "passifs_suivants": [
+    {
+      "nom": "Grandes enjambées",
+      "description": "+20 % de vitesse de marche hors combat.",
+      "effets": [
+        {
+          "type": "vitesse_marche",
+          "valeur": 20
+        }
+      ]
+    },
+    {
+      "nom": "Inébranlable",
+      "description": "Ne peut être ni poussé ni attiré.",
+      "effets": [
+        {
+          "type": "inebranlable",
+          "valeur": 1
+        }
+      ]
+    }
+  ],
   "sort": "geant_coup_de_semelle",
   "carte_depart": "brumerive_-1_0",
   "apparence": {

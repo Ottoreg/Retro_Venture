@@ -10,7 +10,8 @@ extends CanvasLayer
 ## survol d'une case donne son nom ; un clic ouvre la carte du monde. Le repère de quête
 ## (`Session.quest_pin`) y est une épingle, ou une flèche au bord s'il est plus loin (dans le monde : les zones voisines se touchent) ;
 ## l'objectif de la quête suivie aussi, en jaune (`QuestLinks.objective_pin`) ; les membres du groupe
-## de joueurs en points verts, leurs repères en épingles vertes (`WorldMapWindow.party_markers`).
+## de joueurs en points verts, leurs repères en épingles vertes (`WorldMapWindow.party_markers`) ; les groupes de monstres des cartes
+## voisines en points rouges (Radio-mycélium, passif du Mycélien : `ClientState.radio`).
 
 ## Clic sur la minicarte.
 signal pressed
@@ -134,6 +135,7 @@ func refresh() -> void:
 	_grid.pin = Session.quest_pin
 	_grid.objective = QuestLinks.objective_pin(world)
 	_grid.party = WorldMapWindow.party_markers(world)
+	_grid.radio = world.radio
 	_grid.world = world
 	_refresh_flag(coordinates)
 	_place()

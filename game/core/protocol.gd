@@ -9,7 +9,7 @@ extends RefCounted
 
 ## Version du protocole, vérifiée à la connexion : à augmenter à chaque changement incompatible
 ## d'une commande ou d'un événement.
-const VERSION := 29
+const VERSION := 30
 
 # --- Commandes (client → noyau) ---
 
@@ -26,6 +26,9 @@ const CMD_TALK := "parler"
 ## Exploration : rendre une autre classe active (hors combat ; une classe pas encore commencée
 ## demande `Character.NEW_CLASS_REPUTATION` dans une autre). { type, entite: String, voie: String }
 const CMD_SWITCH_CLASS := "changer_voie"
+## Exploration : rendre actif un passif de race débloqué (`Character.unlocked_race_passives`, GDD § 4.2).
+## { type, entite: String, passif: int (0 à 2) }
+const CMD_CHOOSE_RACE_PASSIVE := "choisir_passif"
 ## Exploration : placer des points de maîtrise pour monter d'un rang un sort de la classe active
 ## ({ type, entite: String, sort: String }) ou une compétence de métier ({ type, entite, metier: String,
 ## competence: String }, voir `Profession.SKILLS`).

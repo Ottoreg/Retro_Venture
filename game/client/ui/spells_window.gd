@@ -6,6 +6,8 @@ extends CanvasLayer
 
 const GOLD := Color(0.95, 0.76, 0.3)
 const CLASS_SPELL_SLOTS := 20
+## Préfixe des passifs de race listés dans l'onglet de la race (suivi de leur index).
+const RACE_PASSIVE := "passif_race_"
 const TARGET_NAMES := {"ennemis": "ennemis", "allies": "alliés"}
 const ELEMENT_NAMES := {"acier": "Acier (Force)", "flamme": "Flamme (Intelligence)", "givre": "Givre (Perception)", "tempete": "Tempête (Agilité)",
 	"sacre": "Sacré (Force et Intelligence)", "impie": "Impie (Agilité et Perception)"}
@@ -297,6 +299,14 @@ func _update_families() -> void:
 	var race_spells: Array[Spell] = []
 	if data.spells.has(race.get("sort", "")):
 		race_spells.append(data.spells[race["sort"]])
+	var passives := data.race_passives(character.race_id)
+	for i in passives.size():  # Passifs de race (GDD § 4.2) : un seul actif, les autres débloqués par le palier des classes.
+		var shown := Spell.new()
+		shown.id = RACE_PASSIVE + str(i)
+		shown.display_name = "%s (%s)" % [passives[i]["nom"], "actif" if passives[i] == data.active_passive(character)
+			else "passif" if i < character.unlocked_race_passives() else "verrouillé"]
+		shown.description = passives[i].get("description", "")
+		race_spells.append(shown)
 	families.append({"nom": "Race : %s" % race.get("nom", "?"), "sorts": race_spells})
 	var weapon := world.character.inventory.equipped_entry("arme")
 	if not weapon.is_empty() and data.items.has(weapon["objet"]):
@@ -346,6 +356,17 @@ func _show(spell: Spell) -> void:
 func _show_mastery(spell: Spell) -> void:
 	var character := map_view.world.character
 	var data := map_view.world.data
+	if spell.id.begins_with(RACE_PASSIVE):  # Passif de race : le rendre actif, hors combat, une fois débloqué.
+		var index := int(spell.id.trim_prefix(RACE_PASSIVE))
+		var tier := Character.tier_name(Character.RACE_PASSIVE_TIERS[index])
+		var active: bool = data.race_passives(character.race_id)[index] == data.active_passive(character)
+		_mastery_row.visible = true
+		_mastery_label.text = "Passif de race actif" if active else "Débloqué : une de vos classes est %s" % tier \
+			if index < character.unlocked_race_passives() else "Se débloque quand une de vos classes atteint %s" % tier
+		_mastery_button.text = "Rendre actif"
+		UiTheme.lock(_mastery_button, "Déjà actif." if active else "Pas encore débloqué." if index >= character.unlocked_race_passives()
+			else "Seulement hors combat." if map_view.world.in_combat() else "")
+		return
 	_mastery_row.visible = spell.id in data.masterable_spells(character.voie_id, character.reputation())
 	if not _mastery_row.visible:
 		return
@@ -361,7 +382,8 @@ func _show_mastery(spell: Spell) -> void:
 
 
 func _on_mastery_pressed() -> void:
-	map_view.send_command({"type": Protocol.CMD_RAISE_SPELL, "entite": map_view.world.player_id, "sort": _selected})
+	map_view.send_command({"type": Protocol.CMD_CHOOSE_RACE_PASSIVE, "entite": map_view.world.player_id, "passif": int(_selected.trim_prefix(RACE_PASSIVE))}
+		if _selected.begins_with(RACE_PASSIVE) else {"type": Protocol.CMD_RAISE_SPELL, "entite": map_view.world.player_id, "sort": _selected})
 
 
 func _on_tab_changed(_index: int) -> void:

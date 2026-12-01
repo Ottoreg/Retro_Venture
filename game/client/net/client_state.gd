@@ -54,6 +54,8 @@ var _depleted: Dictionary = {}
 var _fights: Dictionary = {}
 ## Groupe de joueurs : { chef, membres: [{ id, nom, niveau, race, voie, absent }] } (voir `World._party_view`).
 var party: Dictionary = {"chef": "", "membres": []}
+## Radio-mycélium : groupes de monstres des cartes voisines (id → nombre, voir `World.radio_view`).
+var radio: Dictionary = {}
 ## Mode héros (GDD § 4.6) : l'équipe, [{ id, nom, race, voie, controle }] (vide hors de ce mode).
 var heroes: Array = []
 ## Mode admin activé (commande `Protocol.CMD_ADMIN`).
@@ -102,6 +104,7 @@ func load_snapshot(snapshot: Dictionary) -> void:
 	for fight: Dictionary in snapshot.get("combats", []):
 		_fights[fight["groupe"]] = fight
 	party = snapshot.get("groupe_joueurs", {"chef": "", "membres": []})
+	radio = snapshot.get("radio", {})
 	heroes = snapshot.get("heros", [])
 	relations = snapshot.get("relations", {"amis": [], "ignores": []})
 	combat = null

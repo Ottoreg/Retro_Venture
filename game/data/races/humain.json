@@ -3,8 +3,41 @@
   "nom": "Humain",
   "camp": "allie",
   "description": "Persuadés d'être les héros de l'histoire. Ils n'ont pas complètement tort, mais pas complètement raison non plus.",
-  "passif": {"nom": "Polyvalence", "description": "+10 % de réputation de métier.", "effets": [{"type": "reputation_metier", "valeur": 10}]},
+  "passif": {
+    "nom": "Polyvalence",
+    "description": "+10 % de réputation de métier.",
+    "effets": [
+      {
+        "type": "reputation_metier",
+        "valeur": 10
+      }
+    ]
+  },
+  "passifs_suivants": [
+    {
+      "nom": "Héros autoproclamé",
+      "description": "+5 % de réputation de classe.",
+      "effets": [
+        {
+          "type": "reputation_classe",
+          "valeur": 5
+        }
+      ]
+    },
+    {
+      "nom": "Le dernier espoir",
+      "description": "+10 % de dégâts quand il est le dernier allié debout (si son camp comptait au moins 2 joueurs ou héros).",
+      "effets": [
+        {
+          "type": "dernier_espoir",
+          "valeur": 10
+        }
+      ]
+    }
+  ],
   "sort": "humain_ralliement",
   "carte_depart": "brumerive_0_0",
-  "apparence": {"peau": "f0c8a0"}
+  "apparence": {
+    "peau": "f0c8a0"
+  }
 }

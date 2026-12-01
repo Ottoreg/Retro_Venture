@@ -349,7 +349,13 @@ débloqué dès la création, le 2e quand une première classe du personnage att
 fois**, choisi par le joueur et changé **seulement hors combat**, comme le kit de sorts. Le passif du
 tableau des races ci-dessous est le 1er ; les 2e et 3e (validés le 15/11/2026) suivent, un de combat et un hors
 combat par race, tous du même ordre de puissance (5 à 10 %) : le choix reste une question de style.
-Valeurs provisoires, passe d'équilibrage plus tard (demande de l'auteur).
+Valeurs provisoires, passe d'équilibrage plus tard (demande de l'auteur). **Codés le 01/12/2026** : le choix se fait
+dans la fenêtre des sorts (onglet de la race, bouton « Rendre actif », hors combat) ; une classe quelconque au palier
+suffit. Précisions de codage : *Le dernier espoir* seulement si son camp comptait au moins 2 joueurs ou héros (sinon il
+serait permanent en solo) ; *Rancunier* : le dernier ennemi qui lui a infligé des dégâts directs ; *Barbe protectrice* :
+un coup critique reçu fait 10 % de moins ; *Repousse* : « n'a pas bougé » = n'a pas marché (être poussé ne compte pas) ;
+*Syndiqué* : à l'achat seulement ; *Radio-mycélium* : un point rouge par groupe sur les cartes voisines de la minicarte (mis à
+jour à chaque changement de carte), un message dans le chat quand un mini-boss de la zone réapparaît.
 
 | Race | 2e passif (Compagnon) | 3e passif (Maître) |
 |---|---|---|

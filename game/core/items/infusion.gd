@@ -46,8 +46,8 @@ static func value_of(stat: String, points: float) -> int:
 
 
 ## Essence tirée de `resource` : { erreur, quantite, essence: { caracteristique, valeur, parfaite } }. `stat` : une
-## caractéristique de la ressource, ou un de ses miroirs (`mirror_allowed` : palier Maître).
-static func essence(resource: Dictionary, stat: String, perfect: bool, mirror_allowed: bool) -> Dictionary:
+## caractéristique de la ressource, ou un de ses miroirs (`mirror_allowed` : palier Maître). `boosts` : % en plus par ligne.
+static func essence(resource: Dictionary, stat: String, perfect: bool, mirror_allowed: bool, boosts := {}) -> Dictionary:
 	var stats := Forge.stats_of(resource)
 	var source := stat if stat in stats else ""
 	for candidate: String in stats:
@@ -56,7 +56,7 @@ static func essence(resource: Dictionary, stat: String, perfect: bool, mirror_al
 	if source.is_empty() or (source != stat and not mirror_allowed):
 		return {"erreur": Protocol.REASON_INVALID_COMMAND}
 	var base := int(resource.get("valeur", Forge.value(source, int(resource.get("niveau", 1)), resource.get("rarete") == "rare")))
-	var value := base if source == stat else value_of(stat, score(source, base))
+	var value := roundi((base if source == stat else value_of(stat, score(source, base))) * (100 + int(boosts.get(stat, 0))) / 100.0)
 	return {"erreur": "" if value > 0 else Protocol.REASON_INVALID_COMMAND,
 		"quantite": int(QUANTITIES.get(resource.get("rarete", "commun"), 20)) * (PERFECT_FACTOR if perfect else 1),
 		"essence": {"caracteristique": stat, "valeur": value, "parfaite": perfect}}

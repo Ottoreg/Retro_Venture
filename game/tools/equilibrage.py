@@ -389,6 +389,11 @@ def classes_md():
                     [["**%s**" % r["nom"], r.get("camp", ""), r.get("carte_depart", ""), r.get("passif", {}).get("nom", "—"),
                       ", ".join("%s %+d" % (e["type"], e["valeur"]) for e in r.get("passif", {}).get("effets", [])),
                       sorts[r["sort"]]["nom"] if r.get("sort") in sorts else "—"] for r in races.values()])
+    lignes += ["Passifs suivants (GDD § 4.2) : le 2e quand une classe atteint Compagnon, le 3e à Maître ; un seul actif.", ""]
+    lignes += table(["Race", "2e passif (Compagnon)", "3e passif (Maître)"],
+                    [["**%s**%s" % (r["nom"], " " + r["variante"] if r.get("variante") else "")] + ["%s (%s)" % (p["nom"], ", ".join(
+                        "%s %+d" % (e["type"], e["valeur"]) for e in p.get("effets", []))) for p in r.get("passifs_suivants", [])]
+                     for r in races.values()])
     lignes += table(["Sort de race", "Caractéristiques", "Effets", "Maîtrise"],
                     [["**%s**" % sorts[r["sort"]]["nom"], caracteristiques_sort(sorts[r["sort"]]), effets(sorts[r["sort"]]["effets"]),
                       texte_maitrise(sorts[r["sort"]])] for r in races.values() if r.get("sort") in sorts])

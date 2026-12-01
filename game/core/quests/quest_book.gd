@@ -324,7 +324,7 @@ func _finish(quest_id: String, events: Array[Dictionary]) -> void:
 	events.append({"type": Protocol.EVT_QUEST_DONE, "quete": quest_id, "nom": quest["nom"], "reputation": gain, "ecus": ecus,
 		"objets": World._merged_loot(found)})
 	if gain > 0:
-		World.reputation_events(player.character, gain, events)
+		World.reputation_events(player.character, gain, events, world.data)
 	events.append_array(world._inventory_events(player))
 	# Une quête finie peut en débloquer d'autres : la suivante de la chaîne est suivie d'office.
 	if _log().tracked.is_empty() and not _log().active_ids().is_empty():

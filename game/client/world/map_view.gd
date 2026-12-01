@@ -1034,8 +1034,8 @@ func _log_line(event: Dictionary) -> String:
 		Protocol.EVT_STATUS:
 			if event["effet"] == Spell.EFFECT_SHIELD:
 				return "%s gagne %s" % [who, _colored("%d de bouclier" % event["valeur"], event.get("element", ""))]
-			if event["effet"] == Spell.EFFECT_GAIN_PA:
-				return "%s gagne [color=#%s]%d PA[/color]" % [who, LOG_BONUS, event["valeur"]]
+			if event["effet"] in [Spell.EFFECT_GAIN_PA, "gain_pm"]:
+				return "%s gagne [color=#%s]%d %s[/color]" % [who, LOG_BONUS, event["valeur"], "PA" if event["effet"] == Spell.EFFECT_GAIN_PA else "PM"]
 			if event["effet"] == "devastation":
 				return "%s perd [color=#%s]%d PV max[/color] (dégâts dévastateurs)" % [who, LOG_MALUS, event["valeur"]]
 			if event["effet"] == "tacle":
@@ -1491,7 +1491,8 @@ func _apply(event: Dictionary) -> float:
 			return 0.0
 		_walk_actor = actor_id
 		_walk_path = path.duplicate()
-		_walk_speed = walk_speed(path.size())
+		_walk_speed = walk_speed(path.size()) * ((100 + world.data.passive_value(world.character, "vitesse_marche")) / 100.0
+			if actor_id == world.player_id and mode != Mode.COMBAT and world.data != null else 1.0)  # Grandes enjambées (Géant).
 		combat_state_changed.emit()
 		return -1.0
 	if type in [Protocol.EVT_PARTY, Protocol.EVT_PARTY_INVITE, Protocol.EVT_PARTY_DECLINED, Protocol.EVT_CHAT,
@@ -1649,7 +1650,8 @@ func _apply(event: Dictionary) -> float:
 		var affected: Dictionary = _actors[event["entite"]]
 		affected["pa"] = event["pa"]
 		affected["pm"] = event["pm"]
-		var label := "+%d PA" % event["valeur"] if event["effet"] == Spell.EFFECT_GAIN_PA else "-%d PM" % event["valeur"]
+		var label := "+%d PA" % event["valeur"] if event["effet"] == Spell.EFFECT_GAIN_PA else "+%d PM" % event["valeur"] if event["effet"] == "gain_pm" \
+			else "-%d PM" % event["valeur"]
 		var color := Color(0.55, 0.8, 1.0)
 		if event["effet"] == Spell.EFFECT_SHIELD:
 			affected["bouclier"] = event["bouclier"]

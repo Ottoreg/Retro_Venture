@@ -85,7 +85,7 @@ static func forge_lines(template: Dictionary, data: GameData, character: Charact
 			return lines
 		var details := roll_lines(plan["jets"], plan["bonus"]) + InventoryWindow.attack_lines(Item.entry_template({"objet": Forge.template_id(plan["type"]),
 			"forge": {"nom": "", "artisan": "", "palier": plan["palier"], "bonus": plan["bonus"]}}, data.items)) if plan.has("jets") \
-			else InventoryWindow.bonus_range_lines(Forge.preview(plan["type"], plan["ressources"], data.items, character, false)["bonus"])
+			else InventoryWindow.bonus_range_lines(Forge.preview(plan["type"], plan["ressources"], data.items, character, false, data.forge_boosts(character))["bonus"])
 		for line in details:
 			lines.append("  " + line)
 	return lines
@@ -184,7 +184,7 @@ func _show_essence() -> void:
 				_stat_choice.select(_stat_choice.item_count - 1)
 	_essence_text.text = "Cliquez une ressource du sac."
 	if not resource.is_empty() and _stat_choice.item_count > 0:
-		var result := Infusion.essence(resource, _stat_choice.get_item_metadata(_stat_choice.selected), _perfect.button_pressed, mirror)
+		var result := Infusion.essence(resource, _stat_choice.get_item_metadata(_stat_choice.selected), _perfect.button_pressed, mirror, map_view.world.data.forge_boosts(map_view.world.character))
 		_essence_text.text = "%s : %d en stock, %d par essence\n\n%s" % [resource["nom"], inventory.quantity_of(_source), result.get("quantite", 0),
 			"Essence obtenue : %s\nRéussite à l'infusion : %d %%" % [Infusion.essence_name(result["essence"]), _chance(result["essence"])] if result["erreur"].is_empty() else "Impossible : valeur nulle."]
 
@@ -264,9 +264,9 @@ func _show_preview() -> void:
 		_warn_lost({}, false)
 		UiTheme.lock(_forge_button, _forge_refusal(""))
 		return
-	var preview := Forge.preview(_type, _chosen, data.items, map_view.world.character, plan.is_empty())
+	var preview := Forge.preview(_type, _chosen, data.items, map_view.world.character, plan.is_empty(), data.forge_boosts(map_view.world.character))
 	# Adjectifs et élément d'attaque d'après toutes les lignes, même cachées : ils laissent deviner l'objet.
-	var complete := Forge.preview(_type, _chosen, data.items, map_view.world.character, false)
+	var complete := Forge.preview(_type, _chosen, data.items, map_view.world.character, false, data.forge_boosts(map_view.world.character))
 	var full: Dictionary = complete["bonus"]
 	var places := {}
 	for key: String in complete["lieux"]:

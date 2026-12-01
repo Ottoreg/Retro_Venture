@@ -89,6 +89,24 @@ point(s) de caractéristique (avant ralentissement).
 | **Orc** | ennemi | crasse_roc_3_0 | Peau épaisse | reduction_melee +10 | Cri de guerre |
 | **Squelette** | ennemi | crasse_roc_0_-1 | Déjà mort | deja_mort +1 | Remonter les os |
 
+Passifs suivants (GDD § 4.2) : le 2e quand une classe atteint Compagnon, le 3e à Maître ; un seul actif.
+
+| Race | 2e passif (Compagnon) | 3e passif (Maître) |
+|---|---|---|
+| **Arkhé** Flamme | Brique première (brique_premiere +5) | Cœur qui s'emballe (coeur_emballe +2) |
+| **Arkhé** Acier | Brique première (brique_premiere +5) | Cœur qui s'emballe (coeur_emballe +2) |
+| **Arkhé** Givre | Brique première (brique_premiere +5) | Cœur qui s'emballe (coeur_emballe +2) |
+| **Arkhé** Tempête | Brique première (brique_premiere +5) | Cœur qui s'emballe (coeur_emballe +2) |
+| **Elfe** | Lignée ancienne (reputation_recolte +10) | De haut (de_haut +5) |
+| **Géant** | Grandes enjambées (vitesse_marche +20) | Inébranlable (inebranlable +1) |
+| **Gobelin** | Syndiqué (prix_marchands +10) | Droit de retrait (droit_de_retrait +1) |
+| **Humain** | Héros autoproclamé (reputation_classe +5) | Le dernier espoir (dernier_espoir +10) |
+| **Mycélien** Amanite | Radio-mycélium (radio_mycelium +1) | Repousse (repousse +3) |
+| **Mycélien** Girolle | Radio-mycélium (radio_mycelium +1) | Repousse (repousse +3) |
+| **Nain** | Naindustriel (reputation_forgeron +10) | Barbe protectrice (reduction_critique +10) |
+| **Orc** | Rancunier (rancunier +5) | Brute (tacle_pourcent +10) |
+| **Squelette** | Pas d'estomac (reduction_poison +50) | Sans muscles à fatiguer (temps_recolte +10) |
+
 | Sort de race | Caractéristiques | Effets | Maîtrise |
 |---|---|---|---|
 | **Éruption** | 3 PA, portée soi, cercle de rayon 1, sans ligne de vue, 1/tour, relance 3 t. | 4–7 Flamme aux ennemis | — |

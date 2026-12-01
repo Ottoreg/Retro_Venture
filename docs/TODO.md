@@ -38,7 +38,9 @@
   - [x] Races de l'alpha (Humain, Gobelin, Elfe) et structure en trois camps (§ 3.4)
   - [ ] Choisir les noms de peuple des 9 races (§ 4.2)
   - [x] Concevoir les 2e et 3e passifs de chaque race (règle : 3 passifs, débloqués à la création, au 1er Compagnon et au 1er Maître, un seul actif, changé hors combat ; § 4.2)
-  - [ ] Coder les passifs de race (choix du passif actif hors combat) et passe d'équilibrage de leur puissance
+  - [x] Coder les passifs de race (01/12/2026 : `passifs_suivants`, commande `choisir_passif`, protocole v30, onglet Race de la
+    fenêtre des sorts, `tests/core/test_passifs_race.gd`)
+  - [ ] Passe d'équilibrage de la puissance des passifs de race
   - [x] Nom des spécialisations opposées : **Voie Miroir** (§ 5.3)
   - [ ] Revoir les noms du monde, des Reliques et du méchant dans le ton parodique (§ 3)
   - [x] Reliques : huit bagues tenues par les Hérauts Cendrés, une par peuple ou presque (§ 3.3)
@@ -686,10 +688,10 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
 ### Races et classes
 - [ ] Race **Nain** (allié) : passif *Têtu comme une mule* et sort *Fureur des profondeurs* faits (26/11/2026), zone de départ et chaîne d'acte I
 - [ ] Race **Orc** (ennemi) : passif *Peau épaisse*, sort *Cri de guerre*, zone de départ et chaîne d'acte I
-- [ ] Race **Arkhé** (neutre, remplace le Semi-homme depuis le 19/11/2026) : *Cœur élémentaire* et *Éruption* faits (variante Flamme) ; 2e et 3e passifs définis le 26/11/2026 (*Brique première*, *Cœur qui s'emballe*, à coder), variantes Acier, Tempête et Givre, sous-zone et quêtes de race
+- [ ] Race **Arkhé** (neutre, remplace le Semi-homme depuis le 19/11/2026) : *Cœur élémentaire* et *Éruption* faits (variante Flamme) ; 2e et 3e passifs définis le 26/11/2026 (*Brique première*, *Cœur qui s'emballe*, codés le 01/12/2026), variantes Acier, Tempête et Givre, sous-zone et quêtes de race
 - [ ] Race **Géant** (allié) : bonus, passif *Carrure*, sort *Coup de semelle*, assemblage agrandi (≈ 1,25×), zone de départ et chaîne d'acte I
 - [ ] Race **Squelette** (ennemi, mort-vivant) : passif *Déjà mort*, sort *Remonter les os*, assemblage squelette, zone de départ et chaîne d'acte I
-- [ ] Race **Mycélien** (neutre, remplace le Lutin depuis le 23/11/2026) : formes cèpe, girolle et amanite (à la place du choix mâle / femelle) ; **amanite (`mycelien`) et girolle (`mycelien_girolle`) jouables le 25/11/2026** (sprites PixelLab recoloriés par Voie, départ au Bois-Farceur, sans passif ni sort) ; *Sporée* et *Ragot* codés le 26/11/2026, 2e et 3e passifs définis (*Radio-mycélium*, *Repousse*, à coder) ; reste le cèpe (sprites à déposer), quêtes de race du Bois-Farceur produites le 25/11/2026 (`sz_bois_farceur.py`)
+- [ ] Race **Mycélien** (neutre, remplace le Lutin depuis le 23/11/2026) : formes cèpe, girolle et amanite (à la place du choix mâle / femelle) ; **amanite (`mycelien`) et girolle (`mycelien_girolle`) jouables le 25/11/2026** (sprites PixelLab recoloriés par Voie, départ au Bois-Farceur, sans passif ni sort) ; *Sporée* et *Ragot* codés le 26/11/2026, 2e et 3e passifs définis (*Radio-mycélium*, *Repousse*, codés le 01/12/2026) ; reste le cèpe (sprites à déposer), quêtes de race du Bois-Farceur produites le 25/11/2026 (`sz_bois_farceur.py`)
 - [ ] Squelette : variantes selon la race d'avant la mort (petit squelette de taille humaine, grand squelette de taille du Géant) à la place du choix mâle / femelle (23/11/2026)
 - [ ] Différencier les races proches (Nain / Orc) et valider leurs noms de peuple (GDD § 4.2)
 - [ ] Voies de corps à corps : **Paladin** (guerrier sacré) et **Myrmidon** (guerrier tank)

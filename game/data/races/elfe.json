@@ -3,8 +3,41 @@
   "nom": "Elfe",
   "camp": "neutre",
   "description": "« Ce n'est pas notre guerre. » Ils le disent depuis trois siècles, avec une très belle diction.",
-  "passif": {"nom": "Œil perçant", "description": "+1 portée sur les sorts à distance.", "effets": [{"type": "portee", "valeur": 1}]},
+  "passif": {
+    "nom": "Œil perçant",
+    "description": "+1 portée sur les sorts à distance.",
+    "effets": [
+      {
+        "type": "portee",
+        "valeur": 1
+      }
+    ]
+  },
+  "passifs_suivants": [
+    {
+      "nom": "Lignée ancienne",
+      "description": "+10 % de réputation dans les métiers de récolte.",
+      "effets": [
+        {
+          "type": "reputation_recolte",
+          "valeur": 10
+        }
+      ]
+    },
+    {
+      "nom": "De haut",
+      "description": "+5 % de dégâts sur les cibles à 5 cases ou plus.",
+      "effets": [
+        {
+          "type": "de_haut",
+          "valeur": 5
+        }
+      ]
+    }
+  ],
   "sort": "elfe_pas_leger",
   "carte_depart": "sylvebrume_0_0",
-  "apparence": {"peau": "f3dcc4"}
+  "apparence": {
+    "peau": "f3dcc4"
+  }
 }

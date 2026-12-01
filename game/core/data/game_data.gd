@@ -35,9 +35,19 @@ const CAMPS := ["allie", "ennemi", "neutre"]
 ## Effets de passif de race gérés : portée des sorts, % d'XP de métier en plus, prospection en
 ## plus, % de brumes de fin de combat en plus ; en combat (`Fighter.passives`), % de dégâts de mêlée reçus en moins
 ## et survie à un coup fatal une fois par combat ; % de PV max en plus (`Character.max_hp`) ; % de puissance et de
-## résistance dans un élément (`coeur_elementaire`, champ « element » : Cœur élémentaire de l'Arkhé).
+## résistance dans un élément (`coeur_elementaire`, champ « element » : Cœur élémentaire de l'Arkhé). 2e et 3e passifs
+## (GDD § 4.2) : % de réputation de classe, de récolte ou de forgeron, % de prix d'achat en moins, % de temps de récolte en
+## moins, % de vitesse de marche, % de score de forge et d'infusion dans un élément (`brique_premiere`), Radio-mycélium ;
+## en combat (`RACE_COMBAT_PASSIVES`), voir `Combat`.
 const PASSIVE_EFFECTS := ["portee", "reputation_metier", "prospection", "ecus", "reduction_melee", "deja_mort", "pv_max", "coeur_elementaire",
-	"sporee", "retrait_pa", "retrait_pm"]
+	"sporee", "retrait_pa", "retrait_pm", "reputation_classe", "reputation_recolte", "reputation_forgeron", "prix_marchands", "temps_recolte",
+	"vitesse_marche", "brique_premiere", "radio_mycelium", "dernier_espoir", "droit_de_retrait", "de_haut", "reduction_critique", "rancunier",
+	"tacle_pourcent", "coeur_emballe", "inebranlable", "reduction_poison", "repousse"]
+## Passifs de race copiés dans `Fighter.passives` (valeur de l'effet).
+const RACE_COMBAT_PASSIVES := ["reduction_melee", "deja_mort", "sporee", "dernier_espoir", "droit_de_retrait", "de_haut", "reduction_critique",
+	"rancunier", "tacle_pourcent", "inebranlable", "reduction_poison", "repousse"]
+## Effets de passif de race qui portent un « element ».
+const ELEMENT_PASSIVES := ["coeur_elementaire", "brique_premiere", "coeur_emballe"]
 ## Caractéristiques d'un monstre (facultatives dans « caracteristiques », 0 par défaut) : comme
 ## celles des joueurs, +1 % de dégâts de leur élément par point.
 const MONSTER_STATS := ["force", "intelligence", "perception", "agilite"]
@@ -304,19 +314,22 @@ static func validate_race(data: Dictionary, known_spells: Dictionary) -> PackedS
 		errors.append("« camp » doit valoir %s" % str(CAMPS))
 	if data.has("bonus"):
 		errors.append("« bonus » n'existe plus : une race ne donne pas de caractéristiques, seulement son passif et son sort")
-	var passive: Variant = data.get("passif", {})
-	if typeof(passive) != TYPE_DICTIONARY or typeof(passive.get("nom")) != TYPE_STRING:
-		errors.append("« passif » doit être un objet avec un « nom »")
-	else:
+	var passives: Variant = [data.get("passif")] + (data.get("passifs_suivants", []) if typeof(data.get("passifs_suivants", [])) == TYPE_ARRAY else [null])
+	for passive: Variant in passives:
+		if typeof(passive) != TYPE_DICTIONARY or typeof(passive.get("nom")) != TYPE_STRING:
+			errors.append("« passif » et « passifs_suivants » : objets avec un « nom » attendus")
+			continue
 		var effects: Variant = passive.get("effets", [])
 		var valid := typeof(effects) == TYPE_ARRAY
 		if valid:
 			for effect: Variant in effects:
 				valid = valid and typeof(effect) == TYPE_DICTIONARY and str(effect.get("type")) in PASSIVE_EFFECTS \
 					and Spell._is_int_at_least(effect.get("valeur"), 1) \
-					and (effect.get("type") != "coeur_elementaire" or effect.get("element") in Spell.ELEMENTS)
+					and (effect.get("type") not in ELEMENT_PASSIVES or effect.get("element") in Spell.ELEMENTS)
 		if not valid:
-			errors.append("« passif.effets » : liste de { type, valeur } attendue, types gérés : %s" % str(PASSIVE_EFFECTS))
+			errors.append("« %s » : effets { type, valeur } attendus, types gérés : %s" % [passive["nom"], str(PASSIVE_EFFECTS)])
+	if passives.size() > Character.RACE_PASSIVE_TIERS.size():
+		errors.append("« passifs_suivants » : %d au plus" % (Character.RACE_PASSIVE_TIERS.size() - 1))
 	if data.has("sort") and not known_spells.has(data["sort"]):
 		errors.append("sort racial inconnu : %s" % str(data["sort"]))
 	if typeof(data.get("carte_depart")) != TYPE_STRING:
@@ -570,13 +583,36 @@ func create_player(voie_id: String, fighter_id: String, player_name: String) -> 
 	return _create_fighter(voies[voie_id], fighter_id, player_name, Fighter.TEAM_PLAYERS)
 
 
-## Somme des effets de passif d'une race pour ce type (`PASSIVE_EFFECTS`), 0 sans passif.
-func passive_value(race_id: String, effect_type: String) -> int:
-	var total := 0
-	for effect: Dictionary in races.get(race_id, {}).get("passif", {}).get("effets", []):
+## Passifs d'une race : le 1er (« passif »), puis « passifs_suivants » (GDD § 4.2).
+func race_passives(race_id: String) -> Array:
+	var race: Dictionary = races.get(race_id, {})
+	return ([race["passif"]] if race.has("passif") else []) + race.get("passifs_suivants", [])
+
+
+## Passif de race actif du personnage (`Character.race_passive`), le 1er s'il n'est pas débloqué.
+func active_passive(character: Character) -> Dictionary:
+	var passives := race_passives(character.race_id)
+	var index := character.race_passive if character.race_passive < character.unlocked_race_passives() else 0
+	return passives[index] if index < passives.size() else {}
+
+
+## Effet de ce type du passif de race actif du personnage, {} sans.
+func passive_effect(character: Character, effect_type: String) -> Dictionary:
+	for effect: Dictionary in active_passive(character).get("effets", []):
 		if effect.get("type") == effect_type:
-			total += int(effect.get("valeur", 0))
-	return total
+			return effect
+	return {}
+
+
+## Valeur de l'effet de ce type du passif de race actif (`PASSIVE_EFFECTS`), 0 sans.
+func passive_value(character: Character, effect_type: String) -> int:
+	return int(passive_effect(character, effect_type).get("valeur", 0))
+
+
+## Bonus en % de score à la forge et à l'infusion par ligne (Brique première de l'Arkhé).
+func forge_boosts(character: Character) -> Dictionary:
+	var brick := passive_effect(character, "brique_premiere") if character != null else {}
+	return {} if brick.is_empty() else {"dommages_" + brick["element"]: int(brick["valeur"]), "resistance_" + brick["element"]: int(brick["valeur"])}
 
 
 ## Combattant d'un personnage joueur : Voie, caractéristiques, sort et passif de race.
@@ -603,14 +639,14 @@ func create_character_fighter(character: Character, fighter_id: String) -> Fight
 	var race: Dictionary = races.get(character.race_id, {})
 	if race.has("sort") and spells.has(race["sort"]):
 		fighter.spells.append(spells[race["sort"]])
-	fighter.range_bonus = passive_value(character.race_id, "portee")
+	fighter.range_bonus = passive_value(character, "portee")
 	# Élevage (GDD § 10.3) : Apprivoiser tant qu'on a un licol ; bonus du palier d'éleveur et de la compétence.
 	if character.inventory.quantity_of(Combat.TAME_ITEM) > 0 and spells.has(Combat.TAME_SPELL):
 		fighter.spells.append(spells[Combat.TAME_SPELL])
 	fighter.tame_bonus = Combat.TAME_PER_TIER * Character.tier_index(character.job_reputation(Combat.TAME_JOB)) \
 		+ roundi(Profession.skill_value(Combat.TAME_JOB, "apprivoisement", character.job_rank(Combat.TAME_JOB, "apprivoisement")))
-	for effect_type in ["reduction_melee", "deja_mort", Combat.SPORES]:
-		fighter.passives[effect_type] = passive_value(character.race_id, effect_type)
+	for effect_type: String in RACE_COMBAT_PASSIVES:
+		fighter.passives[effect_type] = passive_value(character, effect_type)
 	var passive := class_passive(character.voie_id, character.reputation())
 	if not passive.is_empty():
 		fighter.passives[passive["effet"]] = character.spell_rank(passive["id"]) + 1  # Rang + 1 (0 : pas de passif).
@@ -625,15 +661,17 @@ func create_character_fighter(character: Character, fighter_id: String) -> Fight
 	fighter.crit_bonus = character.extra("critique", self)
 	fighter.soins = character.extra("soins", self)
 	for stat_name: String in Fighter.COMBAT_STATS:
-		fighter.combat_stats[stat_name] = character.extra(stat_name, self) + passive_value(character.race_id, stat_name)
+		fighter.combat_stats[stat_name] = character.extra(stat_name, self) + passive_value(character, stat_name)
 	for element: String in Spell.ELEMENTS:
 		fighter.element_dommages[element] = character.extra("dommages_" + element, self)
 		fighter.element_soins[element] = character.extra("soins_" + element, self)
 		fighter.resistances[element] = mini(Fighter.MAX_RESISTANCE, int(fighter.resistances.get(element, 0)) + character.extra("resistance_" + element, self))
-	for effect: Dictionary in race.get("passif", {}).get("effets", []):
+	for effect: Dictionary in active_passive(character).get("effets", []):
 		if effect["type"] == "coeur_elementaire":  # Cœur élémentaire : % de dégâts (`Fighter.power`) et de résistance.
 			fighter.passives["coeur_" + effect["element"]] = int(effect["valeur"])
 			fighter.resistances[effect["element"]] = mini(Fighter.MAX_RESISTANCE, int(fighter.resistances.get(effect["element"], 0)) + int(effect["valeur"]))
+		elif effect["type"] == "coeur_emballe":  # Cœur qui s'emballe : % de dégâts par cran (`Combat.SURGE`).
+			fighter.passives["emballe_" + effect["element"]] = int(effect["valeur"])
 	var weapon := character.inventory.equipped_entry("arme")
 	if not weapon.is_empty() and items.has(weapon["objet"]):
 		fighter.weapon = weapon["objet"]

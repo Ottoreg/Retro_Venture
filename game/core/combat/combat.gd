@@ -38,6 +38,8 @@ var placement_cells: Array[Vector2i] = []
 var round_number := 0
 ## Passif Sporée du Mycélien et frappeurs déjà empoisonnés (« frappeur>cible@tour »).
 const SPORES := "sporee"
+## De haut (passif de l'Elfe) : distance à partir de laquelle ses dégâts sont augmentés.
+const HIGH_GROUND := 5
 var _spored := {}
 ## Équipe gagnante (-1 tant que le combat n'est pas fini, ou en cas d'abandon des deux camps).
 var winner_team := -1
@@ -632,6 +634,7 @@ func _move(fighter: Fighter, command: Dictionary) -> Array[Dictionary]:
 		return events
 	var from := fighter.cell
 	fighter.cell = walked[-1]
+	fighter.walked = true
 	events.append({"type": Protocol.EVT_MOVED, "entite": fighter.id, "depuis": from, "chemin": walked, "pm": fighter.pm})
 	_seen(fighter)
 	_enter_cells(fighter, walked, events)
@@ -740,7 +743,7 @@ func _cast(fighter: Fighter, command: Dictionary) -> Array[Dictionary]:
 		return _refused(command, blocker)
 
 	fighter.register_cast(spell)
-	var virtuoso_events := _virtuoso(fighter, spell)
+	var virtuoso_events := _virtuoso(fighter, spell) + _racing_heart(fighter, spell)
 	if spell.enemy_cooldown > 0 and aimed != null and aimed.team != fighter.team:
 		fighter._cooldowns[spell.id] = spell.enemy_cooldown
 	var crit_chance := spell.crit_chance + fighter.total_crit_bonus()
@@ -1015,7 +1018,9 @@ func _apply_effect(caster: Fighter, target: Fighter, effect: Dictionary, events:
 				events.append(_states_event(target))
 			_faith_hit = _faith_hit or target.team != caster.team
 			var hp_before := target.hp
-			var base := roundi(amount * (100 + damage_bonus(caster, target, effect)) / 100.0)
+			var base := roundi(amount * (100 + damage_bonus(caster, target, effect)) / 100.0 \
+				* ((100 - int(target.passives.get("reduction_critique", 0))) / 100.0 if critical else 1.0))  # Barbe protectrice.
+			target.grudge = caster.id if caster.team != target.team else target.grudge  # Rancunier.
 			var guardian := guardian_of(target)
 			if guardian != null:  # Garde : la moitié des dégâts va au Myrmidon, avec ses résistances.
 				_hurt(guardian, damage_value(caster, guardian, effect["element"], base / 2), effect["element"], events, "Garde")
@@ -1189,7 +1194,16 @@ func damage_bonus(caster: Fighter, target: Fighter, effect: Dictionary) -> int:
 		+ (int(effect.get("execution", 0)) if target.hp * 100 < 30 * target.max_hp else 0) \
 		+ (2 + int(caster.passives.get(Fighter.VIRTUOSO, 0))) * caster.stacks(Fighter.VIRTUOSITY) \
 		+ int(caster.passives.get(TIME_PASSIVE, 0)) * caster.stacks(SECONDS) \
-		+ int(effect.get("par_trace", 0)) * target.stacks(Spell.EFFECT_TRACE)
+		+ int(effect.get("par_trace", 0)) * target.stacks(Spell.EFFECT_TRACE) + race_bonus(caster, target)
+
+
+## % de dégâts des passifs de race de `caster` (GDD § 4.2) : De haut (cible à `HIGH_GROUND` cases ou plus), Rancunier (le
+## dernier ennemi qui l'a frappé), Le dernier espoir (seul debout de son camp, qui comptait au moins 2 joueurs ou héros).
+func race_bonus(caster: Fighter, target: Fighter) -> int:
+	var allies := fighters.filter(func(other: Fighter) -> bool: return other.team == caster.team and other.master.is_empty() and not other.is_ai())
+	return (int(caster.passives.get("de_haut", 0)) if IsoGrid.distance(caster.cell, target.cell) >= HIGH_GROUND else 0) \
+		+ (int(caster.passives.get("rancunier", 0)) if caster.grudge == target.id else 0) \
+		+ (int(caster.passives.get("dernier_espoir", 0)) if allies.size() >= 2 and allies.filter(func(other: Fighter) -> bool: return other.is_alive()).size() == 1 else 0)
 
 
 ## Dégâts d'un effet de valeur tirée `amount` (voir `_apply_effect`) : au contact, × (100 + dommages de mêlée
@@ -1431,7 +1445,8 @@ func _states_event(fighter: Fighter) -> Dictionary:
 ## bord ou un combattant l'arrête ; une poussée arrêtée fait des dégâts de choc par case manquée. Un
 ## piège ennemi arrête aussi le mouvement et se déclenche.
 func _push(from: Vector2i, target: Fighter, distance: int, pull: bool, events: Array[Dictionary]) -> void:
-	if target.cell == from or distance <= 0 or target.has_state(Spell.STATE_ROOTED) or target.has_state(Spell.STATE_STEADY):
+	if target.cell == from or distance <= 0 or target.has_state(Spell.STATE_ROOTED) or target.has_state(Spell.STATE_STEADY) \
+			or int(target.passives.get("inebranlable", 0)) > 0:  # Inébranlable (passif du Géant).
 		return
 	var step := Spell.direction(from, target.cell) * (-1 if pull else 1)
 	var start := target.cell
@@ -1813,6 +1828,22 @@ func _start_of_turn_effects(fighter: Fighter, events: Array[Dictionary]) -> void
 		if poison["type"] in [Spell.EFFECT_POISON, Spell.EFFECT_SHADOW_WEAPON] or (poison["type"] == Spell.EFFECT_PULSE and int(poison["delai"]) <= 0):
 			_tick(fighter, poison, events)
 	_ground_turn_effects(fighter, events)
+	_race_turn_start(fighter, events)
+
+
+## Passifs de race au début du tour (GDD § 4.2) : Droit de retrait (PM en plus au contact d'un ennemi) et Repousse (% des PV
+## max, le double s'il n'a pas marché à son tour d'avant).
+func _race_turn_start(fighter: Fighter, events: Array[Dictionary]) -> void:
+	var retreat := int(fighter.passives.get("droit_de_retrait", 0))
+	if retreat > 0 and fighter.is_alive() and IsoGrid.neighbors_4(fighter.cell).map(fighter_at).any(func(other: Fighter) -> bool:
+			return other != null and other.team != fighter.team):
+		fighter.pm += retreat
+		events.append({"type": Protocol.EVT_STATUS, "entite": fighter.id, "effet": "gain_pm", "valeur": retreat, "pa": fighter.pa, "pm": fighter.pm})
+	var regrowth := mini(fighter.max_hp - fighter.hp, fighter.max_hp * int(fighter.passives.get("repousse", 0)) * (1 if fighter.walked else 2) / 100)
+	fighter.walked = false
+	if regrowth > 0 and fighter.is_alive() and not fighter.has_state(Spell.STATE_UNHEALABLE):
+		fighter.hp += regrowth
+		events.append({"type": Protocol.EVT_HEAL, "entite": fighter.id, "valeur": regrowth, "element": "", "pv": fighter.hp})
 
 
 ## Un poison blesse `fighter` ; une arme d'obscurité ou une pulsion arrivée à son heure le frappe une fois, puis disparaît.
@@ -1826,6 +1857,8 @@ func _tick(fighter: Fighter, poison: Dictionary, events: Array[Dictionary]) -> v
 	var element: String = poison["element"]
 	var boosted := int(poison["valeur"]) * (100 + (caster.power(element) if caster != null else 0)) / 100.0 * dealt_factor(caster)
 	_open_credit(caster, float(poison.get("pa", 0.0)))
+	if poison["type"] == Spell.EFFECT_POISON:  # Pas d'estomac (passif du Squelette).
+		boosted *= (100 - int(fighter.passives.get("reduction_poison", 0))) / 100.0
 	var dealt := maxi(0, roundi(boosted * (100 - fighter.resistance(element)) / 100.0) - fighter.combat_stat("reduction_degats"))
 	_thorns(caster, fighter, dealt, _hurt(fighter, dealt, element, events, "poison" if poison["type"] == Spell.EFFECT_POISON else poison["sort"]), events)
 	_close_credit()
@@ -1859,6 +1892,16 @@ func _virtuoso(fighter: Fighter, spell: Spell) -> Array[Dictionary]:
 			_add_state(fighter, {"type": Spell.EFFECT_BONUS, "carac": "pm", "element": "", "valeur": 1, "tours": 1, "sort": "Virtuose",
 				"lanceur": fighter.id, "retirable": false}, events)
 	fighter.last_created = spell.id
+	return events
+
+
+## Cœur qui s'emballe (passif de l'Arkhé) : chaque sort de son élément lancé donne un cran, `Fighter.HEART_MAX` au plus.
+func _racing_heart(fighter: Fighter, spell: Spell) -> Array[Dictionary]:
+	var events: Array[Dictionary] = []
+	for element: String in Spell.ELEMENTS:
+		if int(fighter.passives.get("emballe_" + element, 0)) > 0 and spell.effects.any(func(effect: Dictionary) -> bool:
+				return effect.get("element") == element or element in Spell.COMPOSITE_ELEMENTS.get(effect.get("element"), [])):
+			_stack(fighter, fighter, Fighter.HEART, 1, Fighter.HEART_MAX, "Cœur qui s'emballe", events, MAX_ROUNDS)
 	return events
 
 

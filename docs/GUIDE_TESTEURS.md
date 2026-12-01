@@ -93,6 +93,9 @@ temps : chaque camp a sa propre histoire.
     Acier, Givre et Tempête : le même passif et le même sort dans leur élément.
   - **Nain** (camp allié, à l'essai) : départ au **Comptoir de Barbe-Fendue**, au nord de Brumerive (sa sous-zone, avec sa Pierre de Passage, sa maison et 3 quêtes de race) ; passif *Têtu comme une mule* (+20 d'esquive des retraits de PA et de PM) et sort *Fureur des profondeurs* (+15 % de dégâts, seulement sous 50 % de PV).
   - **Mycélien** (homme-champignon, camp neutre, à l'essai) : départ au **Bois-Farceur**, à l'est de Sylvebrume (sa sous-zone, avec sa Pierre de Passage, sa maison et 3 quêtes de race) ; variantes Amanite et Girolle ; passif *Sporée* (qui le frappe au contact est empoisonné) et sort *Ragot* (−1 PA et −10 % de dégâts à un ennemi).
+- **Passifs de race** : chaque race a 3 passifs. Le 2e se débloque quand une de vos classes atteint Compagnon, le 3e
+  quand une atteint Maître ; un seul est actif. Choisissez-le dans la fenêtre des sorts (S), onglet de votre race,
+  bouton « Rendre actif » (hors combat).
 - Cinq Voies (classes), chacune avec sa mécanique :
   - **Guerrier** : *Charge* (en ligne droite, jusqu'au contact, puis un coup d'épée) ;
   - **Rôdeur** : *Collet*, un piège invisible qui blesse et ralentit le premier ennemi qui y entre ;

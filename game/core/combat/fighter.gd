@@ -34,8 +34,11 @@ var stats: Dictionary = {}
 ## Portée supplémentaire des sorts à distance (passif de race, équipement…).
 var range_bonus: int = 0
 ## Passif de race en combat : « reduction_melee » (% de dégâts reçus au contact), « deja_mort » (survit une fois à 1 PV),
-## « sporee » (poison Impie au frappeur au contact, `Combat._spores`).
+## « sporee » (poison Impie au frappeur au contact, `Combat._spores`), et ceux de `GameData.RACE_COMBAT_PASSIVES`.
 var passives: Dictionary = {}
+## Passifs de race : dernier ennemi qui l'a frappé (Rancunier), a marché pendant son tour (Repousse).
+var grudge := ""
+var walked := false
 ## PM retirés pour le prochain tour (effet « retrait_pm »).
 var pm_malus: int = 0
 ## Prospection (joueurs) : augmente les chances de butin.
@@ -133,6 +136,9 @@ const RAGE_MAX := [5, 5, 6, 8, 9, 10]
 const VIRTUOSO := "virtuose"
 const VIRTUOSITY := "virtuosite"
 const VIRTUOSITY_MAX := 3
+## Arkhé : crans de « Cœur qui s'emballe » (passif de race, % de dégâts de son élément par cran, tout le combat).
+const HEART := "coeur_emballe"
+const HEART_MAX := 5
 const FUSION := "arcaniste_creer_un_sort"
 
 ## Statistiques de combat (GDD § 4.4, § 7.2, § 10.4) : tacle, fuite, retraits de PA / PM (infligés et esquivés),
@@ -202,8 +208,8 @@ func combat_stat(stat_name: String) -> int:
 
 
 ## Tacle et fuite : un point par 10 d'Agilité, plus la statistique (GDD § 7.2).
-func tackle() -> int:
-	return maxi(0, stat("agilite")) / 10 + combat_stat("tacle")
+func tackle() -> int:  # Brute (passif de l'Orc) : % de tacle en plus.
+	return (maxi(0, stat("agilite")) / 10 + combat_stat("tacle")) * (100 + int(passives.get("tacle_pourcent", 0))) / 100
 
 
 func escape() -> int:
@@ -280,7 +286,8 @@ func power(element: String) -> int:
 	if Spell.COMPOSITE_ELEMENTS.has(element):
 		var bases: Array = Spell.COMPOSITE_ELEMENTS[element]
 		return power(bases[0]) + power(bases[1])
-	return stat(ELEMENT_STATS.get(element, "")) + state_bonus() * element_states.count(element) + int(passives.get("coeur_" + element, 0))
+	return stat(ELEMENT_STATS.get(element, "")) + state_bonus() * element_states.count(element) + int(passives.get("coeur_" + element, 0)) \
+		+ int(passives.get("emballe_" + element, 0)) * stacks(HEART)
 
 
 ## Bonus en % de chaque état élémentaire : `ELEMENT_STATE_BONUS`, plus les rangs de maîtrise des sorts.

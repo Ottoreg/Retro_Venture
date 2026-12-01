@@ -13,6 +13,28 @@
       }
     ]
   },
+  "passifs_suivants": [
+    {
+      "nom": "Rancunier",
+      "description": "+5 % de dégâts sur le dernier ennemi qui l'a frappé.",
+      "effets": [
+        {
+          "type": "rancunier",
+          "valeur": 5
+        }
+      ]
+    },
+    {
+      "nom": "Brute",
+      "description": "+10 % de tacle.",
+      "effets": [
+        {
+          "type": "tacle_pourcent",
+          "valeur": 10
+        }
+      ]
+    }
+  ],
   "sort": "orc_cri_de_guerre",
   "carte_depart": "crasse_roc_3_0",
   "apparence": {

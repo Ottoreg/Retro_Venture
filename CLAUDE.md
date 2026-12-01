@@ -329,11 +329,17 @@ Dernière session (retours de la passe de l'auteur) :
   (`SaveGame.to_png` / `from_png`, AES-256-CBC, clé tirée de `SaveGame.SECRET`, 3 octets par pixel).
 - **Sorts et passifs du Nain et du Mycélien** (26/11/2026, GDD § 4.2) : Nain *Têtu comme une mule* (effets de passif
   `retrait_pa` / `retrait_pm`) et *Fureur des profondeurs* (champ de sort `sous_pv`, raison `pv_trop_hauts`) ; Mycélien *Sporée*
-  (`Combat._spores`, `SPORES`) et *Ragot* ; 2e et 3e passifs de l'Arkhé et du Mycélien définis au GDD, pas codés (aucune race).
+  (`Combat._spores`, `SPORES`) et *Ragot* ; 2e et 3e passifs codés le 01/12/2026 (ci-dessous).
+- **Passifs de race codés** (01/12/2026, GDD § 4.2, `tests/core/test_passifs_race.gd`) : 2e et 3e passifs de chaque race
+  (`passifs_suivants` des races, `GameData.race_passives` / `active_passive` / `passive_value(character, type)`),
+  débloqués quand une classe atteint Compagnon puis Maître (`Character.RACE_PASSIVE_TIERS`, `unlocked_race_passives`),
+  un seul actif (`Character.race_passive`, commande `choisir_passif`, protocole v30), choisi dans l'onglet Race de la
+  fenêtre des sorts ; combat : `Combat.race_bonus`, `_race_turn_start`, `_racing_heart` ; Radio-mycélium : `World.radio_view`,
+  `_radio_notice`. Valeurs provisoires.
 - **Orc et Squelette jouables** (18/11/2026) : planches `sprites/orc.png` et `squelette.png` tirées des dossiers PixelLab
   de `assets/` (`planche_sprites.py` lit `Idle_rotations_8dir.gif`, `walking/` et `running/`), recoloriées par Voie ; départ à Crasse-Roc ; passifs
   `reduction_melee` et `deja_mort` (`Fighter.passives`), sorts `orc_cri_de_guerre` et `squelette_remonter_les_os`
-  (soin `pourcent_pv`, `Combat.heal_value`) ; 2e et 3e passifs pas encore codés (aucune race).
+  (soin `pourcent_pv`, `Combat.heal_value`) ; 2e et 3e passifs codés le 01/12/2026.
 - **Géant et Arkhé jouables** (19/11/2026) : `sprites/geant.png` (cases de 144 px : `planche_sprites.py` agrandit la case
   quand l'idle fait 96 px, `Sprites.cell` / `Sprites.feet` la lisent dans la planche) et `arkhe.png` (Arkhé Flamme) ;
   départ à Brumerive et Sylvebrume ; Géant : *Carrure* (`pv_max`, `Character.max_hp`) et `geant_coup_de_semelle` ;
