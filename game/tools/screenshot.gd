@@ -124,6 +124,20 @@ func _process(_delta: float) -> bool:
 			_scene._paddock.show_paddock({"pnj": "garcon_d_enclos_gaspard", "places": 3, "objets": ["brosse", "abreuvoir"], "montures": [
 				{"monture": {"espece": "ampa", "robe": "brun", "sexe": "male", "docilite": 40}, "reste": 0.0},
 				{"monture": {"espece": "ampa", "robe": "cristal", "sexe": "femelle", "docilite": 82}, "reste": 2460.0}]})
+		elif _action in ["monture", "monture_carte"]:
+			# Fenêtre de la monture : un ampa Onyx dressé, porté, nature offensive, palier 3 (« monture_carte » : sur la carte, sans fenêtre).
+			var world := view.server
+			var uid := world.character.inventory.add(world.data.items["monture"], 1, {}, false, {}, {"espece": "ampa", "robe": "onyx",
+				"sexe": "femelle", "docilite": 71, "nature": "offensive", "points": 640, "energie": 85})
+			Mount.refresh(world.character.inventory.entries[uid])
+			world.character.inventory.equip(uid, Mount.SLOT)
+			view.refresh_state()
+			var window: InventoryWindow = _scene.get_node("InventoryWindow")
+			if _action == "monture":
+				window.toggle()
+				window._selected = uid
+				window.refresh()
+				window._mount_window.open(uid)
 		elif _action in ["infusion", "essences"]:
 			# Enclume, onglet Infusion, forgeron Maître : crocs de loup (miroir proposé), une essence et des bottes forgées choisies.
 			var world := view.server

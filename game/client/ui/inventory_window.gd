@@ -12,7 +12,7 @@ const RARITY_COLORS := {
 }
 const TYPE_NAMES := {
 	"ressource": "Ressource", "arme": "Arme", "coiffe": "Coiffe", "cape": "Cape", "amulette": "Amulette",
-	"anneau": "Anneau", "ceinture": "Ceinture", "bottes": "Bottes",
+	"anneau": "Anneau", "ceinture": "Ceinture", "bottes": "Bottes", "monture": "Monture",
 }
 
 ## Onglets du sac, dans l'ordre de la barre.
@@ -20,6 +20,8 @@ enum BagTab { EQUIPMENT, CONSUMABLES, RESOURCES }
 const BAG_TAB_NAMES := ["Équipements", "Consommables", "Ressources"]
 
 var map_view: MapView
+var _mount_button: Button
+var _mount_window := MountWindow.new()
 
 var _panel: PanelContainer
 var _slot_buttons := {}
@@ -172,6 +174,7 @@ func _ready() -> void:
 func setup(p_map_view: MapView) -> void:
 	map_view = p_map_view
 	map_view.inventory_changed.connect(refresh)
+	_mount_window.setup(map_view)
 	map_view.combat_started.connect(refresh)
 	map_view.exploration_resumed.connect(refresh)
 
@@ -362,7 +365,7 @@ func _on_slot_pressed(slot: String) -> void:
 
 
 func _show_details(entry: Dictionary) -> void:
-	for button: Button in [_equip_button, _unequip_button, _drop_button]:
+	for button: Button in [_equip_button, _unequip_button, _drop_button, _mount_button]:
 		UiTheme.lock(button, "Choisissez d'abord un objet.")
 	_icon.texture = null if entry.is_empty() else item_icon(entry["objet"])
 	if entry.is_empty():
@@ -386,6 +389,7 @@ func _show_details(entry: Dictionary) -> void:
 	UiTheme.lock(_equip_button, "Objet déjà porté." if worn else "Cet objet ne se porte pas." if not Item.SLOTS_BY_TYPE.has(entry["type"]) else fight)
 	UiTheme.lock(_unequip_button, "Cet objet n'est pas porté." if not worn else fight)
 	UiTheme.lock(_drop_button, fight)
+	UiTheme.lock(_mount_button, "" if entry["objet"] == Paddock.TAMED_MOUNT else "Seulement pour une monture dressée.")
 
 
 func _on_equip_pressed() -> void:
@@ -494,7 +498,9 @@ func _build() -> void:
 	_equip_button = _action_button("Équiper", _on_equip_pressed)
 	_unequip_button = _action_button("Retirer", _on_unequip_pressed)
 	_drop_button = _action_button("Jeter", _on_drop_pressed)
-	for button in [_equip_button, _unequip_button, _drop_button]:
+	_mount_button = _action_button("Monture…", func() -> void: _mount_window.open(_selected))
+	add_child(_mount_window)
+	for button in [_equip_button, _unequip_button, _drop_button, _mount_button]:
 		buttons.add_child(button)
 	_overload = _label(14, Color(1.0, 0.55, 0.4))
 	_overload.text = CombatHud.OVERLOAD_TEXT

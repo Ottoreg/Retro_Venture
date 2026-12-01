@@ -52,5 +52,9 @@
     3,
     8
   ],
-  "mot": "de Grouilleur"
+  "mot": "de Grouilleur",
+  "monture": {
+    "espece": "grouilleur",
+    "robe": "braise"
+  }
 }

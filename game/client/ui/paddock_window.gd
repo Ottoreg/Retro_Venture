@@ -64,7 +64,7 @@ func refresh() -> void:
 	var world := map_view.world
 	_bag_list.clear()
 	for entry: Dictionary in world.character.inventory_sheet(world.data)["objets"]:
-		if entry["objet"] == World.WILD_MOUNT or entry["objet"] in Paddock.TOOLS:
+		if entry["objet"] in [World.WILD_MOUNT, Paddock.TAMED_MOUNT] or entry["objet"] in Paddock.TOOLS:
 			var index := _bag_list.add_item("%s%s" % [_mount_name(entry["monture"]) if not entry["monture"].is_empty() else entry["nom"],
 				" ×%d" % entry["quantite"] if int(entry["quantite"]) > 1 else ""], InventoryWindow.item_icon(entry["objet"]))
 			_bag_list.set_item_metadata(index, entry["uid"])
@@ -110,15 +110,25 @@ func _build() -> void:
 	row.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	row.add_theme_constant_override("separation", 12)
 	frame.column.add_child(row)
-	_bag_list = _column(row, "Sac : montures sauvages et objets d'élevage")
+	_bag_list = _column(row, "Sac : montures et objets d'élevage")
 	var deposit := Button.new()
 	deposit.text = "Déposer »"
 	deposit.focus_mode = Control.FOCUS_NONE
-	deposit.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	deposit.pressed.connect(func() -> void:
 		if not _bag_list.get_selected_items().is_empty():
 			_send("deposer", {"objet": _bag_list.get_item_metadata(_bag_list.get_selected_items()[0])}))
-	row.add_child(deposit)
+	var feed := Button.new()
+	feed.text = "Nourrir"
+	feed.focus_mode = Control.FOCUS_NONE
+	feed.tooltip_text = "Monture dressée choisie dans le sac : énergie au plein, s'il y a une mangeoire posée."
+	feed.pressed.connect(func() -> void:
+		if not _bag_list.get_selected_items().is_empty():
+			_send("nourrir", {"objet": _bag_list.get_item_metadata(_bag_list.get_selected_items()[0])}))
+	var middle := VBoxContainer.new()
+	middle.alignment = BoxContainer.ALIGNMENT_CENTER
+	middle.add_child(deposit)
+	middle.add_child(feed)
+	row.add_child(middle)
 	_pen_list = _column(row, "")
 	_pen_title = _pen_list.get_parent().get_child(0)
 	var take := Button.new()

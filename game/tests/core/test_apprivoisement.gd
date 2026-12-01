@@ -51,9 +51,17 @@ func test_conditions() -> void:
 	_fight(["grand_ampa_brun"])
 	_world.combat.get_fighter("groupe_1_1").hp = 1
 	assert_eq(_reason(_tame()), Protocol.REASON_NOT_TAMABLE, "une élite ne s'apprivoise pas")
-	_fight(["loup_des_collines"])
+	_fight(["rat_des_galeries"])
 	_world.combat.get_fighter("groupe_1_1").hp = 1
 	assert_eq(_reason(_tame()), Protocol.REASON_NOT_TAMABLE, "pas d'espèce de monture")
+	_fight(["olifant_de_guerre"])
+	_world.combat.get_fighter("groupe_1_1").hp = 1
+	assert_eq(_reason(_tame()), Protocol.REASON_BREEDER_TIER, "l'olifant demande un éleveur Vétéran")
+	_world.combat.get_fighter(World.PLAYER_ID).breeder_tier = 3
+	assert_ne(_reason(_tame()), Protocol.REASON_BREEDER_TIER)
+	_fight(["loup_des_collines"])
+	_world.combat.get_fighter("groupe_1_1").hp = 1
+	assert_eq(_reason(_tame()), "", "le loup des collines s'apprivoise (lot 6)")
 
 
 func test_chance_selon_les_paliers() -> void:

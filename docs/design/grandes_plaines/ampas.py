@@ -158,8 +158,15 @@ OBJETS = [("mangeoire", "Mangeoire", 40, "Une auge en bois. L'ampa y mange, donc
 for oid, nom, _, desc in OBJETS:
     ecrire(f"data/objets/{oid}.json", {"id": oid, "nom": nom, "type": "ressource", "rarete": "commun", "niveau": 1, "description": desc})
     images[f"objet_{oid}"] = {"fichier": "objets/licol.svgt", "ancre": [22, 22]}  # provisoire : l'icône du licol
-ecrire("data/objets/monture.json", {"id": "monture", "nom": "Monture dressée", "type": "ressource", "rarete": "rare", "niveau": 1,
-    "boutique": False, "description": "Dressée à l'enclos : elle vous porte, et ne mord presque plus. On la montera bientôt."})
+ecrire("data/objets/monture.json", {"id": "monture", "nom": "Monture dressée", "type": "monture", "rarete": "rare", "niveau": 1,
+    "boutique": False, "description": "Dressée à l'enclos : elle vous porte, et ne mord presque plus. Portée, elle fait courir plus vite "
+    "et, une fois sa nature choisie, donne son bonus au cavalier (fenêtre de la monture, dans l'inventaire)."})
+# Lot 6 (01/12/2026) : les 4 montures-monstres, un élément chacune (core/items/mount.gd) ; l'olifant demande le palier Vétéran.
+for mid, espece, robe, palier in [("loup_des_collines", "loup", "gris", 0), ("cerf_enchante", "cerf", "enchanté", 0),
+        ("grouilleur", "grouilleur", "braise", 0), ("olifant_de_guerre", "olifant", "de guerre", 3)]:
+    m = lire(f"data/monstres/{mid}.json")
+    m["monture"] = {"espece": espece, "robe": robe, **({"palier_eleveur": palier} if palier else {})}
+    ecrire(f"data/monstres/{mid}.json", m)
 ecrire("data/objets/fumier.json", {"id": "fumier", "nom": "Fumier", "type": "ressource", "rarete": "commun", "niveau": 1, "boutique": False,
     "description": "Ce que rend l'enclos. Posé sur une ressource qui pousse dans une instance de métier, il divise par deux le temps qui reste."})
 for oid in ["monture", "fumier"]:

@@ -9,11 +9,11 @@ const TYPE_QUEST := "quete"
 ## Type d'objet → emplacements d'équipement possibles.
 const SLOTS_BY_TYPE := {
 	"arme": ["arme"], "coiffe": ["coiffe"], "cape": ["cape"], "amulette": ["amulette"],
-	"anneau": ["anneau_1", "anneau_2"], "ceinture": ["ceinture"], "bottes": ["bottes"], "outil": ["outil"],
+	"anneau": ["anneau_1", "anneau_2"], "ceinture": ["ceinture"], "bottes": ["bottes"], "outil": ["outil"], "monture": ["monture"],
 }
 const SLOT_NAMES := {
 	"arme": "Arme", "coiffe": "Coiffe", "cape": "Cape", "amulette": "Amulette",
-	"anneau_1": "Anneau", "anneau_2": "Anneau", "ceinture": "Ceinture", "bottes": "Bottes", "outil": "Outil",
+	"anneau_1": "Anneau", "anneau_2": "Anneau", "ceinture": "Ceinture", "bottes": "Bottes", "outil": "Outil", "monture": "Monture",
 }
 const RARITIES := ["commun", "peu_commun", "rare", "epique", "legendaire", "relique"]
 const RARITY_NAMES := {

@@ -52,7 +52,7 @@ func test_dressage_et_sortie() -> void:
 	var events := _paddock("sortir", {"place": 0})
 	var mounts := character.inventory.entries.values().filter(func(e: Dictionary) -> bool: return e["objet"] == Paddock.TAMED_MOUNT)
 	assert_eq(mounts.size(), 1, "dressée")
-	assert_eq(mounts[0]["monture"], _mount)
+	assert_eq(mounts[0]["monture"], _mount.merged({"nature": "", "points": 0, "energie": Mount.ENERGY_MAX}), "nature à choisir, énergie pleine")
 	assert_eq(character.inventory.quantity_of(Paddock.MANURE), Paddock.MANURE_PER_MOUNT, "avec du fumier")
 	assert_eq(Fixtures.of_type(events, Protocol.EVT_JOB).size(), 1, "réputation d'éleveur")
 	assert_true(character.paddock_state()["montures"].is_empty())

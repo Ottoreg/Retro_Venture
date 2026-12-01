@@ -378,7 +378,11 @@ Dernière session (retours de la passe de l'auteur) :
   champ `monture` des ampas, `Fighter.tamed` (sans butin), objet `monture_sauvage` (champ `monture` de l'entrée, `Inventory.add`), `World._receive_mount`,
   événement `apprivoisement`, protocole v27. **Lot 4** (01/12/2026) : enclos (`Paddock`, `core/jobs/paddock.gd`, état `enclos` du métier
   d'éleveur), ouvert par Gaspard (PNJ à `enclos`), fenêtre `PaddockWindow`, commande `enclos`, événement `etat_enclos`, objets
-  d'élevage, `monture` (dressée) et `fumier` (`fumier: true` de la commande `disposer`), protocole v29 ; lots 5 à 7 à faire.
+  d'élevage, `monture` (dressée) et `fumier` (`fumier: true` de la commande `disposer`), protocole v29. **Lots 5 et 6** (01/12/2026) :
+  monture portée (`Mount`, `core/items/mount.gd`, emplacement et type `monture`, bonus dans les `jets` par `Mount.refresh`,
+  `after_fight` dans la fin de combat de `World`), commande `nature_monture`, action `nourrir` de l'enclos, `MountWindow` (bouton
+  « Monture… » de l'inventaire), `MapView.RUN_FACTOR_MOUNT` et icône ; loup, cerf, grouilleur et olifant (`palier_eleveur`,
+  `Fighter.breeder_tier`, raison `palier_eleveur`) apprivoisables ; protocole v31 ; lot 7 à faire.
 - **Herbe et intérieurs en pixel art** (29/11/2026, zip PixelLab de l'auteur dans `assets/`) : herbe tirée par case
   (`art/sol/herbe_<palette>.png`, Cendre manque) et chemins en terre battue recolorée (`chemin_<palette>.png`), 9 maisons de race dessinées d'une image (`art/manifestes/interieurs.json`,
   plans refaits à 7 × 6 cases) ; script `docs/design/interieurs/produire.py`, à relancer après tout script qui recopie les

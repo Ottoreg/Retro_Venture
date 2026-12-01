@@ -27,7 +27,7 @@ Prix de boutique : selon la rareté (revente à 25 %).
 - [Sorts de race](#sorts-de-race)
 - [Sorts des monstres](#sorts-des-monstres)
 
-**393 objets** (18 armes, 20 coiffes, 20 capes, 20 amulettes, 20 anneaux, 20 ceintures, 20 bottes, 203 ressources, 37 plans de forge, 9 objets de quête), **115 monstres** et **373 sorts**.
+**393 objets** (18 armes, 20 coiffes, 20 capes, 20 amulettes, 20 anneaux, 20 ceintures, 20 bottes, 202 ressources, 37 plans de forge, 9 objets de quête), **115 monstres** et **373 sorts**.
 
 ## Armes
 
@@ -252,7 +252,6 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Minerai de cuivre** | 1 | Commun | +1 Intelligence, minerai | boutique 4 brumes<br>Mineur : Cuivre niv. 1 | Ça brille un peu, ça verdit beaucoup. |
 | **Minerai de fer** | 1 | Peu commun | +1 Force, minerai | boutique 12 brumes<br>Mineur : Fer niv. 3 | Lourd, terne, indispensable. Comme un garde de Hautepierre. |
 | **Moelle fossile** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Fémur du Général 60 %, Os errant 15 % | Trois siècles d'âge. Toujours nourrissante, paraît-il. |
-| **Monture dressée** | 1 | Rare | — | **aucune** | Dressée à l'enclos : elle vous porte, et ne mord presque plus. On la montera bientôt. |
 | **Monture sauvage** | 1 | Rare | — | **aucune** | Une bête apprivoisée, pas encore dressée : elle vous suit, mais seulement quand elle l'a décidé. Il faudra la dresser à l'enclos avant de la monter. |
 | **Mucus épais** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Limace reine 60 %, Limace gourmande 15 % | Ça colle. Ça colle vraiment beaucoup. |
 | **Mèche de lampe** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Contrôleur des Poids et Mesures 90 %, Apprenti mineur 55 % | Elle grésille encore. Facturée à la minute d'éclairage. |

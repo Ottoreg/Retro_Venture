@@ -466,7 +466,9 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
   - [x] Lot 2 : métier d'Éleveur (compétences Apprivoisement et Dressage), Maître Plumard aux Courses d'Ampas, licol (24/11/2026)
   - [x] Lot 3 : Apprivoiser en combat avec un licol, monture sauvage dans l'inventaire (25/11/2026), valeurs provisoires
   - [x] Lot 4 : l'enclos (Gaspard aux Courses d'Ampas), dressage en temps réel, objets d'élevage, monture dressée, fumier (01/12/2026), valeurs provisoires
-  - [ ] Lots 5 à 7 : monture équipée, montures-monstres, robes et reproduction
+  - [x] Lot 5 : la monture portée (nature, paliers, énergie, bonus, course × 1,8, fenêtre) (01/12/2026), valeurs provisoires
+  - [x] Lot 6 : loup, cerf, grouilleur et olifant (Vétéran) apprivoisables (01/12/2026)
+  - [ ] Lot 7 : robes, reproduction et chef-d'œuvre ; dessins du cavalier monté
 - [x] **(MVP)** Conception du contenu du chantier 3 ([docs/design/chantier3_brouillon](design/chantier3_brouillon/)) :
   **entièrement validée par l'auteur** (mini-boss révisés compris : réapparition en 60 s au plus,
   phases de profils différents selon le thème, plus de soin en phase). Durée réglée par l'XP ×3,5

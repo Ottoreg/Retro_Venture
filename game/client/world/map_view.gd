@@ -79,6 +79,8 @@ const WALK_SPEED := 170.0
 ## Au-delà de RUN_CELLS cases, on court : vitesse de marche × RUN_FACTOR.
 const RUN_CELLS := 3
 const RUN_FACTOR := 1.4
+## Hors combat, sur sa monture (GDD § 10.3) : on court à × RUN_FACTOR_MOUNT.
+const RUN_FACTOR_MOUNT := 1.8
 ## Les groupes de monstres se promènent plus lentement que le joueur ne marche.
 const GROUP_WALK_SPEED := 70.0
 ## Durée de l'animation d'attaque ou de sort.
@@ -190,6 +192,7 @@ var _refusals := {
 	Protocol.REASON_NOT_TAMABLE: "Ce monstre ne s'apprivoise pas",
 	Protocol.REASON_NOT_LAST: "Apprivoisez seulement le dernier ennemi debout",
 	Protocol.REASON_TOO_HEALTHY: "Trop vaillant : moins d'un quart de ses PV d'abord",
+	Protocol.REASON_BREEDER_TIER: "Il faut un palier d'éleveur plus haut pour cette monture",
 	Protocol.REASON_CHAINED: "Enchaîné : trop loin du piège",
 	Protocol.REASON_NO_TRAP: "Aucune Mine à faire sauter",
 }
@@ -1387,6 +1390,11 @@ func _apply_other_player(event: Dictionary) -> void:
 			_add_group_actor(event["groupe"])
 
 
+## Vrai si le joueur porte une monture.
+func _mounted() -> bool:
+	return world.character != null and not world.character.inventory.equipped_entry(Mount.SLOT).is_empty()
+
+
 ## Vitesse d'un déplacement de `cells` cases : on court au-delà de RUN_CELLS (exploration et combat,
 ## joueur et monstres).
 static func walk_speed(cells: int) -> float:
@@ -1493,6 +1501,8 @@ func _apply(event: Dictionary) -> float:
 		_walk_path = path.duplicate()
 		_walk_speed = walk_speed(path.size()) * ((100 + world.data.passive_value(world.character, "vitesse_marche")) / 100.0
 			if actor_id == world.player_id and mode != Mode.COMBAT and world.data != null else 1.0)  # Grandes enjambées (Géant).
+		if actor_id == world.player_id and mode != Mode.COMBAT and path.size() > RUN_CELLS and _mounted():
+			_walk_speed *= RUN_FACTOR_MOUNT / RUN_FACTOR
 		combat_state_changed.emit()
 		return -1.0
 	if type in [Protocol.EVT_PARTY, Protocol.EVT_PARTY_INVITE, Protocol.EVT_PARTY_DECLINED, Protocol.EVT_CHAT,
@@ -2692,6 +2702,9 @@ func _draw_actor(actor_id: String) -> void:
 	else:
 		_draw_figure(actor_id, _look_of(actor_id, data), data["kind"], base, facing, walking, phase, data,
 			INVISIBLE_TINT if _has_named_state(data, Spell.STATE_INVISIBLE) else Color.WHITE)
+	if actor_id == world.player_id and mode != Mode.COMBAT and _mounted():
+		# Sur sa monture : une petite icône à ses pieds, en attendant les dessins du cavalier monté.
+		draw_texture_rect(InventoryWindow.item_icon(Paddock.TAMED_MOUNT), Rect2(base + Vector2(10, -14), Vector2(18, 18)), false)
 	if mode == Mode.COMBAT and data.get("etats", []).any(func(state: Dictionary) -> bool: return state["type"] == Spell.EFFECT_SHADOW_WEAPON):
 		# Arme d'obscurité accrochée à son ombre : une lame noire au-dessus de sa tête.
 		draw_colored_polygon(PackedVector2Array([base + Vector2(0, -112), base + Vector2(5, -98), base + Vector2(0, -92), base + Vector2(-5, -98)]),

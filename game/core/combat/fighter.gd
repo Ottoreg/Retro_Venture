@@ -108,6 +108,8 @@ var boss := false
 var monture := {}
 var tamed := false
 var tame_bonus := 0
+## Palier d'éleveur du joueur (0 = Inconnu) : certaines montures en demandent un (`palier_eleveur` du champ `monture`).
+var breeder_tier := 0
 ## Chronomancien (GDD § 4.3) : cases et PV au début de ses `PAST_TURNS` derniers tours (le plus récent en tête),
 ## manipulations temporelles subies dans le combat, PA en plus au début de son prochain tour (« Temps volé », rang 3).
 var past_cells: Array[Vector2i] = []

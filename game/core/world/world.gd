@@ -655,6 +655,8 @@ func _execute_exploration(p: PlayerState, command: Dictionary) -> Array[Dictiona
 			return _plot_command(p, command)
 		if type == Protocol.CMD_PADDOCK:
 			return _paddock(p, command)
+		if type == Protocol.CMD_MOUNT_NATURE:
+			return _mount_nature(p, command)
 		if type == Protocol.CMD_USE:
 			return _use(p, command)
 		if type == Protocol.CMD_DEPOSIT:
@@ -1838,6 +1840,9 @@ func _end_combat(p: PlayerState, events: Array[Dictionary]) -> void:
 		var fighter := combat.get_fighter(member.id)
 		var moved: Array[Dictionary] = []
 		var wake_up := {}
+		var mount := member.character.inventory.equipped_entry(Mount.SLOT)
+		if not mount.is_empty():  # Monture portée (GDD § 10.3) : énergie dépensée, points si le combat est gagné.
+			Mount.after_fight(mount, won, monster_tiers)
 		if won:
 			member.character.set_hp(maxi(1, fighter.hp) if fighter != null else 1, data)
 			var floor_id := combat_instance.map.next_floor
@@ -2607,12 +2612,16 @@ func _paddock(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	elif command.get("action") == "deposer" and entry.get("objet") in Paddock.TOOLS and entry["objet"] not in state["objets"]:
 		state["objets"].append(entry["objet"])
 		inventory.remove(entry["uid"])
+	elif command.get("action") == "nourrir" and entry.get("objet") == Paddock.TAMED_MOUNT and "mangeoire" in state["objets"]:
+		entry["monture"]["energie"] = Mount.ENERGY_MAX  # Monture dressée : énergie au plein, à la mangeoire posée.
+		Mount.refresh(entry)
 	elif command.get("action") == "sortir" and typeof(place) == TYPE_INT and place >= 0 and place < state["montures"].size():
 		if inventory.is_full():
 			return _refused(command, Protocol.REASON_INVENTORY_FULL)
 		var mount: Dictionary = state["montures"].pop_at(place)
 		var trained: bool = wall_clock.call() >= float(mount["pret"])
-		inventory.add(data.items[Paddock.TAMED_MOUNT if trained else WILD_MOUNT], 1, {}, false, {}, mount["monture"])
+		inventory.add(data.items[Paddock.TAMED_MOUNT if trained else WILD_MOUNT], 1, {}, false, {},
+			mount["monture"].merged({"nature": "", "points": 0, "energie": Mount.ENERGY_MAX}) if trained else mount["monture"])
 		if trained:
 			inventory.add(data.items[Paddock.MANURE], Paddock.MANURE_PER_MOUNT, {}, true)
 			events.append(_job_event(p, Paddock.JOB, Paddock.REPUTATION, 1))
@@ -2621,6 +2630,17 @@ func _paddock(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	events.append(_paddock_event(p, npc["id"]))
 	events.append_array(_inventory_events(p))
 	return events
+
+
+## Nature d'une monture dressée, choisie une fois pour toutes au palier 0 (GDD § 10.3).
+func _mount_nature(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
+	var entry: Dictionary = p.character.inventory.entries.get(command.get("objet"), {})
+	if not _is_player_command(p, command) or entry.get("objet") != Paddock.TAMED_MOUNT or command.get("nature") not in Mount.NATURES \
+			or not str(entry["monture"].get("nature", "")).is_empty() or Mount.tier(entry["monture"]) > 0:
+		return _refused(command, Protocol.REASON_INVALID_COMMAND)
+	entry["monture"]["nature"] = command["nature"]
+	Mount.refresh(entry)
+	return _inventory_events(p)
 
 
 func _paddock_event(p: PlayerState, npc_id: String) -> Dictionary:

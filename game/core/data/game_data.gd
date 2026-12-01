@@ -643,6 +643,7 @@ func create_character_fighter(character: Character, fighter_id: String) -> Fight
 	# Élevage (GDD § 10.3) : Apprivoiser tant qu'on a un licol ; bonus du palier d'éleveur et de la compétence.
 	if character.inventory.quantity_of(Combat.TAME_ITEM) > 0 and spells.has(Combat.TAME_SPELL):
 		fighter.spells.append(spells[Combat.TAME_SPELL])
+	fighter.breeder_tier = Character.tier_index(character.job_reputation(Combat.TAME_JOB))
 	fighter.tame_bonus = Combat.TAME_PER_TIER * Character.tier_index(character.job_reputation(Combat.TAME_JOB)) \
 		+ roundi(Profession.skill_value(Combat.TAME_JOB, "apprivoisement", character.job_rank(Combat.TAME_JOB, "apprivoisement")))
 	for effect_type: String in RACE_COMBAT_PASSIVES:

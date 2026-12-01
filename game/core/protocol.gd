@@ -9,7 +9,7 @@ extends RefCounted
 
 ## Version du protocole, vérifiée à la connexion : à augmenter à chaque changement incompatible
 ## d'une commande ou d'un événement.
-const VERSION := 30
+const VERSION := 31
 
 # --- Commandes (client → noyau) ---
 
@@ -68,9 +68,12 @@ const CMD_PLOT := "disposer"
 ## Débloquer une ressource du métier pour son instance, contre des points de maîtrise. { type, entite, metier, marqueur }
 const CMD_UNLOCK_PLOT := "debloquer"
 ## Enclos de l'éleveur (GDD § 10.3, `Paddock`), à côté de son PNJ (`enclos`) : « deposer » une monture sauvage ou un objet
-## d'élevage (objet : uid), « sortir » une monture (place : index ; dressée si son temps est passé, sinon encore sauvage).
+## d'élevage (objet : uid), « nourrir » une monture dressée (objet : uid ; énergie au plein, s'il y a une mangeoire), « sortir » une monture (place : index ; dressée si son temps est passé, sinon encore sauvage).
 ## { type, entite, pnj: String, action: String, objet: String | place: int }
 const CMD_PADDOCK := "enclos"
+## Monture dressée (GDD § 10.3, `Mount`), hors combat : choisir sa nature, une fois pour toutes, au palier 0.
+## { type, entite, objet: String (uid), nature: "offensive" | "defensive" }
+const CMD_MOUNT_NATURE := "nature_monture"
 ## Exploration, à côté d'un meuble (coffre, lit) : l'utiliser. { type, entite: String, case: Vector2i }
 const CMD_USE := "utiliser"
 ## Mode admin (tests), hors combat. { type, entite, action, ... } : « activer » (mdp : `World.ADMIN_PASSWORD`), puis
@@ -540,6 +543,8 @@ const REASON_TOO_MANY_LINES := "trop_de_lignes"
 const REASON_NO_FREE_PLOT := "emplacements_pleins"
 ## Enclos : plus de place (`Paddock.places`).
 const REASON_PADDOCK_FULL := "enclos_plein"
+## Apprivoiser : monture qui demande un palier d'éleveur plus haut (`palier_eleveur` de son champ `monture`).
+const REASON_BREEDER_TIER := "palier_eleveur"
 ## Mode admin : pas activé, ou mauvais mot de passe.
 const REASON_NOT_ADMIN := "pas_admin"
 const REASON_WRONG_PHASE := "mauvaise_phase"

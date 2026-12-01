@@ -52,5 +52,9 @@
     2,
     6
   ],
-  "mot": "de Loup"
+  "mot": "de Loup",
+  "monture": {
+    "espece": "loup",
+    "robe": "gris"
+  }
 }

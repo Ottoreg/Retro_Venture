@@ -72,7 +72,7 @@ préfère trancher plus tard.
   2 h à docilité 0, −10 % par objet posé et par rang de Dressage ; 2 places + 1 par palier d'éleveur ; 2 fumiers et 50 de
   réputation par monture dressée ; sortie trop tôt : elle ressort sauvage ; le fumier divise par 2 la pousse restante.
 
-### Lot 5 : la monture équipée
+### Lot 5 : la monture équipée (fait le 01/12/2026, `tests/core/test_monture.gd`)
 - Emplacement `monture` dans `Inventory.SLOTS`, et fenêtre de monture : espèce, robe, nature,
   palier, points, énergie.
 - Choix de la nature (offensive ou défensive) au palier 0, une fois pour toutes.
@@ -82,9 +82,14 @@ préfère trancher plus tard.
   ce sera un lot d'art à part (pour commencer, une petite icône près du personnage).
 - Protocole v28, tests du noyau, captures de la fenêtre.
 
-### Lot 6 : les 4 montures-monstres
+### Lot 6 : les 4 montures-monstres (fait le 01/12/2026)
 - Champ `monture` sur le loup des collines, le cerf enchanté, le grouilleur et l'olifant de guerre
   (Vétéran), avec l'élément unique de chacun (Tempête, Givre, Flamme, Acier).
+
+Lots 5 et 6, valeurs provisoires (décisions 2, 3, 7 et 8) : bonus au palier 5 de 80 points de caractéristique ou 20 % de
+résistance partagés entre les éléments, Onyx 1 PM + 10, Cristal 1 PA + 10 ; paliers à 100 / 300 / 600 / 1 000 / 1 500 points,
+2 points par palier de monstre vaincu ; énergie 100, −5 par combat, rechargée par Gaspard avec une mangeoire ; l'olifant
+demande Vétéran, les trois autres Inconnu. Fenêtre de la monture ouverte depuis l'inventaire (bouton « Monture… »).
 
 ### Lot 7, plus tard : robes, reproduction et chef-d'œuvre
 - Robes rares, reproduction à l'enclos (mâle et femelle, héritage d'une partie des bonus, portées limitées).

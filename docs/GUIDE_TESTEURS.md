@@ -399,7 +399,9 @@ le **lit** de votre maison les rend tous d'un coup.
     il peut le faire passer de votre côté (une **monture sauvage** dans l'inventaire). Gaspard, le garçon d'enclos (à la
     barrière des enclos), la dresse en temps réel (1 à 2 h, moins avec une mangeoire, un abreuvoir, une brosse ou un
     épouvantail posés) : elle ressort **dressée**, avec du **fumier** qui accélère la pousse dans les instances de métier.
-    La monter viendra ensuite.
+    Portez-la à l'emplacement **Monture** de l'inventaire et choisissez sa nature (bouton « Monture… ») : elle vous fait
+    courir plus vite, gagne des points dans les combats gagnés et donne un bonus qui grandit avec son palier. Le loup des
+    collines, le cerf enchanté, le grouilleur et l'olifant de guerre (éleveur Vétéran) s'apprivoisent aussi.
   - Le **Trône de Cendre** (carte d'élite de test, gratuit par les Pierres) : le Souverain Cendré,
     le monstre le plus puissant du jeu, pour les curieux.
   - La **Tour céleste** (gratuite par les Pierres) : battez **Cupidon** sur le parvis pour sa clé,

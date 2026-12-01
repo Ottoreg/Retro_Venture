@@ -2430,6 +2430,8 @@ func tame_blocker(caster: Fighter, target: Fighter) -> String:
 		return Protocol.REASON_NO_TARGET
 	if target.monture.is_empty() or not target.master.is_empty():
 		return Protocol.REASON_NOT_TAMABLE
+	if int(target.monture.get("palier_eleveur", 0)) > caster.breeder_tier:
+		return Protocol.REASON_BREEDER_TIER
 	if fighters.any(func(f: Fighter) -> bool: return f != target and f.team == target.team and f.is_alive() and f.master.is_empty()):
 		return Protocol.REASON_NOT_LAST
 	return Protocol.REASON_TOO_HEALTHY if target.hp * 100 >= target.max_hp * TAME_HP_PERCENT else ""

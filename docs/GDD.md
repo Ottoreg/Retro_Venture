@@ -2750,6 +2750,22 @@ pousse dans une instance de métier (fenêtre des métiers, bouton Instance), **
 `enclos`, événement `etat_enclos`, protocole v29 ; `tests/core/test_enclos.gd`, capture `docs/captures/elevage/enclos.png`.
 Icônes des nouveaux objets provisoires (celle du licol).
 
+**La monture dans le jeu** (01/12/2026, lots 5 et 6, valeurs provisoires ; `Mount`, `core/items/mount.gd`) : la monture
+dressée se porte à l'emplacement **Monture** de l'inventaire ; son état est dans le champ `monture` de son entrée (nature,
+points, énergie en plus). Bouton « Monture… » de l'inventaire : fenêtre de la monture (espèce, robe, éléments, nature, palier,
+points, énergie, bonus) ; la **nature** (offensive ou défensive) se choisit au palier 0, une fois pour toutes (commande
+`nature_monture`). Bonus au palier 5, partagé entre ses éléments : **80 points de caractéristique** (offensive : Flamme →
+Intelligence, Tempête → Agilité, Givre → Perception, Acier → Force) ou **20 % de résistance** (défensive) ; Onyx : 1 PM et
+10 % de dégâts spectraux (offensive) ou 10 de réduction de dégâts (défensive, fixe faute de réduction en %) ; Cristal : 1 PA
+et 10 % de dégâts dévastateurs ou 10 % d'épines. Paliers à **100, 300, 600, 1 000 et 1 500 points** (20 à 100 % du bonus ;
+PA et PM à partir de 60 %). Portée pendant un combat : **−5 d'énergie** (100 au plein ; à 0, plus de bonus ; Gaspard la
+nourrit au plein s'il a une mangeoire posée) et, si le combat est gagné, **2 points par palier de monstre vaincu**, plus rien
+au palier 5. Le bonus est rangé dans les `jets` de l'entrée (`Mount.refresh`) et compte comme un équipement. Hors combat, on
+court à × 1,8 au lieu de × 1,4 (`MapView.RUN_FACTOR_MOUNT`) ; une petite icône près du personnage en attendant les dessins
+du cavalier. **Montures-monstres** (lot 6) : loup des collines (Tempête), cerf enchanté (Givre), grouilleur (Flamme) et
+olifant de guerre (Acier, palier d'éleveur **Vétéran** : `palier_eleveur` du champ `monture`, raison `palier_eleveur`).
+Protocole v31 ; `tests/core/test_monture.gd`, captures `docs/captures/elevage/monture.png` et `monture_carte.png`.
+
 Exclus : les créatures qui parlent ou se croient des personnes (trolls, gobelins, épouvantails,
 arbres vivants, morilles), et celles trop petites (rats, vampipistrelles, corbacs). Chaque camp a
 une monture de départ, dans sa zone.

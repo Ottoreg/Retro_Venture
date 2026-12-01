@@ -564,7 +564,7 @@ func test_forge_ressources_et_enclumes() -> void:
 			assert_true(element in elements.get(material, []), "%s : une matière %s" % [material, element])
 	for item: Dictionary in game_data.items.values():
 		if Item.is_equipment(item):
-			assert_true(game_data.item_sets.has(item["id"]) or item["id"].begins_with("forge_"), "%s : hors panoplie" % item["id"])
+			assert_true(game_data.item_sets.has(item["id"]) or item["id"].begins_with("forge_") or item["id"] == Paddock.TAMED_MOUNT, "%s : hors panoplie" % item["id"])
 	for type: String in Forge.TYPES:
 		assert_true(game_data.items.has(Forge.template_id(type)), "modèle de forge %s" % type)
 	for map_id in ["maison_joueur", "maison_crasse_roc", "maison_sylvebrume"]:

@@ -492,7 +492,10 @@ n'est pas une famille, elle n'a donc pas d'élite (les tests le vérifient, et q
 famille existante).
 
 Un monstre **apprivoisable** (élevage, GDD § 10.3) a un champ `monture` : `{ "espece": "ampa", "robe": "brun" }` ; jamais
-une élite ni un boss. Le sort `apprivoiser` (effet `apprivoiser`, donné par le `licol`) ne vise que lui.
+une élite ni un boss. Le sort `apprivoiser` (effet `apprivoiser`, donné par le `licol`) ne vise que lui. `palier_eleveur`
+(facultatif, 0 à 5) : palier d'éleveur qu'il faut pour l'apprivoiser (l'olifant : 3, Vétéran). Les éléments de son bonus de
+monture viennent de sa robe ou de son espèce (`Mount.ELEMENTS`, `core/items/mount.gd`). L'objet `monture` (type `monture`) se
+porte à l'emplacement du même nom.
 
 Un **boss** (`"boss": true`) est un monstre unique : ni `famille` ni `elite`, pas d'élite à lui (le
 Souverain Cendré, palier 5).

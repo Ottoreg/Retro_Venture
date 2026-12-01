@@ -68,5 +68,10 @@
     29,
     68
   ],
-  "mot": "d'Olifant"
+  "mot": "d'Olifant",
+  "monture": {
+    "espece": "olifant",
+    "robe": "de guerre",
+    "palier_eleveur": 3
+  }
 }

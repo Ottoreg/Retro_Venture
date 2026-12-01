@@ -51,5 +51,9 @@
     4,
     10
   ],
-  "mot": "de Cerf"
+  "mot": "de Cerf",
+  "monture": {
+    "espece": "cerf",
+    "robe": "enchanté"
+  }
 }

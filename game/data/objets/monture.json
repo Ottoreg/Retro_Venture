@@ -1,9 +1,9 @@
 {
   "id": "monture",
   "nom": "Monture dressée",
-  "type": "ressource",
+  "type": "monture",
   "rarete": "rare",
   "niveau": 1,
   "boutique": false,
-  "description": "Dressée à l'enclos : elle vous porte, et ne mord presque plus. On la montera bientôt."
+  "description": "Dressée à l'enclos : elle vous porte, et ne mord presque plus. Portée, elle fait courir plus vite et, une fois sa nature choisie, donne son bonus au cavalier (fenêtre de la monture, dans l'inventaire)."
 }
