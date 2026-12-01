@@ -630,6 +630,8 @@ func _execute_exploration(p: PlayerState, command: Dictionary) -> Array[Dictiona
 			return _infuse(p, command)
 		if type in [Protocol.CMD_PLOT, Protocol.CMD_UNLOCK_PLOT]:
 			return _plot_command(p, command)
+		if type == Protocol.CMD_PADDOCK:
+			return _paddock(p, command)
 		if type == Protocol.CMD_USE:
 			return _use(p, command)
 		if type == Protocol.CMD_DEPOSIT:
@@ -803,6 +805,9 @@ func _talk(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 		_set_map(p, next_map, next_map.spawn, others)
 		_append_map_change(events, others, {"type": Protocol.EVT_MAP_CHANGED, "carte": p.map.id, "nom": p.map.display_name, "position": p.cell})
 		events.append_array(_inventory_events(p))
+		return events
+	if npc.get("enclos", false) and data != null:
+		events.append(_paddock_event(p, npc["id"]))
 		return events
 	if npc.get("marchand", false) and data != null:
 		events.append({
@@ -2504,6 +2509,8 @@ func _plot_command(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 		state["debloquees"].append(marker)
 	else:
 		var cell: Variant = command.get("case")
+		if command.get("fumier", false):
+			return _manure(p, command, job, cell, state)
 		var plot_map := _load_map(Plots.MAPS[job])
 		if plot_map == null or typeof(cell) != TYPE_VECTOR2I or not plot_map.plot_cells.has(cell) or (marker != "" and marker not in state["debloquees"]):
 			return _refused(command, Protocol.REASON_INVALID_COMMAND)
@@ -2520,6 +2527,68 @@ func _plot_command(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 			events.append({"type": Protocol.EVT_PLOTS, "parcelles": plots_view(p), "epuisees": p.instance.depleted.keys()})
 	events.append(_character_event(p))
 	return events
+
+
+## Fumier sur une ressource posée qui pousse encore : la pousse restante est divisée par 2.
+func _manure(p: PlayerState, command: Dictionary, job: String, cell: Variant, state: Dictionary) -> Array[Dictionary]:
+	var plot: Array = state["parcelles"].get(Plots.key(cell), []) if typeof(cell) == TYPE_VECTOR2I else []
+	var left: float = float(plot[1]) - wall_clock.call() if not plot.is_empty() else 0.0
+	if left <= 0.0 or not p.character.inventory.remove(Paddock.MANURE):
+		return _refused(command, Protocol.REASON_INVALID_COMMAND)
+	plot[1] = wall_clock.call() + left / 2.0
+	var events: Array[Dictionary] = []
+	if p.map.job == job and p.instance.depleted.has(cell):
+		p.instance.depleted[cell] = clock + left / 2.0
+		events.append({"type": Protocol.EVT_PLOTS, "parcelles": plots_view(p), "epuisees": p.instance.depleted.keys()})
+	events.append_array(_inventory_events(p))
+	return events
+
+
+## Enclos de l'éleveur (`Paddock`), à côté de son PNJ : y déposer une monture sauvage ou un objet d'élevage, en sortir
+## une monture (dressée si son temps est passé : fumier et réputation d'éleveur en plus ; sinon rendue sauvage).
+func _paddock(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
+	var npc := p.map.get_npc(str(command.get("pnj", "")))
+	if not _is_player_command(p, command) or data == null:
+		return _refused(command, Protocol.REASON_INVALID_COMMAND)
+	if npc.is_empty() or not npc.get("enclos", false):
+		return _refused(command, Protocol.REASON_UNKNOWN_ENTITY)
+	if not GameMap.is_adjacent(p.cell, npc["case"]):
+		return _refused(command, Protocol.REASON_TOO_FAR)
+	var state := p.character.paddock_state()
+	var inventory := p.character.inventory
+	var events: Array[Dictionary] = []
+	var entry: Dictionary = inventory.entries.get(command.get("objet"), {})
+	var place: Variant = command.get("place")
+	if command.get("action") == "deposer" and entry.get("objet") == WILD_MOUNT:
+		if state["montures"].size() >= Paddock.places(p.character.job_reputation(Paddock.JOB)):
+			return _refused(command, Protocol.REASON_PADDOCK_FULL)
+		var bonus: float = Paddock.TOOL_BONUS * state["objets"].size() + Profession.skill_value(Paddock.JOB, "dressage", p.character.job_rank(Paddock.JOB, "dressage"))
+		state["montures"].append({"monture": entry["monture"], "pret": wall_clock.call() + Paddock.train_time(int(entry["monture"]["docilite"]), bonus)})
+		inventory.remove(entry["uid"])
+	elif command.get("action") == "deposer" and entry.get("objet") in Paddock.TOOLS and entry["objet"] not in state["objets"]:
+		state["objets"].append(entry["objet"])
+		inventory.remove(entry["uid"])
+	elif command.get("action") == "sortir" and typeof(place) == TYPE_INT and place >= 0 and place < state["montures"].size():
+		if inventory.is_full():
+			return _refused(command, Protocol.REASON_INVENTORY_FULL)
+		var mount: Dictionary = state["montures"].pop_at(place)
+		var trained: bool = wall_clock.call() >= float(mount["pret"])
+		inventory.add(data.items[Paddock.TAMED_MOUNT if trained else WILD_MOUNT], 1, {}, false, {}, mount["monture"])
+		if trained:
+			inventory.add(data.items[Paddock.MANURE], Paddock.MANURE_PER_MOUNT, {}, true)
+			events.append(_job_event(p, Paddock.JOB, Paddock.REPUTATION, 1))
+	else:
+		return _refused(command, Protocol.REASON_INVALID_COMMAND)
+	events.append(_paddock_event(p, npc["id"]))
+	events.append_array(_inventory_events(p))
+	return events
+
+
+func _paddock_event(p: PlayerState, npc_id: String) -> Dictionary:
+	var now: float = wall_clock.call()
+	return {"type": Protocol.EVT_PADDOCK, "pnj": npc_id, "places": Paddock.places(p.character.job_reputation(Paddock.JOB)),
+		"objets": p.character.paddock_state()["objets"].duplicate(), "montures": p.character.paddock_state()["montures"].map(
+			func(mount: Dictionary) -> Dictionary: return {"monture": mount["monture"].duplicate(), "reste": maxf(0.0, float(mount["pret"]) - now)})}
 
 
 ## Ressources posées dans l'instance de métier où se trouve le joueur : [{ case, marqueur }] (vide ailleurs).

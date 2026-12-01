@@ -308,6 +308,11 @@ func plot_state(job_id: String) -> Dictionary:
 	return Plots.state_of(_job(job_id))
 
 
+## Enclos de l'éleveur (`Paddock.state_of`) : montures au dressage et objets d'élevage posés.
+func paddock_state() -> Dictionary:
+	return Paddock.state_of(_job(Paddock.JOB))
+
+
 func job_points(job_id: String) -> int:
 	return int(jobs.get(job_id, {}).get("points", 0))
 
@@ -462,6 +467,7 @@ static func _entries_sheet(source: Inventory, data: GameData) -> Array:
 			"jets": entry["jets"].duplicate(),
 			"emplacement": source.slot_of(entry["uid"]),
 			"forge": entry.get("forge", {}).duplicate(true),
+			"monture": entry.get("monture", {}).duplicate(),
 		})
 	listed.sort_custom(_inventory_order)
 	return listed
@@ -566,6 +572,13 @@ static func from_dict(data: Dictionary, known_items: Dictionary = {}) -> Charact
 						var plot: Variant = saved_job["instance"]["parcelles"][cell_key]
 						if typeof(plot) == TYPE_ARRAY and plot.size() == 2 and typeof(plot[0]) == TYPE_STRING and typeof(plot[1]) in [TYPE_INT, TYPE_FLOAT]:
 							plots["parcelles"][str(cell_key)] = [plot[0], float(plot[1])]
+				var pen: Variant = saved_job.get("enclos")
+				if typeof(pen) == TYPE_DICTIONARY:  # Enclos de l'éleveur (`Paddock`).
+					var paddock := Paddock.state_of(character.jobs[str(job_id)])
+					paddock["objets"] = _string_list(pen.get("objets", []))
+					for mount: Variant in pen.get("montures", []) if typeof(pen.get("montures")) == TYPE_ARRAY else []:
+						if typeof(mount) == TYPE_DICTIONARY and typeof(mount.get("monture")) == TYPE_DICTIONARY and typeof(mount.get("pret")) in [TYPE_INT, TYPE_FLOAT]:
+							paddock["montures"].append(mount.duplicate(true))
 	if typeof(data.get("inventaire")) == TYPE_DICTIONARY:
 		character.inventory = Inventory.from_dict(data["inventaire"], known_items)
 	character.known_passages = _string_list(data.get("pierres_connues", []))

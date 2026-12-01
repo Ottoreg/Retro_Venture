@@ -1,0 +1,8 @@
+{
+  "id": "mangeoire",
+  "nom": "Mangeoire",
+  "type": "ressource",
+  "rarete": "commun",
+  "niveau": 1,
+  "description": "Une auge en bois. L'ampa y mange, donc il écoute. Posée à l'enclos, elle accélère le dressage."
+}

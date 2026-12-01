@@ -1,0 +1,9 @@
+{
+  "id": "fumier",
+  "nom": "Fumier",
+  "type": "ressource",
+  "rarete": "commun",
+  "niveau": 1,
+  "boutique": false,
+  "description": "Ce que rend l'enclos. Posé sur une ressource qui pousse dans une instance de métier, il divise par deux le temps qui reste."
+}

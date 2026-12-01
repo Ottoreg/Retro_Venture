@@ -25,7 +25,7 @@
     " ..................",
     ":::::::::@:::::::::",
     " ........:.......A.",
-    ".....A...:.........",
+    ".....A..b:.........",
     " .||||||.:.||||||..",
     "..|....|.:.|....|..",
     " .|....|.:.|....|..",
@@ -49,7 +49,17 @@
       "marchand": true,
       "repliques": [
         "Bienvenue aux Courses ! Licols, conseils, pansements : tout se vend, surtout les pansements.",
-        "Un ampa, ça s'apprivoise au licol, quand il est seul et à bout de souffle. Et ça se dresse à l'enclos. Pas encore ouvert, l'enclos : on cherche qui a gardé la clé."
+        "Un ampa, ça s'apprivoise au licol, quand il est seul et à bout de souffle. Et ça se dresse à l'enclos : voyez Gaspard, à la barrière. Mangeoires, abreuvoirs, brosses, épouvantails : je vends tout ça aussi."
+      ]
+    },
+    {
+      "marqueur": "b",
+      "id": "garcon_d_enclos_gaspard",
+      "nom": "Gaspard, garçon d'enclos",
+      "enclos": true,
+      "repliques": [
+        "L'enclos, c'est ici. Vous me laissez la bête, je la dresse, vous revenez quand elle ne mord plus.",
+        "Une mangeoire, un abreuvoir, une brosse, un épouvantail : chacun fait gagner du temps. Le fumier, je vous le rends, c'est cadeau."
       ]
     }
   ]

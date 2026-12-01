@@ -1,0 +1,9 @@
+{
+  "id": "monture",
+  "nom": "Monture dressée",
+  "type": "ressource",
+  "rarete": "rare",
+  "niveau": 1,
+  "boutique": false,
+  "description": "Dressée à l'enclos : elle vous porte, et ne mord presque plus. On la montera bientôt."
+}

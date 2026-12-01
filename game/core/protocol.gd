@@ -9,7 +9,7 @@ extends RefCounted
 
 ## Version du protocole, vérifiée à la connexion : à augmenter à chaque changement incompatible
 ## d'une commande ou d'un événement.
-const VERSION := 28
+const VERSION := 29
 
 # --- Commandes (client → noyau) ---
 
@@ -61,8 +61,13 @@ const CMD_INFUSE := "infuser"
 ## Instance de métier (GDD § 10.3, `Plots`), hors combat : poser une ressource débloquée sur un emplacement (marqueur "" :
 ## le libérer ; la pousse repart de zéro). { type, entite, metier: String, case: Vector2i, marqueur: String }
 const CMD_PLOT := "disposer"
+## Fumier (`Paddock.MANURE`) : `fumier: true` et `marqueur` "" sur une ressource posée qui pousse encore : pousse restante ÷ 2.
 ## Débloquer une ressource du métier pour son instance, contre des points de maîtrise. { type, entite, metier, marqueur }
 const CMD_UNLOCK_PLOT := "debloquer"
+## Enclos de l'éleveur (GDD § 10.3, `Paddock`), à côté de son PNJ (`enclos`) : « deposer » une monture sauvage ou un objet
+## d'élevage (objet : uid), « sortir » une monture (place : index ; dressée si son temps est passé, sinon encore sauvage).
+## { type, entite, pnj: String, action: String, objet: String | place: int }
+const CMD_PADDOCK := "enclos"
 ## Exploration, à côté d'un meuble (coffre, lit) : l'utiliser. { type, entite: String, case: Vector2i }
 const CMD_USE := "utiliser"
 ## Mode admin (tests), hors combat. { type, entite, action, ... } : « activer » (mdp : `World.ADMIN_PASSWORD`), puis
@@ -188,6 +193,9 @@ const EVT_GROUP_RESPAWNED := "reapparition"
 const EVT_GROUP_MOVED := "promenade"
 ## Coffre ouvert ou modifié. { type, case: Vector2i, coffre: { objets: Array, places: int } }
 const EVT_CHEST := "coffre"
+## Enclos ouvert ou modifié. { type, pnj: String, places: int, objets: Array[String],
+## montures: [{ monture: Dictionary, reste: float (secondes de dressage restantes) }] }
+const EVT_PADDOCK := "etat_enclos"
 ## Le joueur s'assoit ou se relève (aussi tout seul, avant une marche ou un combat).
 ## { type, entite: String, assis: bool }
 const EVT_SAT := "assis"
@@ -527,6 +535,8 @@ const REASON_MISSING_INGREDIENTS := "ingredients_manquants"
 ## Forge : plus de `Forge.MAX_LINES` lignes de caractéristiques.
 const REASON_TOO_MANY_LINES := "trop_de_lignes"
 const REASON_NO_FREE_PLOT := "emplacements_pleins"
+## Enclos : plus de place (`Paddock.places`).
+const REASON_PADDOCK_FULL := "enclos_plein"
 ## Mode admin : pas activé, ou mauvais mot de passe.
 const REASON_NOT_ADMIN := "pas_admin"
 const REASON_WRONG_PHASE := "mauvaise_phase"

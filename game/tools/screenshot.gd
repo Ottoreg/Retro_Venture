@@ -111,6 +111,16 @@ func _process(_delta: float) -> bool:
 				"jets": {"initiative": 9, "perception": 2, "agilite": 1}, "bonus": {"initiative": [8, 11], "perception": [2, 2], "agilite": [1, 1]}})
 			for item_id: String in ["peau_de_loup", "croc_de_loup", "croc_de_loup", "dent_de_rat", "corne_du_balourd", "feuille_de_papier"]:
 				forge._change(item_id, 1)
+		elif _action == "enclos":
+			# Enclos de l'éleveur : deux montures sauvages et une mangeoire dans le sac, deux ampas au dressage.
+			var world := view.server
+			for robe in ["roux", "onyx"]:
+				world.character.inventory.add(world.data.items[World.WILD_MOUNT], 1, {}, false, {}, {"espece": "ampa", "robe": robe, "sexe": "femelle", "docilite": 64})
+			world.character.inventory.add(world.data.items["mangeoire"])
+			view.refresh_state()
+			_scene._paddock.show_paddock({"pnj": "garcon_d_enclos_gaspard", "places": 3, "objets": ["brosse", "abreuvoir"], "montures": [
+				{"monture": {"espece": "ampa", "robe": "brun", "sexe": "male", "docilite": 40}, "reste": 0.0},
+				{"monture": {"espece": "ampa", "robe": "cristal", "sexe": "femelle", "docilite": 82}, "reste": 2460.0}]})
 		elif _action in ["infusion", "essences"]:
 			# Enclume, onglet Infusion, forgeron Maître : crocs de loup (miroir proposé), une essence et des bottes forgées choisies.
 			var world := view.server

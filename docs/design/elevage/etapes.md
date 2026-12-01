@@ -59,7 +59,7 @@ préfère trancher plus tard.
 - Fait avec des valeurs provisoires (décision 4) : 50 % − 10 par palier du monstre au-dessus du 1er, + 10 par palier
   d'éleveur, + la compétence ; raté, le licol reste.
 
-### Lot 4 : l'enclos
+### Lot 4 : l'enclos (fait le 01/12/2026, `tests/core/test_enclos.gd`)
 - Instance `enclos` sur le modèle des instances de métier, ouverte depuis la porte des enclos des
   Courses d'Ampas.
 - On y pose une monture sauvage, qui se dresse en temps réel. Les objets d'élevage (mangeoire,
@@ -67,6 +67,10 @@ préfère trancher plus tard.
   métiers qui les fabriquent n'existent pas.
 - Une monture dressée ressort dans l'inventaire, prête à monter.
 - Fumier produit à l'enclos ; posé sur un emplacement d'instance, il divise la pousse par 2 (engrais, § 10.3).
+- Fait autrement que prévu : l'enclos est une fenêtre ouverte par Gaspard, garçon d'enclos, à la barrière des enclos, et non
+  une carte à part (l'état reste privé, dans le métier d'éleveur). Valeurs provisoires (décision 6) : 1 h à docilité 100,
+  2 h à docilité 0, −10 % par objet posé et par rang de Dressage ; 2 places + 1 par palier d'éleveur ; 2 fumiers et 50 de
+  réputation par monture dressée ; sortie trop tôt : elle ressort sauvage ; le fumier divise par 2 la pousse restante.
 
 ### Lot 5 : la monture équipée
 - Emplacement `monture` dans `Inventory.SLOTS`, et fenêtre de monture : espèce, robe, nature,

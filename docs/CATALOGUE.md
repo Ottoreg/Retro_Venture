@@ -27,7 +27,7 @@ Prix de boutique : selon la rareté (revente à 25 %).
 - [Sorts de race](#sorts-de-race)
 - [Sorts des monstres](#sorts-des-monstres)
 
-**387 objets** (18 armes, 20 coiffes, 20 capes, 20 amulettes, 20 anneaux, 20 ceintures, 20 bottes, 197 ressources, 37 plans de forge, 9 objets de quête), **115 monstres** et **373 sorts**.
+**393 objets** (18 armes, 20 coiffes, 20 capes, 20 amulettes, 20 anneaux, 20 ceintures, 20 bottes, 203 ressources, 37 plans de forge, 9 objets de quête), **115 monstres** et **373 sorts**.
 
 ## Armes
 
@@ -206,6 +206,7 @@ Prix de boutique : selon la rareté (revente à 25 %).
 
 | Nom | Niv. | Rareté | Forge | Obtention | Description |
 |---|---|---|---|---|---|
+| **Abreuvoir** | 1 | Commun | — | boutique 4 brumes | Un baquet d'eau claire, au début. Posé à l'enclos, il accélère le dressage. |
 | **Aile de vampipistrelle** | 1 | Commun | +1 Force, cuir | boutique 4 brumes<br>butin : Vampipistrelle comtesse 88 %, Vampipistrelle 55 % | Fine comme du papier, solide comme du cuir, et elle sent la cave. |
 | **Bandeau de braillard** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Grand Gueulard 90 %, Apprenti braillard 55 % | Il empêche la sueur de couler dans les yeux pendant qu'on crie. |
 | **Bave de limace** | 1 | Commun | +1 Perception | boutique 4 brumes<br>butin : Limace reine 90 %, Limace gourmande 60 % | Froide, gluante et étrangement brillante. Les Mycéliens la détestent. |
@@ -215,6 +216,7 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Bois de chêne** | 1 | Peu commun | +1 Force, bois | boutique 12 brumes<br>Bûcheron : Chêne niv. 3 | Dur comme une tête de nain, et presque aussi vieux. |
 | **Bois de frêne** | 1 | Commun | +1 Agilité, bois | boutique 4 brumes<br>Bûcheron : Frêne niv. 1 | Souple et droit. Les elfes en font des arcs, les humains des manches de pioche. |
 | **Braise vive** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Grande Étincelle 60 %, Étincelle folle 15 % | Elle ne s'éteint jamais. Elle boude, parfois. |
+| **Brosse** | 1 | Commun | — | boutique 4 brumes | Pour les plumes. L'ampa adore, l'éleveur un peu moins. Posée à l'enclos, elle accélère le dressage. |
 | **Caillou de fronde** | 1 | Commun | +1 Perception | boutique 4 brumes<br>butin : Frondeur vétéran 90 %, Gobelin frondeur 60 % | Un caillou. Rond. Réglementaire, d'après le gobelin qui le tenait. |
 | **Carapace de grouilleur** | 1 | Commun | +1 Force | boutique 4 brumes<br>butin : Grouilleur ancestral 90 %, Grouilleur 50 % | Un anneau de carapace verte. Il en manque une centaine pour faire le tour. |
 | **Carnet de factures** | 1 | Peu commun | +1 Intelligence | boutique 12 brumes<br>butin : Contrôleur des Poids et Mesures 60 %, Apprenti mineur 15 % | Toutes adressées à « Monsieur Quelqu'un ». Toutes impayées. |
@@ -234,6 +236,7 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Feuille de papier** | 1 | Commun | — | boutique 4 brumes | Posée sur l'enclume, elle reçoit le patron de l'objet forgé. En attendant que l'agriculteur en fasse, les marchands la vendent. |
 | **Fiche de paie gobeline** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Frondeur vétéran 50 %, Gobelin frondeur 15 %<br>« Aux armes, citoyens (surtout vous) » : sur Gobelin frondeur, Frondeur vétéran (50 %)<br>« Fausse fiche de présence » : sur Gobelin frondeur, Frondeur vétéran (50 %) | « Salaire : 0. Primes : 0. Retenue pour usure de cailloux : 3. » Document historique. |
 | **Fragment indécis** | 1 | Commun | +1 Intelligence | boutique 4 brumes<br>butin : Grand Mal-Éclos 90 %, Élémentaire mal éclos 55 % | Un bout d'élémentaire qui change de couleur quand on ne le regarde pas. |
+| **Fumier** | 1 | Commun | — | **aucune** | Ce que rend l'enclos. Posé sur une ressource qui pousse dans une instance de métier, il divise par deux le temps qui reste. |
 | **Glande acide** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Grouilleur ancestral 50 %, Grouilleur 15 % | À manipuler avec des gants. Et une pince. Et de loin. |
 | **Goujon** | 1 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (goujon) niv. 1 | Petit, gris, et persuadé d'être un brochet. |
 | **Goujon doré** | 1 | Rare | — | Pêcheur : Remous (goujon) niv. 1, récolte rare | Un goujon qui a réussi. Il ne parle plus aux autres. |
@@ -245,9 +248,11 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Licol** | 1 | Commun | — | boutique 4 brumes | Une corde, un nœud, beaucoup d'optimisme. Il en faut un pour apprivoiser un monstre. En attendant que le Costumier en tresse, les marchands le vendent. |
 | **Lin** | 1 | Commun | +1 Prospection, tissu | boutique 4 brumes<br>Agriculteur : Lin niv. 3 | Fibre souple et bleutée : la base des chemises qui grattent. |
 | **Lin des fées** | 1 | Rare | +1 Portée, tissu | Agriculteur : Lin niv. 3, récolte rare | Si fin qu'on le voit à peine. Les elfes jurent l'avoir inventé. |
+| **Mangeoire** | 1 | Commun | — | boutique 4 brumes | Une auge en bois. L'ampa y mange, donc il écoute. Posée à l'enclos, elle accélère le dressage. |
 | **Minerai de cuivre** | 1 | Commun | +1 Intelligence, minerai | boutique 4 brumes<br>Mineur : Cuivre niv. 1 | Ça brille un peu, ça verdit beaucoup. |
 | **Minerai de fer** | 1 | Peu commun | +1 Force, minerai | boutique 12 brumes<br>Mineur : Fer niv. 3 | Lourd, terne, indispensable. Comme un garde de Hautepierre. |
 | **Moelle fossile** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Fémur du Général 60 %, Os errant 15 % | Trois siècles d'âge. Toujours nourrissante, paraît-il. |
+| **Monture dressée** | 1 | Rare | — | **aucune** | Dressée à l'enclos : elle vous porte, et ne mord presque plus. On la montera bientôt. |
 | **Monture sauvage** | 1 | Rare | — | **aucune** | Une bête apprivoisée, pas encore dressée : elle vous suit, mais seulement quand elle l'a décidé. Il faudra la dresser à l'enclos avant de la monter. |
 | **Mucus épais** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Limace reine 60 %, Limace gourmande 15 % | Ça colle. Ça colle vraiment beaucoup. |
 | **Mèche de lampe** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Contrôleur des Poids et Mesures 90 %, Apprenti mineur 55 % | Elle grésille encore. Facturée à la minute d'éclairage. |
@@ -273,6 +278,7 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Voile de deuil** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Grande Pleureuse 60 %, Pleureuse de l'Ossuaire 15 % | Noir, léger, et toujours un peu humide. |
 | **Écorce vivante** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Arbre millénaire 90 %, Arbre vivant 60 % | Elle bouge encore un peu. C'est normal, paraît-il. |
 | **Épi doré** | 1 | Rare | — | Agriculteur : Blé niv. 1, récolte rare | Un épi qui brille au soleil. Personne ne sait s'il se mange ou s'il se porte. |
+| **Épouvantail** | 1 | Commun | — | boutique 4 brumes | Il ne fait peur à personne, mais l'ampa s'habitue aux silhouettes. Posé à l'enclos, il accélère le dressage. |
 | **Étincelle captive** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Grande Étincelle 90 %, Étincelle folle 60 % | Elle saute dans le bocal. Ne l'ouvrez pas près des cheveux. |
 | **Avoine** | 2 | Commun | — | boutique 4 brumes<br>Agriculteur : Avoine niv. 8 | Les chevaux en raffolent, les aventuriers s'en contentent. |
 | **Avoine du Champion** | 2 | Rare | — | Agriculteur : Avoine niv. 8, récolte rare | Un cheval en a mangé une fois. Il a gagné une course qu'il ne courait pas. |

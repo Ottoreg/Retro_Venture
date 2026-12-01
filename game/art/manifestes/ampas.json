@@ -422,6 +422,48 @@
         22,
         22
       ]
+    },
+    "objet_mangeoire": {
+      "fichier": "objets/licol.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_abreuvoir": {
+      "fichier": "objets/licol.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_brosse": {
+      "fichier": "objets/licol.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_epouvantail": {
+      "fichier": "objets/licol.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_monture": {
+      "fichier": "objets/licol.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_fumier": {
+      "fichier": "objets/licol.svgt",
+      "ancre": [
+        22,
+        22
+      ]
     }
   },
   "pnj": {
@@ -433,6 +475,16 @@
         "pantalon": "4a3a2a",
         "cheveux": "c0c0b8",
         "peau": "e0b890"
+      }
+    },
+    "garcon_d_enclos_gaspard": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "6a7a3a",
+        "manches": "5a4a2a",
+        "pantalon": "3a3a2a",
+        "cheveux": "8a5a2a",
+        "peau": "e8c09a"
       }
     }
   }

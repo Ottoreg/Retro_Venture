@@ -160,6 +160,11 @@ func _refresh_plots(job_id: String, character: Character) -> void:
 	_plot_choice.clear()
 	_plot_choice.add_item("Retirer")
 	_plot_choice.set_item_metadata(0, "")
+	if character.inventory.quantity_of(Paddock.MANURE) > 0:
+		_plot_choice.add_item("Fumier ×%d (pousse restante ÷ 2)" % character.inventory.quantity_of(Paddock.MANURE))
+		_plot_choice.set_item_metadata(1, Paddock.MANURE)
+		if chosen == Paddock.MANURE:
+			_plot_choice.select(1)
 	for marker: String in state["debloquees"]:
 		_plot_choice.add_item(world.data.nodes[marker]["nom"])
 		_plot_choice.set_item_metadata(_plot_choice.item_count - 1, marker)
@@ -186,7 +191,8 @@ func _refresh_plots(job_id: String, character: Character) -> void:
 		button.text = str(node.get("nom", "")).left(3)
 		button.tooltip_text = "Emplacement libre" if node.is_empty() else "%s : %s" % [node["nom"], "mûre" if left <= 0 else "mûre dans %d min" % left]
 		button.pressed.connect(func() -> void: map_view.send_command({"type": Protocol.CMD_PLOT, "entite": world.player_id, "metier": job_id,
-			"case": cell, "marqueur": _plot_choice.get_item_metadata(_plot_choice.selected)}))
+			"case": cell}.merged({"marqueur": "", "fumier": true} if _plot_choice.get_item_metadata(_plot_choice.selected) == Paddock.MANURE
+			else {"marqueur": _plot_choice.get_item_metadata(_plot_choice.selected)})))
 		_plot_view.add_child(button)
 
 

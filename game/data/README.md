@@ -150,6 +150,8 @@ répliques une par une, dans une bulle.
 ]
 ```
 
+Avec `"enclos": true`, le PNJ ouvre l'**enclos de l'éleveur** (`core/jobs/paddock.gd`, GDD § 10.3) : Gaspard aux Courses d'Ampas.
+
 Avec `"marchand": true`, le PNJ ouvre une **boutique** au lieu de la bulle (sa première réplique sert
 de salut). Il vend tous les objets de `objets/` et rachète tout objet non porté. Les prix dépendent de
 la rareté (`Item.EQUIPMENT_PRICES` et `Item.RESOURCE_PRICES` dans `core/items/item.gd`) et, pour

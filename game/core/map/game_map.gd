@@ -77,7 +77,8 @@ var resource_nodes: Dictionary = {}
 ## fois ce boss vaincu (variantes corrompues d'une zone de départ, voir `World.defeated_bosses`).
 ## Dans le monde, un groupe a aussi son `foyer` (sa case d'origine) et peut s'en éloigner un peu.
 var groups: Array[Dictionary] = []
-## PNJ : { id: String, nom: String, case: Vector2i, repliques: Array (textes), marchand: bool, explication: Array
+## PNJ : { id: String, nom: String, case: Vector2i, repliques: Array (textes), marchand: bool, enclos: bool (ouvre
+## l'enclos de l'éleveur, `Paddock`), explication: Array
 ## (textes proposés à la fin du dialogue, comme la forge expliquée par les forgerons), entree: { carte, cle,
 ## salle_videe } (portier : contre la clé s'il en faut une, fait entrer sur cette carte, une fois tous les groupes de la
 ## carte vaincus avec `salle_videe` : la sortie du boss d'un donjon ; vide pour les autres),
@@ -243,8 +244,9 @@ static func validate(data: Dictionary) -> PackedStringArray:
 				errors.append("PNJ %s : « id » et « nom » doivent être des textes" % str(marker))
 			if typeof(npc.get("explication", [])) != TYPE_ARRAY or npc.get("explication", []).any(func(line: Variant) -> bool: return typeof(line) != TYPE_STRING):
 				errors.append("PNJ %s : « explication » doit être une liste de textes" % str(marker))
-			if typeof(npc.get("marchand", false)) != TYPE_BOOL:
-				errors.append("PNJ %s : « marchand » doit valoir true ou false" % str(marker))
+			for flag in ["marchand", "enclos"]:
+				if typeof(npc.get(flag, false)) != TYPE_BOOL:
+					errors.append("PNJ %s : « %s » doit valoir true ou false" % [str(marker), flag])
 			var gate: Variant = npc.get("entree", {})
 			if typeof(gate) != TYPE_DICTIONARY or (not gate.is_empty() and (typeof(gate.get("carte")) != TYPE_STRING or typeof(gate.get("cle", "")) != TYPE_STRING
 					or typeof(gate.get("salle_videe", false)) != TYPE_BOOL)):
@@ -413,7 +415,7 @@ static func from_dict(data: Dictionary) -> GameMap:
 			elif _is_npc_char(character):
 				var npc: Dictionary = npcs_by_marker[character]
 				map.npcs.append({"id": npc["id"], "nom": npc["nom"], "case": cell, "repliques": npc["repliques"].duplicate(),
-					"marchand": npc.get("marchand", false), "explication": npc.get("explication", []).duplicate(),
+					"marchand": npc.get("marchand", false), "enclos": npc.get("enclos", false), "explication": npc.get("explication", []).duplicate(),
 					"entree": npc.get("entree", {}).duplicate(), "don": npc.get("don", ""), "secret": npc.get("secret", {}).duplicate(true)})
 			elif Profession.is_node_char(character):
 				map.resource_nodes[cell] = character

@@ -35,6 +35,9 @@ signal notice(text: String)
 signal chest_changed(event: Dictionary)
 ## Refus d'un dépôt ou d'un retrait au coffre : EVT_REFUSED.
 signal chest_refused(event: Dictionary)
+## Enclos de l'éleveur ouvert ou modifié (EVT_PADDOCK), ou commande refusée.
+signal paddock_changed(event: Dictionary)
+signal paddock_refused(event: Dictionary)
 ## Pierre de Passage utilisée : événement EVT_TRAVEL_MENU.
 signal travel_opened(event: Dictionary)
 signal inventory_changed
@@ -1552,6 +1555,9 @@ func _apply(event: Dictionary) -> float:
 	if type == Protocol.EVT_CHEST:
 		chest_changed.emit(event)
 		return 0.0
+	if type == Protocol.EVT_PADDOCK:
+		paddock_changed.emit(event)
+		return 0.0
 	if type == Protocol.EVT_TRAVEL_MENU:
 		travel_opened.emit(event)
 		return 0.0
@@ -1685,6 +1691,10 @@ func _apply(event: Dictionary) -> float:
 			craft_result.emit(event)
 		if event["commande"] == Protocol.CMD_DEPOSIT or event["commande"] == Protocol.CMD_WITHDRAW:
 			chest_refused.emit(event)
+		if event["commande"] == Protocol.CMD_PADDOCK:
+			paddock_refused.emit(event)
+		if event["commande"] == Protocol.CMD_PLOT and event["raison"] == Protocol.REASON_INVALID_COMMAND:
+			notice.emit("Rien à fumer ici : il faut une ressource posée qui pousse encore, et du fumier.")
 		if event["commande"] == Protocol.CMD_USE:
 			notice.emit("Impossible d'utiliser ce meuble d'ici.")
 		if event["commande"] == Protocol.CMD_ADMIN:

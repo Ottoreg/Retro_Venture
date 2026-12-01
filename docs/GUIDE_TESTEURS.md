@@ -393,7 +393,10 @@ le **lit** de votre maison les rend tous d'un coup.
   - Les **Grandes Plaines** (17 cartes au sud-ouest de Hautepierre, palier 2 et 3) : les 8 **ampas**, futures
     montures (Onyx et Cristal plus rares), et les Courses d'Ampas. Le métier d'**Éleveur** est dans la fenêtre des métiers (J) et Maître Plumard vend les licols aux Courses. Avec un
     licol dans le sac, le sort **Apprivoiser** apparaît en combat : sur le dernier ampa debout, à moins d'un quart de ses PV,
-    il peut le faire passer de votre côté (une **monture sauvage** dans l'inventaire). L'enclos et la monture viendront ensuite.
+    il peut le faire passer de votre côté (une **monture sauvage** dans l'inventaire). Gaspard, le garçon d'enclos (à la
+    barrière des enclos), la dresse en temps réel (1 à 2 h, moins avec une mangeoire, un abreuvoir, une brosse ou un
+    épouvantail posés) : elle ressort **dressée**, avec du **fumier** qui accélère la pousse dans les instances de métier.
+    La monter viendra ensuite.
   - Le **Trône de Cendre** (carte d'élite de test, gratuit par les Pierres) : le Souverain Cendré,
     le monstre le plus puissant du jeu, pour les curieux.
   - La **Tour céleste** (gratuite par les Pierres) : battez **Cupidon** sur le parvis pour sa clé,

@@ -134,7 +134,7 @@ for m in monstres:
 # Lot 2 (24/11/2026) : maître éleveur des Courses d'Ampas, marchand (il vend le licol, comme tous les marchands).
 ELEVEUR = {"marqueur": "a", "id": "maitre_eleveur_plumard", "nom": "Maître Plumard, éleveur", "marchand": True, "repliques": [
     "Bienvenue aux Courses ! Licols, conseils, pansements : tout se vend, surtout les pansements.",
-    "Un ampa, ça s'apprivoise au licol, quand il est seul et à bout de souffle. Et ça se dresse à l'enclos. Pas encore ouvert, l'enclos : on cherche qui a gardé la clé."]}
+    "Un ampa, ça s'apprivoise au licol, quand il est seul et à bout de souffle. Et ça se dresse à l'enclos : voyez Gaspard, à la barrière. Mangeoires, abreuvoirs, brosses, épouvantails : je vends tout ça aussi."]}
 images["objet_licol"] = {"fichier": "objets/licol.svgt", "ancre": [22, 22]}
 # Lot 3 (25/11/2026) : Apprivoiser, donné par le licol (Combat.TAME_SPELL), et la monture sauvage qu'il rapporte.
 ecrire("data/sorts/apprivoiser.json", {"id": "apprivoiser", "nom": "Apprivoiser", "description":
@@ -146,11 +146,31 @@ ecrire("data/objets/monture_sauvage.json", {"id": "monture_sauvage", "nom": "Mon
     "niveau": 1, "boutique": False, "description": "Une bête apprivoisée, pas encore dressée : elle vous suit, mais seulement quand elle l'a décidé. "
     "Il faudra la dresser à l'enclos avant de la monter."})
 images["objet_monture_sauvage"] = {"fichier": "objets/licol.svgt", "ancre": [22, 22]}  # provisoire : l'icône du licol
+# Lot 4 (01/12/2026) : l'enclos (core/jobs/paddock.gd), ouvert par le garçon d'enclos ; objets d'élevage vendus par les
+# marchands tant que les métiers qui les fabriquent n'existent pas ; monture dressée et fumier. Icônes provisoires.
+GARCON = {"marqueur": "b", "id": "garcon_d_enclos_gaspard", "nom": "Gaspard, garçon d'enclos", "enclos": True, "repliques": [
+    "L'enclos, c'est ici. Vous me laissez la bête, je la dresse, vous revenez quand elle ne mord plus.",
+    "Une mangeoire, un abreuvoir, une brosse, un épouvantail : chacun fait gagner du temps. Le fumier, je vous le rends, c'est cadeau."]}
+OBJETS = [("mangeoire", "Mangeoire", 40, "Une auge en bois. L'ampa y mange, donc il écoute. Posée à l'enclos, elle accélère le dressage."),
+    ("abreuvoir", "Abreuvoir", 40, "Un baquet d'eau claire, au début. Posé à l'enclos, il accélère le dressage."),
+    ("brosse", "Brosse", 40, "Pour les plumes. L'ampa adore, l'éleveur un peu moins. Posée à l'enclos, elle accélère le dressage."),
+    ("epouvantail", "Épouvantail", 40, "Il ne fait peur à personne, mais l'ampa s'habitue aux silhouettes. Posé à l'enclos, il accélère le dressage.")]
+for oid, nom, _, desc in OBJETS:
+    ecrire(f"data/objets/{oid}.json", {"id": oid, "nom": nom, "type": "ressource", "rarete": "commun", "niveau": 1, "description": desc})
+    images[f"objet_{oid}"] = {"fichier": "objets/licol.svgt", "ancre": [22, 22]}  # provisoire : l'icône du licol
+ecrire("data/objets/monture.json", {"id": "monture", "nom": "Monture dressée", "type": "ressource", "rarete": "rare", "niveau": 1,
+    "boutique": False, "description": "Dressée à l'enclos : elle vous porte, et ne mord presque plus. On la montera bientôt."})
+ecrire("data/objets/fumier.json", {"id": "fumier", "nom": "Fumier", "type": "ressource", "rarete": "commun", "niveau": 1, "boutique": False,
+    "description": "Ce que rend l'enclos. Posé sur une ressource qui pousse dans une instance de métier, il divise par deux le temps qui reste."})
+for oid in ["monture", "fumier"]:
+    images[f"objet_{oid}"] = {"fichier": "objets/licol.svgt", "ancre": [22, 22]}  # provisoire : l'icône du licol
 ecrire("art/manifestes/ampas.json", {"monstres": art, "images": images, "pnj": {ELEVEUR["id"]: {"rig": "humain", "couleurs": {
-    "tunique": "b07a30", "manches": "6a4a2a", "pantalon": "4a3a2a", "cheveux": "c0c0b8", "peau": "e0b890"}}}})
+    "tunique": "b07a30", "manches": "6a4a2a", "pantalon": "4a3a2a", "cheveux": "c0c0b8", "peau": "e0b890"}}, GARCON["id"]: {"rig": "humain", "couleurs": {
+    "tunique": "6a7a3a", "manches": "5a4a2a", "pantalon": "3a3a2a", "cheveux": "8a5a2a", "peau": "e8c09a"}}}})
 courses = lire("data/cartes/grandesplaines_-1_0.json")
 courses["plan"][14] = courses["plan"][14][:12] + "a" + courses["plan"][14][13:]
-courses["pnj"] = [ELEVEUR]
+courses["plan"][18] = courses["plan"][18][:8] + "b" + courses["plan"][18][9:]
+courses["pnj"] = [ELEVEUR, GARCON]
 verifier(courses["id"], courses["plan"])
 ecrire("data/cartes/grandesplaines_-1_0.json", courses)
 for (x, y), groupes in GROUPES.items():

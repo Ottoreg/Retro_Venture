@@ -2732,6 +2732,18 @@ une **monture sauvage** (objet `monture_sauvage`, champ `monture` de l'entrée d
 de 1 à 100), et l'éleveur gagne de la réputation (25 × le facteur de difficulté du palier, comme la récolte). Événement
 `apprivoisement`, protocole v27 ; `tests/core/test_apprivoisement.gd`.
 
+**L'enclos dans le jeu** (01/12/2026, lot 4, valeurs provisoires) : Gaspard, garçon d'enclos des Courses d'Ampas (PNJ à
+`enclos`), ouvre la fenêtre de l'enclos (`Paddock`, `core/jobs/paddock.gd`, état dans le métier d'éleveur du personnage,
+privé comme une instance de métier). On y dépose une **monture sauvage**, qui se dresse en **temps réel** (le temps passé
+hors ligne compte) : **1 h à docilité 100, 2 h à docilité 0**, moins **10 % par objet d'élevage posé** (mangeoire,
+abreuvoir, brosse, épouvantail : vendus par les marchands, posés une fois pour toutes) et la compétence Dressage (10 % par
+rang), 90 % au plus. **2 places**, une de plus par palier d'éleveur. Une monture sortie à temps devient une **monture
+dressée** (objet `monture`, même champ `monture`), avec **2 fumiers** et 50 de réputation d'éleveur (× le facteur de
+difficulté) ; sortie trop tôt, elle ressort sauvage et son dressage est perdu. Le **fumier**, posé sur une ressource qui
+pousse dans une instance de métier (fenêtre des métiers, bouton Instance), **divise par 2 la pousse restante**. Commande
+`enclos`, événement `etat_enclos`, protocole v29 ; `tests/core/test_enclos.gd`, capture `docs/captures/elevage/enclos.png`.
+Icônes des nouveaux objets provisoires (celle du licol).
+
 Exclus : les créatures qui parlent ou se croient des personnes (trolls, gobelins, épouvantails,
 arbres vivants, morilles), et celles trop petites (rats, vampipistrelles, corbacs). Chaque camp a
 une monture de départ, dans sa zone.

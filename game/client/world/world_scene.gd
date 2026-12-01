@@ -12,6 +12,7 @@ const MENU_SCENE := "res://client/main/main.tscn"
 @onready var _shop: ShopWindow = $ShopWindow
 @onready var _craft: ForgeWindow = $ForgeWindow
 @onready var _chest: ChestWindow = $ChestWindow
+var _paddock := PaddockWindow.new()
 @onready var _jobs: JobsWindow = $JobsWindow
 @onready var _travel: TravelWindow = $TravelWindow
 @onready var _spells: SpellsWindow = $SpellsWindow
@@ -78,6 +79,8 @@ func _ready() -> void:
 	_shop.setup(_map_view)
 	_craft.setup(_map_view)
 	_chest.setup(_map_view)
+	add_child(_paddock)
+	_paddock.setup(_map_view)
 	_jobs.setup(_map_view)
 	_travel.setup(_map_view)
 	_spells.setup(_map_view)
@@ -211,6 +214,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	if _chest.is_open():
 		_chest.close()
+		return
+	if _paddock.is_open():
+		_paddock.close()
 		return
 	if _travel.is_open():
 		_travel.close()

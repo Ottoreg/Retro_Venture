@@ -1,0 +1,8 @@
+{
+  "id": "abreuvoir",
+  "nom": "Abreuvoir",
+  "type": "ressource",
+  "rarete": "commun",
+  "niveau": 1,
+  "description": "Un baquet d'eau claire, au début. Posé à l'enclos, il accélère le dressage."
+}
