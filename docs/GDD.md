@@ -1022,8 +1022,13 @@ valeurs provisoires ; fiche `docs/design/classes/ombre.md`) :
 - *Monde des ombres*, réglages : IA limitée à sa dimension (sans cible : vers les lueurs ou la dernière ombre
   projetée) ; glyphes, pièges et images n'agissent que dans la dimension de leur lanceur ; l'arme d'obscurité suit
   sa cible ; en solo, la vue suit la dimension du personnage joué ; l'entrée sur une case occupée de l'autre
-  dimension suit la même règle d'échange que la sortie. Le serveur ne cache pas encore aux adversaires ce qu'ils ne
-  voient pas (multijoueur, plus tard). Animations propres (PixelLab) plus tard : les sorts jouent l'attaque de la race.
+  dimension suit la même règle d'échange que la sortie. En ligne (02/12/2026), le serveur ne
+  diffuse à chaque joueur que ce que voient son camp et sa dimension (`World.masked_events`, `Combat.masked_snapshot` /
+  `masked_event`) : vu de dehors, la case des combattants des ombres est leur dernière ombre projetée (`last_seen`) ; celle
+  des invisibles adverses, leur dernière case vue ; pas leurs déplacements, ni le sol (glyphes, pièges, images, braises) de
+  l'autre dimension, ni les pièges adverses non révélés, ni les armes d'obscurité sur son camp hors des ombres. Vu des
+  ombres, les cases du dehors restent connues (lueurs) ; l'ordre de jeu montre toujours tout le monde (comme Dofus avec
+  les invisibles). Le solo n'est pas filtré. Animations propres (PixelLab) plus tard : les sorts jouent l'attaque de la race.
 
 **Rôdeur — Voie Flamme : pièges et explosifs** (idée d'origine ; conception finale codée le 23/11/2026, plus haut)
 

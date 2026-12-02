@@ -180,6 +180,29 @@ func test_monde_des_ombres() -> void:
 	assert_eq(combat.state, Combat.State.FIGHTING)
 
 
+func test_masque_en_ligne() -> void:
+	var combat := _fight([C + Vector2i(2, 0), C + Vector2i(0, 3)])
+	var player := combat.get_fighter(Fixtures.PLAYER)
+	var dummy := combat.get_fighter("m0")
+	_cast(combat, "ombre_arme_d_obscurite", dummy.cell)
+	player._casts_this_turn.clear()
+	player.pa = 6
+	assert_true(combat.masked_snapshot(Fighter.TEAM_PLAYERS, false)["combattants"][1]["etats"].any(func(state: Dictionary) -> bool:
+		return state["type"] == Spell.EFFECT_SHADOW_WEAPON), "l'Ombre voit son arme")
+	assert_false(combat.masked_snapshot(Fighter.TEAM_MONSTERS, false)["combattants"][1]["etats"].any(func(state: Dictionary) -> bool:
+		return state["type"] == Spell.EFFECT_SHADOW_WEAPON), "l'adversaire hors des ombres ne la voit pas")
+	dummy.last_seen = Vector2i(5, 5)
+	_cast(combat, "ombre_monde_des_ombres", player.cell)
+	assert_true(player.shadow)
+	var outside: Dictionary = combat.masked_snapshot(Fighter.TEAM_MONSTERS, false)["combattants"][0]
+	assert_eq(outside["case"], player.last_seen, "vue de dehors : sa dernière ombre projetée seulement")
+	assert_eq(combat.masked_snapshot(Fighter.TEAM_PLAYERS, true)["combattants"][1]["case"], dummy.cell, "vue des ombres : les lueurs du dehors")
+	var move := {"type": Protocol.EVT_MOVED, "entite": player.id, "depuis": player.cell, "chemin": [player.cell + RIGHT]}
+	assert_true(combat.masked_event(move, Fighter.TEAM_MONSTERS, false).is_empty(), "déplacement dans les ombres caché au dehors")
+	assert_eq(combat.masked_event(move, Fighter.TEAM_PLAYERS, true), move)
+	assert_true(combat.masked_event({"type": Protocol.EVT_GLYPH, "ombres": true}, Fighter.TEAM_PLAYERS, false).is_empty(), "sol de l'autre dimension")
+
+
 func test_passif_debloque_a_apprenti() -> void:
 	var data := _data()
 	assert_false("ombre_coup_en_traitre" in data.masterable_spells("ombre", 0))

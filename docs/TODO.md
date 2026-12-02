@@ -716,7 +716,9 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
   (`assets/theologue/PROMPTS.md`) ; vérifier que les soins des autres classes restent sous Expiation (6 à 9)
 - [x] Voie mixte **Ombre** (20/11/2026, GDD § 4.3) : 2 Voies de 10 sorts, passif Coup en traître, images rémanentes,
   invisibilité, armes d'obscurité, Monde des ombres (filtre d'ambiance du décor le 02/12/2026) ; valeurs provisoires
-- [ ] Ombre : cacher côté serveur aux adversaires l'invisible, le Monde des ombres et les armes d'obscurité (multijoueur) ;
+- [x] Ombre : cacher côté serveur aux adversaires l'invisible, le Monde des ombres et les armes d'obscurité (multijoueur,
+  02/12/2026, `World.masked_events`, `Combat.masked_snapshot`)
+- [ ] Ombre :
   boss non envoyables dans les ombres (au cas par cas) ; animations PixelLab propres à ses sorts
 - [x] Voie mixte **Chronomancien** (maître du temps, remplace le Venomancien) : Voie Givre (23/11/2026)
 - [x] Voie à distance **Démoniste** (20/11/2026, GDD § 4.3) : serviteurs joués par le joueur, embrasement des cases,

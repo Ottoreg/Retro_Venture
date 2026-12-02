@@ -1825,7 +1825,7 @@ func _apply(event: Dictionary) -> float:
 		combat_state_changed.emit()
 		caster["attaque"] = ATTACK_TIME
 		if bool(event.get("ombres", false)) != viewer_in_shadow():
-			_projections.append({"pos": caster["pos"], "age": 0.0})  # Vu de l'autre dimension : son ombre projetée.
+			_projections.append({"pos": Vector2(event.get("case", caster["pos"])), "age": 0.0})  # Vu de l'autre dimension : son ombre projetée.
 			return 0.35
 		# La case d'un piège ennemi reste secrète.
 		if not event.get("cache", false) or caster["team"] == Fighter.TEAM_PLAYERS:

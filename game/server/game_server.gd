@@ -125,7 +125,7 @@ func receive(peer_id: int, text: String) -> void:
 			_command(peer_id, message)
 		Protocol.MSG_SNAPSHOT_REQUEST:
 			if not session["joueur"].is_empty():
-				_write(peer_id, world.snapshot(session["joueur"]))
+				_write(peer_id, world.snapshot(session["joueur"], true))
 		_:
 			_kick(peer_id, Protocol.ERROR_INVALID, "Message inconnu.")
 
@@ -172,7 +172,7 @@ func _hello(peer_id: int, message: Dictionary) -> void:
 		_peer_of[player_id] = peer_id
 		_write(peer_id, {"type": Protocol.MSG_WELCOME, "compte": account, "personnage": true})
 		_route(world.reconnect(player_id), "")
-		_write(peer_id, world.snapshot(player_id))
+		_write(peer_id, world.snapshot(player_id, true))
 		return
 	var saved: Dictionary = await store.load_character(account)
 	if not _sessions.has(peer_id):
@@ -240,7 +240,7 @@ func _enter(peer_id: int, character: Character, saved: Dictionary) -> void:
 	session["joueur"] = player_id
 	_peer_of[player_id] = peer_id
 	world.restore_relations(player_id, saved)
-	_write(peer_id, world.snapshot(player_id))
+	_write(peer_id, world.snapshot(player_id, true))
 	_route(world.presence_events(p, true), "")  # Ses amis l'apprennent.
 	var joined := {"type": Protocol.EVT_PLAYER_JOINED, "carte": p.map.id, "joueur": world.player_view(p)}
 	for other_id in p.instance.player_ids():
@@ -282,16 +282,17 @@ func _route(events: Array[Dictionary], sender: String) -> void:
 				per_player[player_id] = []
 			per_player[player_id].append(event)
 	for player_id: String in per_player:
+		per_player[player_id] = world.masked_events(per_player[player_id], player_id)  # Rien de ce qu'il ne voit pas (Ombre).
 		if player_id != sender and _peer_of.has(player_id):
 			var message := {"type": Protocol.MSG_EVENTS, "evenements": per_player[player_id]}
 			for event: Dictionary in per_player[player_id]:
 				if Protocol.needs_snapshot(event):
-					message["instantane"] = world.snapshot(player_id)  # La copie du client ne saurait pas les appliquer.
+					message["instantane"] = world.snapshot(player_id, true)  # La copie du client ne saurait pas les appliquer.
 					break
 			_write(_peer_of[player_id], message)
 	if not sender.is_empty() and _peer_of.has(sender):
 		_write(_peer_of[sender], {"type": Protocol.MSG_REPLY, "evenements": per_player.get(sender, []),
-			"instantane": world.snapshot(sender)})
+			"instantane": world.snapshot(sender, true)})
 
 
 ## Enregistre un signalement (jalon M3) ; rien n'est dit au joueur en cas d'échec, mais le

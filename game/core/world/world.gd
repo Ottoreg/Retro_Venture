@@ -482,7 +482,7 @@ func _execute(command: Dictionary) -> Array[Dictionary]:
 ## (`ClientState`) : son personnage, sa carte et ce qui s'y trouve (groupes avec l'âge de leur élite,
 ## autres joueurs, ressources épuisées), son combat vu de son équipe. En ligne, le serveur l'envoie à
 ## l'entrée d'une carte et à la reconnexion (GDD § 16.5).
-func snapshot(id := player_id) -> Dictionary:
+func snapshot(id := player_id, masked := false) -> Dictionary:
 	var p: PlayerState = players[id]
 	var groups: Array = []
 	for group_state: Dictionary in p.instance.groups.values():
@@ -518,7 +518,8 @@ func snapshot(id := player_id) -> Dictionary:
 		"radio": radio_view(p),
 		"admin": p.admin,
 		"pierres_toutes_connues": all_passages_known,
-		"combat": shown.snapshot(fighter.team if fighter != null else Fighter.TEAM_PLAYERS) if shown != null else null,
+		"combat": null if shown == null else shown.masked_snapshot(fighter.team if fighter != null else Fighter.TEAM_PLAYERS, fighter != null
+			and fighter.shadow) if masked else shown.snapshot(fighter.team if fighter != null else Fighter.TEAM_PLAYERS),
 		"spectateur": p.watching != null,
 		"chef_combat": p.instance.fighting.get(p.combat_group, "") if p.combat != null else "",
 	}
@@ -595,6 +596,18 @@ func recipients(event: Dictionary, sender_id := "") -> Array[String]:
 			if players.has(target):
 				ids.append(target)
 	return ids
+
+
+## Multijoueur (serveur) : les événements tels que les voit le joueur `id`, depuis son camp et sa dimension
+## (`Combat.masked_event` ; spectateur : du camp des joueurs, hors des ombres).
+func masked_events(events: Array, id: String) -> Array:
+	var p: PlayerState = players.get(id)
+	var shown: Combat = null if p == null else p.combat if p.combat != null else p.watching
+	if shown == null:
+		return events
+	var fighter := shown.get_fighter(id)
+	return events.map(func(event: Dictionary) -> Dictionary: return shown.masked_event(event, fighter.team if fighter != null else Fighter.TEAM_PLAYERS,
+		fighter != null and fighter.shadow)).filter(func(event: Dictionary) -> bool: return not event.is_empty())
 
 
 func _execute_exploration(p: PlayerState, command: Dictionary) -> Array[Dictionary]:

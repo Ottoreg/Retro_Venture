@@ -761,6 +761,8 @@ func _cast(fighter: Fighter, command: Dictionary) -> Array[Dictionary]:
 		"ombres": fighter.shadow,
 	}]
 	_seen(fighter)  # Dans les ombres, son ombre est projetée dehors, sur sa case.
+	if fighter.shadow:
+		events[0]["case"] = fighter.cell
 	var paid := fighter.hp_cost(spell)
 	if paid > 0:  # Prix du sang : ni bouclier ni résistance, jamais mortel ; compte pour la Rancune.
 		fighter.hp -= paid
@@ -2830,6 +2832,43 @@ func snapshot(team := Fighter.TEAM_PLAYERS) -> Dictionary:
 		"ferme": locked,
 		"spectateurs_permis": spectators_allowed,
 	}
+
+
+## Multijoueur (serveur, GDD § 4.3) : instantané vu d'un joueur du camp `team`, dans les ombres si `shadow`. Ce qu'il ne voit
+## pas en est retiré : la case de qui est dans les ombres quand il est dehors, et des invisibles adverses (leur dernière case
+## vue à la place), le sol de l'autre dimension, les armes d'obscurité sur son camp hors des ombres.
+func masked_snapshot(team: int, shadow: bool) -> Dictionary:
+	var view := snapshot(team)
+	for state: Dictionary in view["combattants"]:
+		var fighter := get_fighter(state["id"])
+		if fighter.shadow and not shadow or fighter.team != team and fighter.is_invisible():
+			state["case"] = fighter.last_seen
+		if fighter.team == team and not shadow:
+			state["etats"] = state["etats"].filter(func(fighter_state: Dictionary) -> bool: return fighter_state["type"] != Spell.EFFECT_SHADOW_WEAPON)
+	for key: String in ["glyphes", "pieges", "images"]:
+		view[key] = view[key].filter(func(ground: Dictionary) -> bool: return bool(ground.get("ombres", false)) == shadow)
+	view["braises"][int(not shadow)] = []
+	return view
+
+
+## Multijoueur : `event` tel que le voit un joueur du camp `team`, dans les ombres si `shadow` ({} s'il ne le voit pas) :
+## ni les déplacements de qui il ne voit pas, ni le sol de l'autre dimension, ni les pièges adverses cachés, ni les armes
+## d'obscurité sur son camp hors des ombres.
+func masked_event(event: Dictionary, team: int, shadow: bool) -> Dictionary:
+	var fighter := get_fighter(str(event.get("entite", "")))
+	var type: String = event["type"]
+	if type in [Protocol.EVT_MOVED, Protocol.EVT_TELEPORTED, Protocol.EVT_PUSHED, Protocol.EVT_CHARGED] and fighter != null \
+			and (fighter.shadow != shadow or fighter.team != team and fighter.is_invisible()) \
+			or type in [Protocol.EVT_GLYPH, Protocol.EVT_TRAP, Protocol.EVT_IMAGE, Protocol.EVT_EMBERS] and bool(event.get("ombres", false)) != shadow \
+			or type == Protocol.EVT_TRAP and int(event["equipe"]) != team and not event.get("revele", false):
+		return {}
+	if type != Protocol.EVT_STATES or fighter == null or fighter.team != team or shadow:
+		return event
+	var copy := event.duplicate(true)
+	copy["etats"] = copy["etats"].filter(func(state: Dictionary) -> bool: return state["type"] != Spell.EFFECT_SHADOW_WEAPON)
+	if copy.get("nouveau", {}).get("type") == Spell.EFFECT_SHADOW_WEAPON:
+		copy.erase("nouveau")
+	return copy
 
 
 static func _ground_snapshot(ground: Dictionary) -> Dictionary:

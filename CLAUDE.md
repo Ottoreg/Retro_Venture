@@ -300,7 +300,8 @@ Dernière session (retours de la passe de l'auteur) :
   de classe *Coup en traître* (champ `passif` des Voies, débloqué à Apprenti, `GameData.class_passive`, `Fighter.passives`) ;
   images rémanentes (`Combat.images`, effets `image` / `court_circuit`, zone `ligne`), invisibilité (`Fighter.is_invisible`,
   `last_seen`, `Combat.hunt_cells` pour l'IA), armes d'obscurité (`arme_ombre`, `marked_by`), *Dans le dos*, Monde des ombres
-  (`Fighter.shadow`, `Combat.dimension`, `_cross`, décor à 12 % de couleur, 62 % de luminosité, teinté de bleu, `Art.shadow`, 02/12/2026) ; protocole v19. Toutes les
+  (`Fighter.shadow`, `Combat.dimension`, `_cross`, décor à 12 % de couleur, 62 % de luminosité, teinté de bleu, `Art.shadow`, 02/12/2026 ; en ligne, le serveur ne diffuse que ce que voient le camp et la dimension de chacun,
+  `World.masked_events`, `Combat.masked_snapshot`) ; protocole v19. Toutes les
   classes à 50 PV et 100 d'initiative (demande de l'auteur). Valeurs des rangs provisoires ; captures `docs/captures/ombre/`.
 - **Chronomancien complet, Impie / Givre** (23/11/2026, GDD § 4.3, `tests/core/test_chronomancien_temps.gd`) : 20 sorts et passif
   *Temps volé* (secondes volées `Combat.SECONDS`, `Fighter.pa_next`) ; pulsions différées (effet `pulsion`, `delai`), mémoire des
