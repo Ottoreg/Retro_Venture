@@ -715,7 +715,7 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
 - [ ] Théologue : résurrection (multijoueur ou mode héros) ; autres commandements dans une grille ; prompts PixelLab
   (`assets/theologue/PROMPTS.md`) ; vérifier que les soins des autres classes restent sous Expiation (6 à 9)
 - [x] Voie mixte **Ombre** (20/11/2026, GDD § 4.3) : 2 Voies de 10 sorts, passif Coup en traître, images rémanentes,
-  invisibilité, armes d'obscurité, Monde des ombres ; valeurs provisoires
+  invisibilité, armes d'obscurité, Monde des ombres (filtre d'ambiance du décor le 02/12/2026) ; valeurs provisoires
 - [ ] Ombre : cacher côté serveur aux adversaires l'invisible, le Monde des ombres et les armes d'obscurité (multijoueur) ;
   boss non envoyables dans les ombres (au cas par cas) ; animations PixelLab propres à ses sorts
 - [x] Voie mixte **Chronomancien** (maître du temps, remplace le Venomancien) : Voie Givre (23/11/2026)

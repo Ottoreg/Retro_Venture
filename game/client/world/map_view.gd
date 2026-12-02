@@ -143,8 +143,8 @@ const IMAGE_GLOW := Color(0.45, 0.85, 1.0)
 const AURA_COLOR := Color(1.0, 0.85, 0.35)
 const ARC_COLOR := Color(0.55, 0.85, 1.0)
 const INVISIBLE_TINT := Color(1, 1, 1, 0.35)
-const SHADOW_GROUND := Color(0.03, 0.03, 0.1, 0.5)
-const SHADOW_SCENERY := Color(0.5, 0.52, 0.66)
+const SHADOW_GROUND := Color(0.1, 0.16, 0.45, 0.14)
+const SHADOW_SCENERY := Color(0.88, 0.94, 1.1)
 const NO_CELL := Vector2i(-99999, -99999)
 ## Marge en haut de l'écran (pixels) : une bulle de dialogue ne monte pas plus haut.
 const DIALOGUE_TOP := 6.0
@@ -2135,11 +2135,14 @@ func _draw() -> void:
 		return
 	var map := _map
 	var tactical_view := mode == Mode.COMBAT and tactical
+	var shadow := viewer_in_shadow()
+	Art.shadow = shadow  # Décor du Monde des ombres presque en noir et blanc, assombri, puis teinté de bleu.
 	if tactical_view:
 		_draw_tactical_ground(map)
 	else:
 		_draw_ground(map)
-	if viewer_in_shadow():
+	Art.shadow = false
+	if shadow:
 		draw_rect(map.screen_rect(), SHADOW_GROUND)
 
 	if mode == Mode.COMBAT:
@@ -2202,6 +2205,7 @@ func _draw() -> void:
 		drawables.append([IsoGrid.depth(Vector2(decor["case"])) - (minf(float(footprint[0]), float(footprint[1])) - 1.0), "decor", decor])
 	drawables.sort_custom(func(a: Array, b: Array) -> bool: return a[0] < b[0])
 	for drawable: Array in drawables:
+		Art.shadow = shadow and drawable[1] in ["decor", "obstacle"]
 		if drawable[1] == "acteur":
 			_draw_actor(drawable[2])
 		elif drawable[1] == "image":
@@ -2214,6 +2218,7 @@ func _draw() -> void:
 			Art.draw(self, drawable[2]["image"], IsoGrid.cell_to_screen(drawable[2]["case"]), {}, false, _scenery_tint())
 		else:
 			_draw_obstacle(drawable[2], map.obstacles[drawable[2]])
+	Art.shadow = false
 	if mode == Mode.EXPLORATION:
 		_draw_exit_arrows(map)
 		_draw_door_marks(map)

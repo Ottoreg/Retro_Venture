@@ -20,6 +20,11 @@ const FPS := 6
 static var _manifest: Dictionary = {}
 ## Palette de la zone affichée (voir « palettes » dans art.json), "" pour les couleurs de base.
 static var palette := ""
+## Monde des ombres (GDD § 4.3) : vrai pendant le dessin du décor vu depuis la dimension, qui passe alors presque en noir et
+## blanc et s'assombrit (`SHADOW_SATURATION`, `SHADOW_BRIGHTNESS` ; la teinte bleue est posée par `MapView`).
+static var shadow := false
+const SHADOW_SATURATION := 0.12
+const SHADOW_BRIGHTNESS := 0.62
 static var _templates: Dictionary = {}
 static var _textures: Dictionary = {}
 
@@ -58,7 +63,20 @@ static func _merge_fragment(target: Dictionary, fragment: Variant, path: String)
 static func png(path: String) -> Texture2D:
 	if not _textures.has(path):
 		_textures[path] = load(ROOT.path_join(path)) if ResourceLoader.exists(ROOT.path_join(path)) else null
-	return _textures[path]
+	return _shaded(_textures[path], path)
+
+
+## `tex` telle quelle, ou sa version du Monde des ombres si `shadow` (gardée en cache sous `key`).
+static func _shaded(tex: Texture2D, key: String) -> Texture2D:
+	if not shadow or tex == null:
+		return tex
+	if not _textures.has("ombres:" + key):
+		var image := tex.get_image()
+		image.decompress()
+		image.convert(Image.FORMAT_RGBA8)
+		image.adjust_bcs(SHADOW_BRIGHTNESS, 1.0, SHADOW_SATURATION)
+		_textures["ombres:" + key] = ImageTexture.create_from_image(image)
+	return _textures["ombres:" + key]
 
 
 static func has_image(image_name: String) -> bool:
@@ -77,10 +95,10 @@ static func anchor(image_name: String) -> Vector2:
 static func texture(image_name: String, colors: Dictionary = {}) -> Texture2D:
 	var key := image_name + palette + str(colors)
 	if _textures.has(key):
-		return _textures[key]
+		return _shaded(_textures[key], key)
 	var file := str(manifest()["images"].get(image_name, {}).get("fichier", ""))
 	if file.ends_with(".png"):
-		return Sprites.texture(file)  # Pixel art agrandi sans lissage (planche de `images` images côte à côte).
+		return _shaded(Sprites.texture(file), file)  # Pixel art agrandi sans lissage (planche de `images` images côte à côte).
 	var svg := _svg(image_name, colors)
 	if svg.is_empty():
 		return null
@@ -91,9 +109,8 @@ static func texture(image_name: String, colors: Dictionary = {}) -> Texture2D:
 	# Les pixels transparents prennent la couleur de leurs voisins : pas de liseré sombre quand
 	# l'image est réduite et filtrée.
 	image.fix_alpha_edges()
-	var result := ImageTexture.create_from_image(image)
-	_textures[key] = result
-	return result
+	_textures[key] = ImageTexture.create_from_image(image)
+	return _shaded(_textures[key], key)
 
 
 ## Texte SVG de l'image, couleurs remplacées ("" si elle n'existe pas).
@@ -127,7 +144,8 @@ static func substitute(image_name: String) -> String:
 ## Couleur de la palette en cours (« herbe »…).
 static func color(color_name: String) -> Color:
 	var zone: Dictionary = manifest().get("palettes", {}).get(palette, {})
-	return Color("#" + str(zone.get("couleurs", {}).get(color_name, manifest()["couleurs"].get(color_name, "ff00ff"))))
+	var result := Color("#" + str(zone.get("couleurs", {}).get(color_name, manifest()["couleurs"].get(color_name, "ff00ff"))))
+	return Color.from_hsv(result.h, result.s * SHADOW_SATURATION, result.v * SHADOW_BRIGHTNESS) if shadow else result
 
 
 ## Dessine l'image sur `canvas`, son ancre en `position`, retournée si `flip`, à la taille

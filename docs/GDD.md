@@ -963,7 +963,8 @@ telles quelles par l'auteur, à ajuster après ses tests ; fiche `docs/design/cl
 - *Les deux Voies* : l'Ombre peut **entrer dans l'ombre d'un allié ou d'un ennemi** et en ressortir
   au moment de son choix.
 
-**Monde des ombres** (nom provisoire, sort de classe de l'Ombre, validé par l'auteur le 17/11/2026, rien de codé) :
+**Monde des ombres** (nom provisoire, sort de classe de l'Ombre, validé par l'auteur le 17/11/2026, codé le 20/11/2026 avec la
+classe, filtre d'ambiance le 02/12/2026) :
 
 - Le sort cible le **lanceur, un allié ou un ennemi**. Lancé hors de la dimension, il **envoie** la cible dans le
   monde des ombres ; lancé dedans, il l'en **fait sortir**.
@@ -981,7 +982,7 @@ telles quelles par l'auteur, à ajuster après ses tests ; fiche `docs/design/cl
   Un seul échange par case et par entité et par tour ; l'entité entrée par échange ne peut pas ressortir tout de
   suite par effet de sort. Si l'entité de la case a le **buff anti-retour**, pas d'échange : la sortante va sur la
   case libre la plus proche et l'autre reste dehors.
-- **Ambiance** (à coder, réglage validé le 17/11/2026) : un **filtre d'ambiance** posé sur la carte du combat pour
+- **Ambiance** (codée le 02/12/2026 : `Art.shadow`, `MapView.SHADOW_GROUND` / `SHADOW_SCENERY` ; réglage validé le 17/11/2026) : un **filtre d'ambiance** posé sur la carte du combat pour
   ceux qui sont dans la dimension des ombres, qui l'assombrit et la passe presque en noir et blanc : **12 % de
   couleur**, **luminosité à 62 %**, **légère teinte bleue** (aperçu sur `brumerive_1_0`). Seulement en combat, puisque
   la dimension n'existe qu'en combat : pas de version hors combat ni de cas particulier pour le placement.
