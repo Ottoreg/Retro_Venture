@@ -82,6 +82,7 @@ var groups: Array[Dictionary] = []
 ## (textes proposés à la fin du dialogue, comme la forge expliquée par les forgerons), entree: { carte, cle,
 ## salle_videe } (portier : contre la clé s'il en faut une, fait entrer sur cette carte, une fois tous les groupes de la
 ## carte vaincus avec `salle_videe` : la sortie du boss d'un donjon ; vide pour les autres),
+## chasses: [{ carte, nom }] (chasseur : zones de chasse ouvertes contre `World.HUNT_PRICE` brumes, GDD § 6.3),
 ## don: id d'un objet donné une fois par visite de la carte (vide pour les autres), secret: { objets, ecus,
 ## repliques } (contre un exemplaire de chacun de ces objets, donne ces brumes : easter egg de test) }.
 var npcs: Array[Dictionary] = []
@@ -251,6 +252,10 @@ static func validate(data: Dictionary) -> PackedStringArray:
 			if typeof(gate) != TYPE_DICTIONARY or (not gate.is_empty() and (typeof(gate.get("carte")) != TYPE_STRING or typeof(gate.get("cle", "")) != TYPE_STRING
 					or typeof(gate.get("salle_videe", false)) != TYPE_BOOL)):
 				errors.append("PNJ %s : « entree » doit être { carte, cle et salle_videe (facultatives) }" % str(marker))
+			var hunts: Variant = npc.get("chasses", [])
+			var hunt_ok := func(hunt: Variant) -> bool: return typeof(hunt) == TYPE_DICTIONARY and typeof(hunt.get("carte")) == TYPE_STRING and typeof(hunt.get("nom")) == TYPE_STRING
+			if typeof(hunts) != TYPE_ARRAY or not hunts.all(hunt_ok):
+				errors.append("PNJ %s : « chasses » doit être une liste de { carte, nom }" % str(marker))
 			var secret: Variant = npc.get("secret", {})
 			if typeof(secret) != TYPE_DICTIONARY or (not secret.is_empty() and (typeof(secret.get("objets")) != TYPE_ARRAY
 					or not Spell._is_int_at_least(secret.get("ecus"), 1) or typeof(secret.get("repliques")) != TYPE_ARRAY)):
@@ -416,7 +421,7 @@ static func from_dict(data: Dictionary) -> GameMap:
 				var npc: Dictionary = npcs_by_marker[character]
 				map.npcs.append({"id": npc["id"], "nom": npc["nom"], "case": cell, "repliques": npc["repliques"].duplicate(),
 					"marchand": npc.get("marchand", false), "enclos": npc.get("enclos", false), "explication": npc.get("explication", []).duplicate(),
-					"entree": npc.get("entree", {}).duplicate(), "don": npc.get("don", ""), "secret": npc.get("secret", {}).duplicate(true)})
+					"entree": npc.get("entree", {}).duplicate(), "don": npc.get("don", ""), "secret": npc.get("secret", {}).duplicate(true), "chasses": npc.get("chasses", []).duplicate(true)})
 			elif Profession.is_node_char(character):
 				map.resource_nodes[cell] = character
 				map.obstacles[cell] = LEGEND["E"] if character in FISHING_CHARS else RESOURCE_OBSTACLE

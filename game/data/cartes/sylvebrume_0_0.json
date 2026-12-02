@@ -25,7 +25,7 @@
     " AA...##.d.....ÂAAA",
     "AA....#+..c....EAAA",
     " AAF....:.......AAA",
-    "AAA.....:......:...",
+    "AAA.....:.e....:...",
     " AA......:....:::..",
     "AA..U....:.a::.b...",
     " AA......:::::..Ê::",
@@ -130,6 +130,61 @@
         "Tous les 500 de réputation, vous gagnez un point de maîtrise. Placez-le dans un sort, dans la fenêtre des sorts : chaque rang ajoute 10 % à ses valeurs, et certains rangs un petit plus. Les points placés restent acquis, même si vous changez de classe.",
         "Vos caractéristiques montent en pratiquant : celle de l'élément de vos sorts quand ils portent, la Vitalité quand vous encaissez. 300 au plus chacune, et elles vous suivent d'une classe à l'autre.",
         "Au palier Compagnon, vous pouvez commencer une autre classe, hors combat, depuis votre fiche (touche C). Elle repart de zéro en réputation et en maîtrise ; vos caractéristiques, elles, restent. Les métiers, eux, sont tous ouverts dès maintenant."
+      ]
+    },
+    {
+      "marqueur": "e",
+      "id": "chasseur_sylvebrume",
+      "nom": "Faelith, chasseresse distinguée",
+      "repliques": [
+        "Les bêtes de la forêt méritent une chasseresse de qualité. Vous, vous ferez l'affaire.",
+        "Cinq cents brumes par personne. Ce n'est pas cher pour l'honneur d'être traqueur chez les elfes. Presque."
+      ],
+      "chasses": [
+        {
+          "carte": "chasse_arbre_vivant_1",
+          "nom": "Arbre vivant (palier 1)"
+        },
+        {
+          "carte": "chasse_cerf_enchante_1",
+          "nom": "Cerf enchanté (palier 1)"
+        },
+        {
+          "carte": "chasse_limace_gourmande_1",
+          "nom": "Limace gourmande (palier 1)"
+        },
+        {
+          "carte": "chasse_morille_grincheuse_1",
+          "nom": "Morille grincheuse (palier 1)"
+        },
+        {
+          "carte": "chasse_vesse_de_loup_bavarde_1",
+          "nom": "Vesse-de-loup bavarde (palier 1)"
+        },
+        {
+          "carte": "chasse_elementaire_mal_eclos_1",
+          "nom": "Élémentaire mal éclos (palier 1)"
+        },
+        {
+          "carte": "chasse_etincelle_folle_1",
+          "nom": "Étincelle folle (palier 1)"
+        },
+        {
+          "carte": "chasse_bucheron_de_brumerive_1",
+          "nom": "Bûcheron de Brumerive (palier 2)"
+        },
+        {
+          "carte": "chasse_gardien_de_source_1",
+          "nom": "Gardien de source (palier 2)"
+        },
+        {
+          "carte": "chasse_mycelium_errant_1",
+          "nom": "Mycélium errant (palier 2)"
+        },
+        {
+          "carte": "chasse_tisseuse_de_brume_1",
+          "nom": "Tisseuse de brume (palier 2)"
+        }
       ]
     }
   ],

@@ -9,7 +9,7 @@ extends RefCounted
 
 ## Version du protocole, vérifiée à la connexion : à augmenter à chaque changement incompatible
 ## d'une commande ou d'un événement.
-const VERSION := 31
+const VERSION := 32
 
 # --- Commandes (client → noyau) ---
 
@@ -21,7 +21,8 @@ const VERSION := 31
 ## En exploration aussi (et pour « parler » et « engager ») : `interrompre_a` (optionnel, Vector2i),
 ## case du trajet en cours où le joueur s'arrête pour repartir vers la nouvelle cible.
 const CMD_MOVE := "deplacer"
-## Exploration : aller parler à un PNJ. { type, entite: String, pnj: String }
+## Exploration : aller parler à un PNJ. { type, entite: String, pnj: String, chasse: String (facultatif : carte
+## d'entrée d'une zone de chasse choisie chez un chasseur, contre `World.HUNT_PRICE` brumes, GDD § 6.3) }
 const CMD_TALK := "parler"
 ## Exploration : rendre une autre classe active (hors combat ; une classe pas encore commencée
 ## demande `Character.NEW_CLASS_REPUTATION` dans une autre). { type, entite: String, voie: String }
@@ -209,7 +210,8 @@ const EVT_SAT := "assis"
 const EVT_RESTED := "repos"
 ## Pierre de Passage utilisée : destinations proposées. { type, case: Vector2i, ici: String (id de
 ## cette pierre), destinations: Array[{ id, nom, carte, prix: int (brumes), connue: bool }], ecus: int
-## (brumes du joueur), resurrection: String (id de la pierre de son point de résurrection, ou "") }
+## (brumes du joueur), resurrection: String (id de la pierre de son point de résurrection, ou "") }. Chez un chasseur
+## (GDD § 6.3), les zones de chasse : `pnj` (son id) en plus, destinations { id (carte d'entrée), nom, prix }.
 const EVT_TRAVEL_MENU := "pierre_de_passage"
 ## Pierre de Passage découverte en l'utilisant : on pourra y revenir en voyage.
 ## { type, passage: String (id), nom: String }

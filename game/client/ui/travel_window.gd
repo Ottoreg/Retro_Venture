@@ -2,6 +2,7 @@ class_name TravelWindow
 extends CanvasLayer
 ## Pierre de Passage : la liste des pierres, pour s'y téléporter contre quelques brumes. Les pierres pas
 ## encore découvertes sont grisées ; le bas de la fenêtre rappelle le point de résurrection.
+## Chez un chasseur (événement à `pnj`), la même liste propose les zones de chasse (GDD § 6.3).
 
 const GOLD := Color(0.95, 0.76, 0.3)
 ## Prix d'une pierre inconnue, d'un voyage gratuit, d'un voyage trop cher pour la bourse.
@@ -16,7 +17,10 @@ var _panel: PanelContainer
 var _coins: Label
 var _list: VBoxContainer
 var _respawn: Label
+var _title: Label
+var _hint: Label
 var _stone := Vector2i.ZERO
+var _hunter := ""
 
 
 func _ready() -> void:
@@ -33,6 +37,10 @@ func setup(p_map_view: MapView) -> void:
 
 func open(event: Dictionary) -> void:
 	_stone = event["case"]
+	_hunter = event.get("pnj", "")
+	_title.text = "Zones de chasse" if not _hunter.is_empty() else "Pierre de Passage"
+	_hint.text = "Choisissez une zone (brumes payées par chaque participant) :" if not _hunter.is_empty() else "Posez la main sur les runes et choisissez où aller :"
+	_respawn.visible = _hunter.is_empty()
 	for child in _list.get_children():
 		child.queue_free()
 	var ecus := int(event.get("ecus", 0))
@@ -110,6 +118,9 @@ func _destination_row(destination: Dictionary, here: bool, ecus: int) -> HBoxCon
 
 func _on_destination_pressed(destination: String) -> void:
 	close()
+	if not _hunter.is_empty():
+		map_view.send_command({"type": Protocol.CMD_TALK, "entite": map_view.world.player_id, "pnj": _hunter, "chasse": destination})
+		return
 	map_view.send_command({"type": Protocol.CMD_TRAVEL, "entite": map_view.world.player_id, "case": _stone, "destination": destination})
 
 
@@ -120,6 +131,7 @@ func _set_visible(shown: bool) -> void:
 
 func _build() -> void:
 	var frame := UiTheme.window_frame(self, "Pierre de Passage", close)
+	_title = frame.title
 	_backdrop = frame.backdrop
 	_panel = frame.panel
 	var column: VBoxContainer = frame.column
@@ -127,10 +139,9 @@ func _build() -> void:
 	_coins.add_theme_color_override("font_color", GOLD)
 	_coins.tooltip_text = "Votre bourse"
 	_coins.mouse_filter = Control.MOUSE_FILTER_PASS
-	var hint := Label.new()
-	hint.text = "Posez la main sur les runes et choisissez où aller :"
-	hint.add_theme_color_override("font_color", Color(0.85, 0.82, 0.72))
-	column.add_child(hint)
+	_hint = Label.new()
+	_hint.add_theme_color_override("font_color", Color(0.85, 0.82, 0.72))
+	column.add_child(_hint)
 	_list = VBoxContainer.new()
 	_list.add_theme_constant_override("separation", 6)
 	column.add_child(UiTheme.scroll_area(_list))

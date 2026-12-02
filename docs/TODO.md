@@ -969,9 +969,11 @@ Plan validé par l'auteur le 26/10/2026 : GDD § 16.5, jalons M0 (préparer le n
   guilde pour les achats de la guilde, sans intérêts composés, mise bloquée mais retirable à tout moment et rendue au départ, monnaie à part
   (loyers et cotisations des activités de guilde) ; sans plafond ; dépôts indivisibles à compteur de
   7 jours chacun, retirés entiers (GDD § 13.7)
-- [ ] Zones de chasse instanciées : cartes de groupes sans réapparition et boss de zone, ouvertes au
-  PNJ chasseur ou au hall de guilde, 500 brumes par joueur ou 2 000 brumes de guilde (tous les
-  membres), maîtrise de classe et butin seulement (conçu le 09/11/2026, GDD § 6.3)
+- [x] Zones de chasse instanciées pour les joueurs (02/12/2026, GDD § 6.3) : une par famille de monstres (47), 4 terrains
+  de 3 groupes de 2 à 5 puis le repaire de l'élite, chasseur de chaque zone, 500 brumes par participant
+  (`docs/design/chasses/produire.py`)
+- [ ] Zones de chasse de guilde : au hall de guilde, 2 000 brumes de guilde, membres seulement (attend les guildes,
+  GDD § 13.7)
 - [ ] Compteurs de ressources de guilde : par type, partagés et conservés ; 1 ressource au coffre
   tous les 100 butins de monstre ou 20 récoltes identiques dans les instances de la guilde, sans
   rien retirer aux joueurs (conçu le 09/11/2026, GDD § 13.7)

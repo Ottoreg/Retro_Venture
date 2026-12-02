@@ -173,6 +173,11 @@ Tour céleste). Sans `cle`, le PNJ fait passer tout le monde (le Gardien des mar
 ramène au parvis). Avec `"salle_videe": true`, il ne fait passer qu'une fois tous les groupes de la carte vaincus
 (la sortie du boss d'un donjon).
 
+`chasses` (facultatif, `[{"carte": id, "nom": texte}]`) : un **chasseur** (GDD § 6.3). Lui parler ouvre la liste
+de ces zones de chasse (fenêtre de la Pierre de Passage) ; en choisir une coûte `World.HUNT_PRICE` (500) brumes et
+fait entrer sur sa première carte. Les cartes `chasse_<famille>_1` à `_4` et `chasse_<famille>_boss` sont produites
+par `docs/design/chasses/produire.py` (champ `donjon` : la première, instance comme un donjon).
+
 `don` (facultatif, id d'objet) : le PNJ donne cet objet une fois par visite de sa carte, puis dit ses
 répliques (Raphaël et le Calice toujours ruisselant, au sommet de la Tour céleste).
 

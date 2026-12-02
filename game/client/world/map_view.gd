@@ -1713,6 +1713,8 @@ func _apply(event: Dictionary) -> float:
 			notice.emit("Mot de passe incorrect." if event["raison"] == Protocol.REASON_NOT_ADMIN else "Commande admin impossible.")
 		if event["commande"] == Protocol.CMD_EQUIP and _equip_refusals.has(event["raison"]):
 			notice.emit(_equip_refusals[event["raison"]])
+		if event["commande"] == Protocol.CMD_TALK and event["raison"] == Protocol.REASON_NOT_ENOUGH_ECUS:
+			notice.emit("Pas assez de brumes pour cette chasse.")
 		if event["commande"] == Protocol.CMD_TRAVEL:
 			notice.emit(_travel_refusals.get(event["raison"], "Le voyage est impossible."))
 		if event["commande"] in [Protocol.CMD_JOIN_COMBAT, Protocol.CMD_PARTY_INVITE, Protocol.CMD_PARTY_ANSWER, Protocol.CMD_PARTY_LEAVE,

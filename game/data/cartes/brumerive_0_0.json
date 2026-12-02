@@ -24,7 +24,7 @@
     " A...#+:...R###....",
     "......:.....##.....",
     " .F....:.....#.....",
-    ".......:......:....",
+    ".......:..f...:....",
     " ..F....:.....:....",
     ".......a::.:::.::::",
     " ........::::::::::",
@@ -145,6 +145,61 @@
         "Tous les 500 de réputation, vous gagnez un point de maîtrise. Placez-le dans un sort, dans la fenêtre des sorts : chaque rang ajoute 10 % à ses valeurs, et certains rangs un petit plus. Les points placés restent acquis, même si vous changez de classe.",
         "Vos caractéristiques montent en pratiquant : celle de l'élément de vos sorts quand ils portent, la Vitalité quand vous encaissez. 300 au plus chacune, et elles vous suivent d'une classe à l'autre.",
         "Au palier Compagnon, vous pouvez commencer une autre classe, hors combat, depuis votre fiche (touche C). Elle repart de zéro en réputation et en maîtrise ; vos caractéristiques, elles, restent. Les métiers, eux, sont tous ouverts dès maintenant."
+      ]
+    },
+    {
+      "marqueur": "f",
+      "id": "chasseur_brumerive",
+      "nom": "Gaston Traquelard, chasseur héroïque",
+      "repliques": [
+        "Je chasse tout ce qui bouge. Et ce qui ne bouge pas, je le chasse aussi, par précaution.",
+        "Cinq cents brumes par tête : j'ouvre une réserve rien que pour vous. Personne n'y revient tant que vous n'avez pas fini."
+      ],
+      "chasses": [
+        {
+          "carte": "chasse_agneau_geant_1",
+          "nom": "Agneau géant (palier 1)"
+        },
+        {
+          "carte": "chasse_apprenti_mineur_1",
+          "nom": "Apprenti mineur (palier 1)"
+        },
+        {
+          "carte": "chasse_belier_des_cimes_1",
+          "nom": "Bélier des cimes (palier 1)"
+        },
+        {
+          "carte": "chasse_gobelin_frondeur_1",
+          "nom": "Gobelin frondeur (palier 1)"
+        },
+        {
+          "carte": "chasse_loup_des_collines_1",
+          "nom": "Loup des collines (palier 1)"
+        },
+        {
+          "carte": "chasse_taupe_pioche_1",
+          "nom": "Taupe-pioche (palier 1)"
+        },
+        {
+          "carte": "chasse_esprit_des_bourrasques_1",
+          "nom": "Esprit des bourrasques (palier 2)"
+        },
+        {
+          "carte": "chasse_gobelin_briseur_1",
+          "nom": "Gobelin briseur (palier 2)"
+        },
+        {
+          "carte": "chasse_gobelin_pillard_1",
+          "nom": "Gobelin pillard (palier 2)"
+        },
+        {
+          "carte": "chasse_golem_de_minerai_1",
+          "nom": "Golem de minerai (palier 2)"
+        },
+        {
+          "carte": "chasse_epouvantail_demotive_1",
+          "nom": "Épouvantail démotivé (palier 2)"
+        }
       ]
     }
   ],

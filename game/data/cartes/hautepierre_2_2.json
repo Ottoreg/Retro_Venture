@@ -31,7 +31,7 @@
     " .......a:::.......",
     "........:::........",
     " M...#b.::::..#...M",
-    "MM.......@.......MM",
+    "MM....f..@.......MM",
     " M.....#.::.#.....M",
     "MM.......:.......MM",
     " M.......::.......M",
@@ -103,6 +103,41 @@
         "Tous les 500 de réputation, vous gagnez un point de maîtrise. Placez-le dans un sort, dans la fenêtre des sorts : chaque rang ajoute 10 % à ses valeurs, et certains rangs un petit plus. Les points placés restent acquis, même si vous changez de classe.",
         "Vos caractéristiques montent en pratiquant : celle de l'élément de vos sorts quand ils portent, la Vitalité quand vous encaissez. 300 au plus chacune, et elles vous suivent d'une classe à l'autre.",
         "Au palier Compagnon, vous pouvez commencer une autre classe, hors combat, depuis votre fiche (touche C). Elle repart de zéro en réputation et en maîtrise ; vos caractéristiques, elles, restent. Les métiers, eux, sont tous ouverts dès maintenant."
+      ]
+    },
+    {
+      "marqueur": "f",
+      "id": "chasseur_hautepierre",
+      "nom": "Sire Bertrand, grand veneur",
+      "repliques": [
+        "Grand veneur de Hautepierre, par décret, par héritage et par manque de candidats.",
+        "Cinq cents brumes par chasseur et la réserve est à vous jusqu'à la dernière bête."
+      ],
+      "chasses": [
+        {
+          "carte": "chasse_corbac_espion_1",
+          "nom": "Corbac espion (palier 3)"
+        },
+        {
+          "carte": "chasse_detrousseur_1",
+          "nom": "Détrousseur des grands chemins (palier 3)"
+        },
+        {
+          "carte": "chasse_troll_des_ponts_1",
+          "nom": "Troll des ponts (palier 3)"
+        },
+        {
+          "carte": "chasse_cendrillon_1",
+          "nom": "Cendrillon (palier 4)"
+        },
+        {
+          "carte": "chasse_gargouille_1",
+          "nom": "Gargouille (palier 4)"
+        },
+        {
+          "carte": "chasse_olifant_de_guerre_1",
+          "nom": "Olifant de guerre (palier 4)"
+        }
       ]
     }
   ],

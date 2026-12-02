@@ -1,0 +1,89 @@
+{
+  "pnj": {
+    "chasseur_brumerive": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "5a6a3a",
+        "manches": "7a5a3a",
+        "pantalon": "4a3a2a",
+        "cheveux": "6a4a2a",
+        "ceinture": "3a2a1a"
+      },
+      "arme": "arc",
+      "accessoires": []
+    },
+    "chasseur_crasse_roc": {
+      "rig": "gobelin",
+      "couleurs": {
+        "peau": "7c9a48",
+        "tunique": "6a5a3a",
+        "manches": "4a3a28",
+        "pantalon": "3e3226",
+        "cheveux": "2a2018"
+      },
+      "arme": "arc",
+      "accessoires": []
+    },
+    "chasseur_sylvebrume": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "3f6a4a",
+        "manches": "8aa06a",
+        "pantalon": "4a5a3a",
+        "cheveux": "e8d8a0",
+        "peau": "f3dcc4"
+      },
+      "arme": "arc",
+      "accessoires": [
+        "oreilles_elfe"
+      ]
+    },
+    "chasseur_hautepierre": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "5a6a3a",
+        "manches": "7a5a3a",
+        "pantalon": "4a3a2a",
+        "cheveux": "6a4a2a",
+        "ceinture": "3a2a1a"
+      },
+      "arme": "arc",
+      "accessoires": []
+    },
+    "chasseur_grandesplaines": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "5a6a3a",
+        "manches": "7a5a3a",
+        "pantalon": "4a3a2a",
+        "cheveux": "6a4a2a",
+        "ceinture": "3a2a1a"
+      },
+      "arme": "arc",
+      "accessoires": []
+    },
+    "rabatteur": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "8a6a3a",
+        "manches": "7a5a3a",
+        "pantalon": "4a3a2a",
+        "cheveux": "6a4a2a",
+        "ceinture": "3a2a1a"
+      },
+      "accessoires": [
+        "chapeau_paille"
+      ]
+    },
+    "porteur_de_trophees": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "6a3a2a",
+        "manches": "7a5a3a",
+        "pantalon": "4a3a2a",
+        "cheveux": "6a4a2a",
+        "ceinture": "3a2a1a"
+      }
+    }
+  }
+}

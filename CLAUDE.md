@@ -210,6 +210,10 @@ points de métier et de classe, téléportation ; `AdminWindow` ouverte depuis l
 (`World._dungeon_owner`, `_close_dungeon`, `DUNGEON_GRACE` 15 min, `PlayerState.dungeon`), pas de réapparition ni d'élite,
 réveil au vestibule, PNJ `entree` à `salle_videe` ; plan d'objet tout fait (`recette.objet`) pour la clé forgée ;
 Grange du Père Fauchard par `docs/design/donjons/produire.py` (gardien sur `brumerive_1_2`).
+**Zones de chasse instanciées** (02/12/2026, GDD § 6.3, `tests/core/test_chasse.gd`) : une par famille de monstres (47),
+cartes `chasse_<famille>_1` à `_4` (3 groupes de 2 à 5) et `_boss` (l'élite de la famille), instance de donjon ; PNJ à
+`chasses` (un chasseur par zone), liste dans `TravelWindow`, `parler` avec `chasse` contre `World.HUNT_PRICE` (500) brumes,
+protocole v32 ; `docs/design/chasses/produire.py` (relance `retouches/appliquer.py`). Instance de guilde : attend les guildes.
 **Paliers de monstres** (11/11/2026, sur `dev`, demande de l'auteur, GDD § 8.1) : plus de niveau de monstre ;
 `palier` 1 à 5 (1 = anciens niveaux 1–6, 2 = 7–12, 3 = 13–20, 4 = 21–30, 5 = 31+), stats figées au niveau moyen de
 l'ancienne tranche, `Fighter.tier`, `GameData.monster_tier` / `map_tier_range`, difficulté = paliers des monstres

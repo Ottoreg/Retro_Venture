@@ -23,7 +23,7 @@
     " R........#:......A",
     "RRR.......:.......A",
     " A...I.....:...U..R",
-    "R...#.....:....I..R",
+    "R...#.....:e...I..R",
     " R..##....::....I.R",
     "R..###..a.:........",
     " R..##....:........",
@@ -152,6 +152,61 @@
         "Tous les 500 de réputation, vous gagnez un point de maîtrise. Placez-le dans un sort, dans la fenêtre des sorts : chaque rang ajoute 10 % à ses valeurs, et certains rangs un petit plus. Les points placés restent acquis, même si vous changez de classe.",
         "Vos caractéristiques montent en pratiquant : celle de l'élément de vos sorts quand ils portent, la Vitalité quand vous encaissez. 300 au plus chacune, et elles vous suivent d'une classe à l'autre.",
         "Au palier Compagnon, vous pouvez commencer une autre classe, hors combat, depuis votre fiche (touche C). Elle repart de zéro en réputation et en maîtrise ; vos caractéristiques, elles, restent. Les métiers, eux, sont tous ouverts dès maintenant."
+      ]
+    },
+    {
+      "marqueur": "e",
+      "id": "chasseur_crasse_roc",
+      "nom": "Grabouk, chasseur syndiqué",
+      "repliques": [
+        "Chasse réglementée : pause toutes les deux bêtes, prime de risque, et c'est vous qui payez la prime.",
+        "Cinq cents brumes par camarade. Le syndicat garantit que les bêtes ne réapparaissent pas pendant votre service."
+      ],
+      "chasses": [
+        {
+          "carte": "chasse_apprenti_braillard_1",
+          "nom": "Apprenti braillard (palier 1)"
+        },
+        {
+          "carte": "chasse_goret_de_braise_1",
+          "nom": "Goret de braise (palier 1)"
+        },
+        {
+          "carte": "chasse_grouilleur_1",
+          "nom": "Grouilleur (palier 1)"
+        },
+        {
+          "carte": "chasse_os_errant_1",
+          "nom": "Os errant (palier 1)"
+        },
+        {
+          "carte": "chasse_pleureuse_de_l_ossuaire_1",
+          "nom": "Pleureuse de l'Ossuaire (palier 1)"
+        },
+        {
+          "carte": "chasse_rat_des_galeries_1",
+          "nom": "Rat des galeries (palier 1)"
+        },
+        {
+          "carte": "chasse_vampipistrelle_1",
+          "nom": "Vampipistrelle (palier 1)"
+        },
+        {
+          "carte": "chasse_contremaitre_zele_1",
+          "nom": "Contremaître zélé (palier 2)"
+        },
+        {
+          "carte": "chasse_ferrailleur_orc_1",
+          "nom": "Ferrailleur orc (palier 2)"
+        },
+        {
+          "carte": "chasse_milicien_de_hautepierre_1",
+          "nom": "Milicien de Hautepierre (palier 2)"
+        },
+        {
+          "carte": "chasse_veteran_de_la_premiere_ombre_1",
+          "nom": "Vétéran de la Première Ombre (palier 2)"
+        }
       ]
     }
   ],

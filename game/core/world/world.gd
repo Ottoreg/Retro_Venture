@@ -52,6 +52,8 @@ const ALL_PASSAGES_KNOWN := true
 const ADMIN_PASSWORD := "1234"
 ## Donjon (GDD § 12.3) : secondes pendant lesquelles l'instance attend un joueur déconnecté.
 const DUNGEON_GRACE := 900.0
+## Zone de chasse instanciée (GDD § 6.3) : brumes payées par chaque participant à l'entrée.
+const HUNT_PRICE := 500
 ## Groupes de joueurs (GDD § 13) : 8 joueurs au plus.
 const PARTY_MAX := 8
 ## Mode héros (GDD § 4.6) : 4 héros au plus contrôlés par un même joueur.
@@ -805,6 +807,16 @@ func _talk(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	if spoke:
 		return events
 	var gate: Dictionary = npc.get("entree", {})
+	var hunts: Array = npc.get("chasses", [])
+	if not hunts.is_empty():  # Chasseur (GDD § 6.3) : la liste des zones de chasse, puis l'entrée contre HUNT_PRICE brumes.
+		if command.get("chasse") not in hunts.map(func(hunt: Dictionary) -> String: return hunt["carte"]):
+			events.append({"type": Protocol.EVT_TRAVEL_MENU, "pnj": npc["id"], "case": npc_cell, "ici": "", "ecus": p.character.inventory.ecus,
+				"destinations": hunts.map(func(hunt: Dictionary) -> Dictionary: return {"id": hunt["carte"], "nom": hunt["nom"], "prix": HUNT_PRICE})})
+			return events
+		if p.character.inventory.ecus < HUNT_PRICE:
+			return _refused(command, Protocol.REASON_NOT_ENOUGH_ECUS)
+		p.character.inventory.ecus -= HUNT_PRICE
+		gate = {"carte": command["chasse"]}
 	var next_map: GameMap = _load_map(gate["carte"]) if not gate.is_empty() else null
 	var secret: Dictionary = npc.get("secret", {})
 	if not secret.is_empty() and secret["objets"].all(func(id: String) -> bool: return p.character.inventory.quantity_of(id) > 0):

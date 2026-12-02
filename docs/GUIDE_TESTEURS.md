@@ -242,6 +242,14 @@ bureau du Père Fauchard, dans l'ordre que vous voulez. Les monstres ne revienne
 vestibule. Une fois le Père Fauchard battu, la porte de derrière vous ramène à la ferme. Sortir ferme le donjon : il
 faudra une autre clé.
 
+### Zones de chasse
+
+Chaque zone a son **chasseur** près de son départ (Brumerive, Crasse-Roc, Sylvebrume, Hautepierre, Courses d'Ampas) :
+il ouvre une **zone de chasse** pour chaque famille de monstres de sa zone, contre **500 brumes par participant**.
+Une zone, c'est 4 terrains de 3 groupes (2 à 5 monstres de la famille), à traverser vers la droite, puis le repaire de
+l'élite de la famille. Rien ne réapparaît ; vaincu, vous vous réveillez au premier terrain. Le rabatteur du premier
+terrain vous ramène au village, le porteur de trophées aussi une fois le repaire vidé ; sortir ferme la zone.
+
 ### Mode admin (pour tester vite)
 
 En partie, touche **F2** (ou **Échap → Options → Mode admin (tests) → Ouvrir…**), puis le mot de passe **1234**. La fenêtre permet de

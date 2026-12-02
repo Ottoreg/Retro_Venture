@@ -503,7 +503,7 @@ ni 35 % du jeu entier, pour qu'aucune résistance unique ne suffise.
 | Sylvebrume (elfes) | 26 | Givre 45 %, Acier 31 %, Tempête 13 %, Flamme 11 % |
 | Hautepierre | 16 | Acier 30 %, Flamme 27 %, Givre 18 %, Tempête 15 %, Impie 9 % |
 | La Cendre | 1 | Flamme 100 % |
-| Ailleurs | 27 | Tempête 36 %, Acier 24 %, Flamme 16 %, Givre 13 %, Sacré 10 % |
+| Ailleurs | 101 | Acier 33 %, Tempête 23 %, Givre 18 %, Flamme 17 %, Impie 6 %, Sacré 4 % |
 | **Jeu entier** | 115 | Acier 33 %, Tempête 21 %, Flamme 19 %, Givre 17 %, Impie 6 %, Sacré 3 % |
 
 ## Monstres
@@ -522,7 +522,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +15 %, Flamme -10 %
 - **Sorts** : Coup de tête, Bêlement
 - **Butin** : Laine d'agneau géant 60 % (×1–2), Sabot d'agneau 15 % ; **brumes** 1–4
-- **Où le trouver** : Seuil des Géants (`brumerive_-1_0`, 3 groupes, dont 2 au hasard) · Bergerie trop basse (`brumerive_-1_1`, 2 groupes, dont 1 au hasard) · Corniche aux Moutons (`brumerive_-2_0`, 3 groupes, dont 1 au hasard)
+- **Où le trouver** : Seuil des Géants (`brumerive_-1_0`, 3 groupes, dont 2 au hasard) · Bergerie trop basse (`brumerive_-1_1`, 2 groupes, dont 1 au hasard) · Corniche aux Moutons (`brumerive_-2_0`, 3 groupes, dont 1 au hasard) · Terrain 1 (`chasse_agneau_geant_1`, 3 groupes) · Terrain 2 (`chasse_agneau_geant_2`, 3 groupes) · Terrain 3 (`chasse_agneau_geant_3`, 3 groupes) · Terrain 4 (`chasse_agneau_geant_4`, 3 groupes) · Repaire de Agneau-Montagne (`chasse_agneau_geant_boss`, 1 groupe)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -536,7 +536,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Flamme -5 %
 - **Sorts** : Coup de tête, Bêlement, Coup de corne
 - **Butin** : Laine d'agneau géant 90 % (×2–4), Sabot d'agneau 60 % (×1–2) ; **brumes** 5–12
-- **Où le trouver** : Seuil des Géants (`brumerive_-1_0`, apparition spontanée) · Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Corniche aux Moutons (`brumerive_-2_0`, apparition spontanée)
+- **Où le trouver** : Seuil des Géants (`brumerive_-1_0`, apparition spontanée) · Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Corniche aux Moutons (`brumerive_-2_0`, apparition spontanée) · Terrain 1 (`chasse_agneau_geant_1`, apparition spontanée) · Terrain 2 (`chasse_agneau_geant_2`, apparition spontanée) · Terrain 3 (`chasse_agneau_geant_3`, apparition spontanée) · Terrain 4 (`chasse_agneau_geant_4`, apparition spontanée) · Repaire de Agneau-Montagne (`chasse_agneau_geant_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -550,7 +550,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +15 %, Acier +5 %, Givre -15 %
 - **Sorts** : Coup de pioche, Lancer de lampe, Facture
 - **Butin** : Mèche de lampe 55 % (×1–2), Carnet de factures 15 % ; **brumes** 3–8
-- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, 3 groupes, dont 2 au hasard) · Front de taille (`brumerive_1_-3`, 1 groupe) · Terril aux Taupes (`brumerive_2_-1`, 3 groupes, dont 1 au hasard) · Monte-charges (`brumerive_2_-2`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, 3 groupes, dont 2 au hasard) · Front de taille (`brumerive_1_-3`, 1 groupe) · Terril aux Taupes (`brumerive_2_-1`, 3 groupes, dont 1 au hasard) · Monte-charges (`brumerive_2_-2`, 2 groupes, dont 2 au hasard) · Terrain 1 (`chasse_apprenti_mineur_1`, 3 groupes) · Terrain 2 (`chasse_apprenti_mineur_2`, 3 groupes) · Terrain 3 (`chasse_apprenti_mineur_3`, 3 groupes) · Terrain 4 (`chasse_apprenti_mineur_4`, 3 groupes) · Repaire de Contrôleur des Poids et Mesures (`chasse_apprenti_mineur_boss`, 1 groupe)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -564,7 +564,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +20 %, Acier +10 %, Givre -10 %
 - **Sorts** : Lancer de lampe, Facture groupée, Pesée, Coup de pioche
 - **Butin** : Mèche de lampe 90 % (×2–4), Carnet de factures 60 % (×1–2) ; **brumes** 12–26
-- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Front de taille (`brumerive_1_-3`, apparition spontanée) · Terril aux Taupes (`brumerive_2_-1`, apparition spontanée) · Monte-charges (`brumerive_2_-2`, apparition spontanée)
+- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Front de taille (`brumerive_1_-3`, apparition spontanée) · Terril aux Taupes (`brumerive_2_-1`, apparition spontanée) · Monte-charges (`brumerive_2_-2`, apparition spontanée) · Terrain 1 (`chasse_apprenti_mineur_1`, apparition spontanée) · Terrain 2 (`chasse_apprenti_mineur_2`, apparition spontanée) · Terrain 3 (`chasse_apprenti_mineur_3`, apparition spontanée) · Terrain 4 (`chasse_apprenti_mineur_4`, apparition spontanée) · Repaire de Contrôleur des Poids et Mesures (`chasse_apprenti_mineur_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -578,7 +578,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +20 %, Givre -15 %
 - **Sorts** : Charge laineuse, Coup de corne, Toison électrique
 - **Butin** : Toison crépitante 55 % (×1–2), Corne spiralée 15 % ; **brumes** 3–8
-- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, 3 groupes, dont 2 au hasard) · Col des Bourrasques (`brumerive_-1_2`, 1 groupe) · Corniche aux Moutons (`brumerive_-2_0`, 3 groupes, dont 1 au hasard) · Falaise du Vent (`brumerive_-2_1`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, 3 groupes, dont 2 au hasard) · Col des Bourrasques (`brumerive_-1_2`, 1 groupe) · Corniche aux Moutons (`brumerive_-2_0`, 3 groupes, dont 1 au hasard) · Falaise du Vent (`brumerive_-2_1`, 2 groupes, dont 2 au hasard) · Terrain 1 (`chasse_belier_des_cimes_1`, 3 groupes) · Terrain 2 (`chasse_belier_des_cimes_2`, 3 groupes) · Terrain 3 (`chasse_belier_des_cimes_3`, 3 groupes) · Terrain 4 (`chasse_belier_des_cimes_4`, 3 groupes) · Repaire de Grand Bélier Corne-de-Brume (`chasse_belier_des_cimes_boss`, 1 groupe)
 
 | PV | Init. | XP | Agi. |
 |---|---|---|---|
@@ -592,7 +592,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +25 %, Acier +10 %, Givre -10 %
 - **Sorts** : Charge laineuse, Coup de corne, Toison électrique, Bêlement
 - **Butin** : Toison crépitante 90 % (×2–4), Corne spiralée 60 % (×1–2) ; **brumes** 12–26
-- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Col des Bourrasques (`brumerive_-1_2`, apparition spontanée) · Corniche aux Moutons (`brumerive_-2_0`, apparition spontanée) · Falaise du Vent (`brumerive_-2_1`, apparition spontanée)
+- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Col des Bourrasques (`brumerive_-1_2`, apparition spontanée) · Corniche aux Moutons (`brumerive_-2_0`, apparition spontanée) · Falaise du Vent (`brumerive_-2_1`, apparition spontanée) · Terrain 1 (`chasse_belier_des_cimes_1`, apparition spontanée) · Terrain 2 (`chasse_belier_des_cimes_2`, apparition spontanée) · Terrain 3 (`chasse_belier_des_cimes_3`, apparition spontanée) · Terrain 4 (`chasse_belier_des_cimes_4`, apparition spontanée) · Repaire de Grand Bélier Corne-de-Brume (`chasse_belier_des_cimes_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -606,7 +606,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier -5 %, Tempête +5 %
 - **Sorts** : Coup de fronde
 - **Butin** : Caillou de fronde 60 % (×1–3), Fiche de paie gobeline 15 %, Anneau du Courant d'Air 2 %, Ceinture du Courant d'Air 2 %, Bottes du Courant d'Air 2 % ; **brumes** 5–12
-- **Où le trouver** : Champs de l'est (`brumerive_1_0`, 3 groupes, dont 2 au hasard) · Moulin de Tournevent (`brumerive_1_1`, 4 groupes, dont 2 au hasard) · Verger des Pommeaux (`brumerive_2_0`, 2 groupes, dont 1 au hasard) · Camp du raid (`brumerive_2_2`, 1 groupe) · Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 réapparition 45–60 s)
+- **Où le trouver** : Champs de l'est (`brumerive_1_0`, 3 groupes, dont 2 au hasard) · Moulin de Tournevent (`brumerive_1_1`, 4 groupes, dont 2 au hasard) · Verger des Pommeaux (`brumerive_2_0`, 2 groupes, dont 1 au hasard) · Camp du raid (`brumerive_2_2`, 1 groupe) · Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 réapparition 45–60 s) · Terrain 1 (`chasse_gobelin_frondeur_1`, 3 groupes) · Terrain 2 (`chasse_gobelin_frondeur_2`, 3 groupes) · Terrain 3 (`chasse_gobelin_frondeur_3`, 3 groupes) · Terrain 4 (`chasse_gobelin_frondeur_4`, 3 groupes) · Repaire de Frondeur vétéran (`chasse_gobelin_frondeur_boss`, 1 groupe)
 
 | PV | Init. | XP |
 |---|---|---|
@@ -620,7 +620,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +15 %
 - **Sorts** : Coup de fronde, Pluie de cailloux, Chausse-trape
 - **Butin** : Caillou de fronde 90 % (×2–5), Fiche de paie gobeline 50 %, Anneau du Courant d'Air 6 %, Ceinture du Courant d'Air 6 %, Bottes du Courant d'Air 6 % ; **brumes** 15–35
-- **Où le trouver** : Champs de l'est (`brumerive_1_0`, apparition spontanée) · Moulin de Tournevent (`brumerive_1_1`, apparition spontanée) · Verger des Pommeaux (`brumerive_2_0`, apparition spontanée) · Camp du raid (`brumerive_2_2`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée)
+- **Où le trouver** : Champs de l'est (`brumerive_1_0`, apparition spontanée) · Moulin de Tournevent (`brumerive_1_1`, apparition spontanée) · Verger des Pommeaux (`brumerive_2_0`, apparition spontanée) · Camp du raid (`brumerive_2_2`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée) · Terrain 1 (`chasse_gobelin_frondeur_1`, apparition spontanée) · Terrain 2 (`chasse_gobelin_frondeur_2`, apparition spontanée) · Terrain 3 (`chasse_gobelin_frondeur_3`, apparition spontanée) · Terrain 4 (`chasse_gobelin_frondeur_4`, apparition spontanée) · Repaire de Frondeur vétéran (`chasse_gobelin_frondeur_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -634,7 +634,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme -10 %, Givre +10 %
 - **Sorts** : Morsure
 - **Butin** : Croc de loup 50 % (×1–2), Peau de loup 30 %, Anneau du Mauvais Œil 2 %, Ceinture du Mauvais Œil 2 %, Bottes du Mauvais Œil 2 % ; **brumes** 2–6
-- **Où le trouver** : Place du village (`brumerive_0_0`, 3 groupes, dont 2 au hasard) · Rives de la Brume (`brumerive_0_1`, 3 groupes, dont 2 au hasard) · Champs de l'est (`brumerive_1_0`, 2 groupes, dont 1 au hasard) · Moulin de Tournevent (`brumerive_1_1`, 1 groupe) · Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 après Krasbouk, Chef de Raid (syndiqué)) · Grenier (`grange_grenier`, 1 groupe)
+- **Où le trouver** : Place du village (`brumerive_0_0`, 3 groupes, dont 2 au hasard) · Rives de la Brume (`brumerive_0_1`, 3 groupes, dont 2 au hasard) · Champs de l'est (`brumerive_1_0`, 2 groupes, dont 1 au hasard) · Moulin de Tournevent (`brumerive_1_1`, 1 groupe) · Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 après Krasbouk, Chef de Raid (syndiqué)) · Terrain 1 (`chasse_loup_des_collines_1`, 3 groupes) · Terrain 2 (`chasse_loup_des_collines_2`, 3 groupes) · Terrain 3 (`chasse_loup_des_collines_3`, 3 groupes) · Terrain 4 (`chasse_loup_des_collines_4`, 3 groupes) · Repaire de Loup alpha (`chasse_loup_des_collines_boss`, 1 groupe) · Grenier (`grange_grenier`, 1 groupe)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -648,7 +648,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +5 %, Flamme -5 %, Givre +15 %, Tempête +10 %
 - **Sorts** : Morsure, Croc sanglant
 - **Butin** : Croc de loup 90 % (×2–4), Peau de loup 70 % (×1–2), Anneau du Mauvais Œil 6 %, Ceinture du Mauvais Œil 6 %, Bottes du Mauvais Œil 6 % ; **brumes** 10–25
-- **Où le trouver** : Place du village (`brumerive_0_0`, apparition spontanée) · Rives de la Brume (`brumerive_0_1`, apparition spontanée) · Champs de l'est (`brumerive_1_0`, apparition spontanée) · Moulin de Tournevent (`brumerive_1_1`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée) · Grenier (`grange_grenier`, apparition spontanée)
+- **Où le trouver** : Place du village (`brumerive_0_0`, apparition spontanée) · Rives de la Brume (`brumerive_0_1`, apparition spontanée) · Champs de l'est (`brumerive_1_0`, apparition spontanée) · Moulin de Tournevent (`brumerive_1_1`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée) · Terrain 1 (`chasse_loup_des_collines_1`, apparition spontanée) · Terrain 2 (`chasse_loup_des_collines_2`, apparition spontanée) · Terrain 3 (`chasse_loup_des_collines_3`, apparition spontanée) · Terrain 4 (`chasse_loup_des_collines_4`, apparition spontanée) · Repaire de Loup alpha (`chasse_loup_des_collines_boss`, apparition spontanée) · Grenier (`grange_grenier`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -662,7 +662,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +15 %, Tempête -10 %
 - **Sorts** : Griffe-pioche, Galerie
 - **Butin** : Griffe de taupe 60 % (×1–2), Velours de taupe 15 % ; **brumes** 1–4
-- **Où le trouver** : Carreau de la mine (`brumerive_1_-1`, 3 groupes, dont 2 au hasard) · Galerie des Péages (`brumerive_1_-2`, 2 groupes, dont 1 au hasard) · Terril aux Taupes (`brumerive_2_-1`, 3 groupes, dont 1 au hasard)
+- **Où le trouver** : Carreau de la mine (`brumerive_1_-1`, 3 groupes, dont 2 au hasard) · Galerie des Péages (`brumerive_1_-2`, 2 groupes, dont 1 au hasard) · Terril aux Taupes (`brumerive_2_-1`, 3 groupes, dont 1 au hasard) · Terrain 1 (`chasse_taupe_pioche_1`, 3 groupes) · Terrain 2 (`chasse_taupe_pioche_2`, 3 groupes) · Terrain 3 (`chasse_taupe_pioche_3`, 3 groupes) · Terrain 4 (`chasse_taupe_pioche_4`, 3 groupes) · Repaire de Taupe contremaîtresse (`chasse_taupe_pioche_boss`, 1 groupe)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -676,7 +676,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Tempête -5 %
 - **Sorts** : Griffe-pioche, Galerie, Coup de pioche
 - **Butin** : Griffe de taupe 90 % (×2–4), Velours de taupe 60 % (×1–2) ; **brumes** 5–12
-- **Où le trouver** : Carreau de la mine (`brumerive_1_-1`, apparition spontanée) · Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Terril aux Taupes (`brumerive_2_-1`, apparition spontanée)
+- **Où le trouver** : Carreau de la mine (`brumerive_1_-1`, apparition spontanée) · Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Terril aux Taupes (`brumerive_2_-1`, apparition spontanée) · Terrain 1 (`chasse_taupe_pioche_1`, apparition spontanée) · Terrain 2 (`chasse_taupe_pioche_2`, apparition spontanée) · Terrain 3 (`chasse_taupe_pioche_3`, apparition spontanée) · Terrain 4 (`chasse_taupe_pioche_4`, apparition spontanée) · Repaire de Taupe contremaîtresse (`chasse_taupe_pioche_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -690,7 +690,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +25 %, Acier +10 %, Flamme -15 %
 - **Sorts** : Rafale, Tourbillon
 - **Butin** : Souffle en bouteille 50 % (×1–2), Plume de bourrasque 12 % ; **brumes** 9–20
-- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, 1 groupe) · Col des Bourrasques (`brumerive_-1_2`, 3 groupes, dont 1 au hasard) · Falaise du Vent (`brumerive_-2_1`, 3 groupes, dont 2 au hasard) · Aire du Doyen (`brumerive_-2_2`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, 1 groupe) · Col des Bourrasques (`brumerive_-1_2`, 3 groupes, dont 1 au hasard) · Falaise du Vent (`brumerive_-2_1`, 3 groupes, dont 2 au hasard) · Aire du Doyen (`brumerive_-2_2`, 3 groupes, dont 2 au hasard) · Terrain 1 (`chasse_esprit_des_bourrasques_1`, 3 groupes) · Terrain 2 (`chasse_esprit_des_bourrasques_2`, 3 groupes) · Terrain 3 (`chasse_esprit_des_bourrasques_3`, 3 groupes) · Terrain 4 (`chasse_esprit_des_bourrasques_4`, 3 groupes) · Repaire de Grand Esprit des cimes (`chasse_esprit_des_bourrasques_boss`, 1 groupe)
 
 | PV | Init. | XP | Intel. | Agi. |
 |---|---|---|---|---|
@@ -704,7 +704,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +30 %, Acier +15 %, Flamme -10 %
 - **Sorts** : Rafale, Tourbillon, Bêlement
 - **Butin** : Souffle en bouteille 90 % (×2–4), Plume de bourrasque 50 % (×1–2) ; **brumes** 20–40
-- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Col des Bourrasques (`brumerive_-1_2`, apparition spontanée) · Falaise du Vent (`brumerive_-2_1`, apparition spontanée) · Aire du Doyen (`brumerive_-2_2`, apparition spontanée)
+- **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Col des Bourrasques (`brumerive_-1_2`, apparition spontanée) · Falaise du Vent (`brumerive_-2_1`, apparition spontanée) · Aire du Doyen (`brumerive_-2_2`, apparition spontanée) · Terrain 1 (`chasse_esprit_des_bourrasques_1`, apparition spontanée) · Terrain 2 (`chasse_esprit_des_bourrasques_2`, apparition spontanée) · Terrain 3 (`chasse_esprit_des_bourrasques_3`, apparition spontanée) · Terrain 4 (`chasse_esprit_des_bourrasques_4`, apparition spontanée) · Repaire de Grand Esprit des cimes (`chasse_esprit_des_bourrasques_boss`, apparition spontanée)
 
 | PV | Init. | XP | Intel. | Agi. |
 |---|---|---|---|---|
@@ -718,7 +718,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +15 %, Flamme +5 %, Tempête -10 %
 - **Sorts** : Coup de hache, Épaulée, Gnôle de raid
 - **Butin** : Gnôle de raid 55 % (×1–2), Médaille en chocolat 12 %, Plan de casse 8 %, Coiffe de l'Enclume Rancunière 3 %, Cape de l'Enclume Rancunière 3 %, Amulette de l'Enclume Rancunière 3 %, Marteau de l'Enclume Rancunière 2 % ; **brumes** 11–25
-- **Où le trouver** : Camp du raid (`brumerive_2_2`, 4 groupes, dont 2 au hasard) · Gué de Brume-Haute (`brumerive_3_1`, 3 groupes, dont 2 au hasard) · Palissade de Krasbouk (`brumerive_3_2`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Camp du raid (`brumerive_2_2`, 4 groupes, dont 2 au hasard) · Gué de Brume-Haute (`brumerive_3_1`, 3 groupes, dont 2 au hasard) · Palissade de Krasbouk (`brumerive_3_2`, 3 groupes, dont 2 au hasard) · Terrain 1 (`chasse_gobelin_briseur_1`, 3 groupes) · Terrain 2 (`chasse_gobelin_briseur_2`, 3 groupes) · Terrain 3 (`chasse_gobelin_briseur_3`, 3 groupes) · Terrain 4 (`chasse_gobelin_briseur_4`, 3 groupes) · Repaire de Défonceur de portes (`chasse_gobelin_briseur_boss`, 1 groupe)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -732,7 +732,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +25 %, Flamme +15 %, Tempête -5 %, Givre +10 %
 - **Sorts** : Coup de hache, Épaulée, Gnôle de raid, Bélier humain
 - **Butin** : Gnôle de raid 88 % (×2–4), Médaille en chocolat 48 %, Plan de casse 32 %, Coiffe de l'Enclume Rancunière 13 %, Cape de l'Enclume Rancunière 13 %, Amulette de l'Enclume Rancunière 13 %, Marteau de l'Enclume Rancunière 10 % ; **brumes** 28–62
-- **Où le trouver** : Camp du raid (`brumerive_2_2`, apparition spontanée) · Gué de Brume-Haute (`brumerive_3_1`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée)
+- **Où le trouver** : Camp du raid (`brumerive_2_2`, apparition spontanée) · Gué de Brume-Haute (`brumerive_3_1`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée) · Terrain 1 (`chasse_gobelin_briseur_1`, apparition spontanée) · Terrain 2 (`chasse_gobelin_briseur_2`, apparition spontanée) · Terrain 3 (`chasse_gobelin_briseur_3`, apparition spontanée) · Terrain 4 (`chasse_gobelin_briseur_4`, apparition spontanée) · Repaire de Défonceur de portes (`chasse_gobelin_briseur_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -746,7 +746,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +10 %, Tempête +5 %, Flamme -10 %
 - **Sorts** : Estocade de pillard, Vol à l'arraché
 - **Butin** : Sac de rapine 55 % (×1–2), Ordre de raid 12 %, Coiffe de l'Enfant de Chœur 3 %, Cape de l'Enfant de Chœur 3 %, Amulette de l'Enfant de Chœur 3 %, Anneau du Bedeau Zélé 3 %, Ceinture du Bedeau Zélé 3 %, Bottes du Bedeau Zélé 3 % ; **brumes** 7–16
-- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, 1 groupe, dont 1 au hasard) · Verger des Pommeaux (`brumerive_2_0`, 4 groupes, dont 2 au hasard) · Lande aux épouvantails (`brumerive_2_1`, 1 groupe) · Camp du raid (`brumerive_2_2`, 1 groupe, dont 1 au hasard)
+- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, 1 groupe, dont 1 au hasard) · Verger des Pommeaux (`brumerive_2_0`, 4 groupes, dont 2 au hasard) · Lande aux épouvantails (`brumerive_2_1`, 1 groupe) · Camp du raid (`brumerive_2_2`, 1 groupe, dont 1 au hasard) · Terrain 1 (`chasse_gobelin_pillard_1`, 3 groupes) · Terrain 2 (`chasse_gobelin_pillard_2`, 3 groupes) · Terrain 3 (`chasse_gobelin_pillard_3`, 3 groupes) · Terrain 4 (`chasse_gobelin_pillard_4`, 3 groupes) · Repaire de Pillard émérite (`chasse_gobelin_pillard_boss`, 1 groupe)
 
 | PV | Init. | XP | Force | Intel. | Agi. |
 |---|---|---|---|---|---|
@@ -760,7 +760,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Tempête +15 %, Flamme -5 %, Givre +10 %
 - **Sorts** : Estocade de pillard, Vol à l'arraché, Razzia
 - **Butin** : Sac de rapine 88 % (×2–4), Ordre de raid 48 %, Coiffe de l'Enfant de Chœur 13 %, Cape de l'Enfant de Chœur 13 %, Amulette de l'Enfant de Chœur 13 %, Anneau du Bedeau Zélé 13 %, Ceinture du Bedeau Zélé 13 %, Bottes du Bedeau Zélé 13 % ; **brumes** 18–40
-- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, apparition spontanée) · Verger des Pommeaux (`brumerive_2_0`, apparition spontanée) · Lande aux épouvantails (`brumerive_2_1`, apparition spontanée) · Camp du raid (`brumerive_2_2`, apparition spontanée)
+- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, apparition spontanée) · Verger des Pommeaux (`brumerive_2_0`, apparition spontanée) · Lande aux épouvantails (`brumerive_2_1`, apparition spontanée) · Camp du raid (`brumerive_2_2`, apparition spontanée) · Terrain 1 (`chasse_gobelin_pillard_1`, apparition spontanée) · Terrain 2 (`chasse_gobelin_pillard_2`, apparition spontanée) · Terrain 3 (`chasse_gobelin_pillard_3`, apparition spontanée) · Terrain 4 (`chasse_gobelin_pillard_4`, apparition spontanée) · Repaire de Pillard émérite (`chasse_gobelin_pillard_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force | Intel. | Agi. |
 |---|---|---|---|---|---|
@@ -774,7 +774,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +30 %, Flamme +10 %, Givre -15 %
 - **Sorts** : Poing de roche, Éboulis
 - **Butin** : Pépite animée 50 % (×1–2), Contrat de golem 12 % ; **brumes** 9–20
-- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, 1 groupe) · Front de taille (`brumerive_1_-3`, 3 groupes, dont 1 au hasard) · Monte-charges (`brumerive_2_-2`, 3 groupes, dont 2 au hasard) · Salle des Comptes (`brumerive_2_-3`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, 1 groupe) · Front de taille (`brumerive_1_-3`, 3 groupes, dont 1 au hasard) · Monte-charges (`brumerive_2_-2`, 3 groupes, dont 2 au hasard) · Salle des Comptes (`brumerive_2_-3`, 3 groupes, dont 2 au hasard) · Terrain 1 (`chasse_golem_de_minerai_1`, 3 groupes) · Terrain 2 (`chasse_golem_de_minerai_2`, 3 groupes) · Terrain 3 (`chasse_golem_de_minerai_3`, 3 groupes) · Terrain 4 (`chasse_golem_de_minerai_4`, 3 groupes) · Repaire de Golem de filon d'or (`chasse_golem_de_minerai_boss`, 1 groupe)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -788,7 +788,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +35 %, Flamme +15 %, Givre -10 %
 - **Sorts** : Poing de roche, Éboulis, Facture
 - **Butin** : Pépite animée 90 % (×2–4), Contrat de golem 50 % (×1–2) ; **brumes** 20–40
-- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Front de taille (`brumerive_1_-3`, apparition spontanée) · Monte-charges (`brumerive_2_-2`, apparition spontanée) · Salle des Comptes (`brumerive_2_-3`, apparition spontanée)
+- **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Front de taille (`brumerive_1_-3`, apparition spontanée) · Monte-charges (`brumerive_2_-2`, apparition spontanée) · Salle des Comptes (`brumerive_2_-3`, apparition spontanée) · Terrain 1 (`chasse_golem_de_minerai_1`, apparition spontanée) · Terrain 2 (`chasse_golem_de_minerai_2`, apparition spontanée) · Terrain 3 (`chasse_golem_de_minerai_3`, apparition spontanée) · Terrain 4 (`chasse_golem_de_minerai_4`, apparition spontanée) · Repaire de Golem de filon d'or (`chasse_golem_de_minerai_boss`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -850,7 +850,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +10 %, Tempête +15 %, Givre +5 %, Flamme -30 %
 - **Sorts** : Coup de fourche, Nuée de corbeaux
 - **Butin** : Paille ensorcelée 60 % (×1–3), Citrouille grimaçante 12 %, Coiffe du Pyromane Repenti 3 %, Cape du Pyromane Repenti 3 %, Amulette du Pyromane Repenti 3 %, Anneau du Chat Noir 3 %, Ceinture du Chat Noir 3 %, Bottes du Chat Noir 3 % ; **brumes** 7–16
-- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, 3 groupes, dont 2 au hasard) · Lande aux épouvantails (`brumerive_2_1`, 4 groupes, dont 2 au hasard) · Bureau du Père Fauchard (`grange_bureau`, 1 groupe) · Étable (`grange_etable`, 1 groupe) · Grenier (`grange_grenier`, 1 groupe)
+- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, 3 groupes, dont 2 au hasard) · Lande aux épouvantails (`brumerive_2_1`, 4 groupes, dont 2 au hasard) · Terrain 1 (`chasse_epouvantail_demotive_1`, 3 groupes) · Terrain 2 (`chasse_epouvantail_demotive_2`, 3 groupes) · Terrain 3 (`chasse_epouvantail_demotive_3`, 3 groupes) · Terrain 4 (`chasse_epouvantail_demotive_4`, 3 groupes) · Repaire de Grand Épouvantail (`chasse_epouvantail_demotive_boss`, 1 groupe) · Bureau du Père Fauchard (`grange_bureau`, 1 groupe) · Étable (`grange_etable`, 1 groupe) · Grenier (`grange_grenier`, 1 groupe)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -864,7 +864,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Tempête +25 %, Givre +15 %, Flamme -25 %
 - **Sorts** : Coup de fourche, Nuée de corbeaux, Champ maudit
 - **Butin** : Paille ensorcelée 90 % (×2–5), Citrouille grimaçante 48 %, Coiffe du Pyromane Repenti 13 %, Cape du Pyromane Repenti 13 %, Amulette du Pyromane Repenti 13 %, Anneau du Chat Noir 13 %, Ceinture du Chat Noir 13 %, Bottes du Chat Noir 13 % ; **brumes** 18–40
-- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, apparition spontanée) · Lande aux épouvantails (`brumerive_2_1`, apparition spontanée) · Bureau du Père Fauchard (`grange_bureau`, apparition spontanée) · Étable (`grange_etable`, apparition spontanée) · Grenier (`grange_grenier`, apparition spontanée)
+- **Où le trouver** : Les Grands Blés (`brumerive_1_2`, apparition spontanée) · Lande aux épouvantails (`brumerive_2_1`, apparition spontanée) · Terrain 1 (`chasse_epouvantail_demotive_1`, apparition spontanée) · Terrain 2 (`chasse_epouvantail_demotive_2`, apparition spontanée) · Terrain 3 (`chasse_epouvantail_demotive_3`, apparition spontanée) · Terrain 4 (`chasse_epouvantail_demotive_4`, apparition spontanée) · Repaire de Grand Épouvantail (`chasse_epouvantail_demotive_boss`, apparition spontanée) · Bureau du Père Fauchard (`grange_bureau`, apparition spontanée) · Étable (`grange_etable`, apparition spontanée) · Grenier (`grange_grenier`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -894,7 +894,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Acier +5 %, Givre -15 %
 - **Sorts** : Coup de tête, Caillou d'échauffement, Cri d'encouragement
 - **Butin** : Bandeau de braillard 55 % (×1–2), Cloche de poche 15 % ; **brumes** 3–8
-- **Où le trouver** : Arène des Gueulards (`crasse_roc_3_1`, 3 groupes, dont 2 au hasard) · Camp des Grognards (`crasse_roc_3_2`, 1 groupe) · Fours à ferraille (`crasse_roc_4_0`, 3 groupes, dont 1 au hasard) · Coulée de scories (`crasse_roc_4_1`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_apprenti_braillard_1`, 3 groupes) · Terrain 2 (`chasse_apprenti_braillard_2`, 3 groupes) · Terrain 3 (`chasse_apprenti_braillard_3`, 3 groupes) · Terrain 4 (`chasse_apprenti_braillard_4`, 3 groupes) · Repaire de Grand Gueulard (`chasse_apprenti_braillard_boss`, 1 groupe) · Arène des Gueulards (`crasse_roc_3_1`, 3 groupes, dont 2 au hasard) · Camp des Grognards (`crasse_roc_3_2`, 1 groupe) · Fours à ferraille (`crasse_roc_4_0`, 3 groupes, dont 1 au hasard) · Coulée de scories (`crasse_roc_4_1`, 2 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Intel. |
 |---|---|---|---|---|
@@ -908,7 +908,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Acier +10 %, Givre -10 %
 - **Sorts** : Coup de tête, Caillou d'échauffement, Cri d'encouragement, Hurlement
 - **Butin** : Bandeau de braillard 90 % (×2–4), Cloche de poche 60 % (×1–2) ; **brumes** 12–26
-- **Où le trouver** : Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Camp des Grognards (`crasse_roc_3_2`, apparition spontanée) · Fours à ferraille (`crasse_roc_4_0`, apparition spontanée) · Coulée de scories (`crasse_roc_4_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_apprenti_braillard_1`, apparition spontanée) · Terrain 2 (`chasse_apprenti_braillard_2`, apparition spontanée) · Terrain 3 (`chasse_apprenti_braillard_3`, apparition spontanée) · Terrain 4 (`chasse_apprenti_braillard_4`, apparition spontanée) · Repaire de Grand Gueulard (`chasse_apprenti_braillard_boss`, apparition spontanée) · Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Camp des Grognards (`crasse_roc_3_2`, apparition spontanée) · Fours à ferraille (`crasse_roc_4_0`, apparition spontanée) · Coulée de scories (`crasse_roc_4_1`, apparition spontanée)
 
 | PV | Init. | XP | Force | Intel. |
 |---|---|---|---|---|
@@ -922,7 +922,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Givre -10 %
 - **Sorts** : Ruade, Groin brûlant
 - **Butin** : Soie de goret 60 % (×1–2), Défense de goret 15 % ; **brumes** 1–4
-- **Où le trouver** : Porte des Hurleurs (`crasse_roc_3_0`, 3 groupes, dont 2 au hasard) · Arène des Gueulards (`crasse_roc_3_1`, 1 groupe) · Fours à ferraille (`crasse_roc_4_0`, 3 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_goret_de_braise_1`, 3 groupes) · Terrain 2 (`chasse_goret_de_braise_2`, 3 groupes) · Terrain 3 (`chasse_goret_de_braise_3`, 3 groupes) · Terrain 4 (`chasse_goret_de_braise_4`, 3 groupes) · Repaire de Goret à trois défenses (`chasse_goret_de_braise_boss`, 1 groupe) · Porte des Hurleurs (`crasse_roc_3_0`, 3 groupes, dont 2 au hasard) · Arène des Gueulards (`crasse_roc_3_1`, 1 groupe) · Fours à ferraille (`crasse_roc_4_0`, 3 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Intel. |
 |---|---|---|---|
@@ -936,7 +936,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Givre -5 %
 - **Sorts** : Ruade, Groin brûlant, Coup de tête
 - **Butin** : Soie de goret 90 % (×2–4), Défense de goret 60 % (×1–2) ; **brumes** 5–12
-- **Où le trouver** : Porte des Hurleurs (`crasse_roc_3_0`, apparition spontanée) · Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Fours à ferraille (`crasse_roc_4_0`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_goret_de_braise_1`, apparition spontanée) · Terrain 2 (`chasse_goret_de_braise_2`, apparition spontanée) · Terrain 3 (`chasse_goret_de_braise_3`, apparition spontanée) · Terrain 4 (`chasse_goret_de_braise_4`, apparition spontanée) · Repaire de Goret à trois défenses (`chasse_goret_de_braise_boss`, apparition spontanée) · Porte des Hurleurs (`crasse_roc_3_0`, apparition spontanée) · Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Fours à ferraille (`crasse_roc_4_0`, apparition spontanée)
 
 | PV | Init. | XP | Intel. |
 |---|---|---|---|
@@ -950,7 +950,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +10 %, Flamme +10 %, Acier -5 %
 - **Sorts** : Pinces, Crachat acide
 - **Butin** : Carapace de grouilleur 50 % (×1–2), Glande acide 15 %, Anneau du Pressé 2 %, Bottes du Pressé 2 %, Ceinture du Pressé 2 % ; **brumes** 3–8
-- **Où le trouver** : Entrée des galeries (`crasse_roc_0_0`, 2 groupes, dont 2 au hasard) · La Rataillerie (`crasse_roc_0_1`, 2 groupes) · Le Crassier (`crasse_roc_1_0`, 3 groupes, dont 1 au hasard) · Galerie effondrée (`crasse_roc_1_1`, 1 groupe, dont 1 au hasard) · L'Abîme du Balourd (`crasse_roc_1_3`, 1 groupe, dont 1 après Le Balourd des Abîmes)
+- **Où le trouver** : Terrain 1 (`chasse_grouilleur_1`, 3 groupes) · Terrain 2 (`chasse_grouilleur_2`, 3 groupes) · Terrain 3 (`chasse_grouilleur_3`, 3 groupes) · Terrain 4 (`chasse_grouilleur_4`, 3 groupes) · Repaire de Grouilleur ancestral (`chasse_grouilleur_boss`, 1 groupe) · Entrée des galeries (`crasse_roc_0_0`, 2 groupes, dont 2 au hasard) · La Rataillerie (`crasse_roc_0_1`, 2 groupes) · Le Crassier (`crasse_roc_1_0`, 3 groupes, dont 1 au hasard) · Galerie effondrée (`crasse_roc_1_1`, 1 groupe, dont 1 au hasard) · L'Abîme du Balourd (`crasse_roc_1_3`, 1 groupe, dont 1 après Le Balourd des Abîmes)
 
 | PV | Init. | XP | Force | Intel. |
 |---|---|---|---|---|
@@ -964,7 +964,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +20 %, Flamme +20 %
 - **Sorts** : Pinces, Crachat acide, Jet d'acide ancestral
 - **Butin** : Carapace de grouilleur 90 % (×2–4), Glande acide 50 % (×1–2), Anneau du Pressé 6 %, Bottes du Pressé 6 %, Ceinture du Pressé 6 % ; **brumes** 8–20
-- **Où le trouver** : Entrée des galeries (`crasse_roc_0_0`, apparition spontanée) · La Rataillerie (`crasse_roc_0_1`, apparition spontanée) · Le Crassier (`crasse_roc_1_0`, apparition spontanée) · Galerie effondrée (`crasse_roc_1_1`, apparition spontanée) · L'Abîme du Balourd (`crasse_roc_1_3`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_grouilleur_1`, apparition spontanée) · Terrain 2 (`chasse_grouilleur_2`, apparition spontanée) · Terrain 3 (`chasse_grouilleur_3`, apparition spontanée) · Terrain 4 (`chasse_grouilleur_4`, apparition spontanée) · Repaire de Grouilleur ancestral (`chasse_grouilleur_boss`, apparition spontanée) · Entrée des galeries (`crasse_roc_0_0`, apparition spontanée) · La Rataillerie (`crasse_roc_0_1`, apparition spontanée) · Le Crassier (`crasse_roc_1_0`, apparition spontanée) · Galerie effondrée (`crasse_roc_1_1`, apparition spontanée) · L'Abîme du Balourd (`crasse_roc_1_3`, apparition spontanée)
 
 | PV | Init. | XP |
 |---|---|---|
@@ -978,7 +978,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Impie +10 %, Flamme -10 %
 - **Sorts** : Coup d'os, Ricochet
 - **Butin** : Esquille d'os 60 % (×1–2), Moelle fossile 15 % ; **brumes** 1–4
-- **Où le trouver** : Grille de l'Ossuaire (`crasse_roc_0_-1`, 3 groupes, dont 2 au hasard) · Champ des Croix (`crasse_roc_1_-1`, 3 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_os_errant_1`, 3 groupes) · Terrain 2 (`chasse_os_errant_2`, 3 groupes) · Terrain 3 (`chasse_os_errant_3`, 3 groupes) · Terrain 4 (`chasse_os_errant_4`, 3 groupes) · Repaire de Fémur du Général (`chasse_os_errant_boss`, 1 groupe) · Grille de l'Ossuaire (`crasse_roc_0_-1`, 3 groupes, dont 2 au hasard) · Champ des Croix (`crasse_roc_1_-1`, 3 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Agi. |
 |---|---|---|---|
@@ -992,7 +992,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Impie +15 %, Flamme -5 %
 - **Sorts** : Coup d'os, Ricochet, Corvée
 - **Butin** : Esquille d'os 90 % (×2–4), Moelle fossile 60 % (×1–2) ; **brumes** 5–12
-- **Où le trouver** : Grille de l'Ossuaire (`crasse_roc_0_-1`, apparition spontanée) · Champ des Croix (`crasse_roc_1_-1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_os_errant_1`, apparition spontanée) · Terrain 2 (`chasse_os_errant_2`, apparition spontanée) · Terrain 3 (`chasse_os_errant_3`, apparition spontanée) · Terrain 4 (`chasse_os_errant_4`, apparition spontanée) · Repaire de Fémur du Général (`chasse_os_errant_boss`, apparition spontanée) · Grille de l'Ossuaire (`crasse_roc_0_-1`, apparition spontanée) · Champ des Croix (`crasse_roc_1_-1`, apparition spontanée)
 
 | PV | Init. | XP | Agi. |
 |---|---|---|---|
@@ -1006,7 +1006,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +20 %, Impie +10 %, Flamme -15 %
 - **Sorts** : Larmes glacées, Complainte
 - **Butin** : Larme gelée 55 % (×1–2), Voile de deuil 15 % ; **brumes** 3–8
-- **Où le trouver** : Catacombes de l'Appel (`crasse_roc_0_-2`, 3 groupes, dont 2 au hasard) · Charnier des Gradés (`crasse_roc_0_-3`, 1 groupe) · Champ des Croix (`crasse_roc_1_-1`, 3 groupes, dont 1 au hasard) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, 1 groupe, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_pleureuse_de_l_ossuaire_1`, 3 groupes) · Terrain 2 (`chasse_pleureuse_de_l_ossuaire_2`, 3 groupes) · Terrain 3 (`chasse_pleureuse_de_l_ossuaire_3`, 3 groupes) · Terrain 4 (`chasse_pleureuse_de_l_ossuaire_4`, 3 groupes) · Repaire de Grande Pleureuse (`chasse_pleureuse_de_l_ossuaire_boss`, 1 groupe) · Catacombes de l'Appel (`crasse_roc_0_-2`, 3 groupes, dont 2 au hasard) · Charnier des Gradés (`crasse_roc_0_-3`, 1 groupe) · Champ des Croix (`crasse_roc_1_-1`, 3 groupes, dont 1 au hasard) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, 1 groupe, dont 1 au hasard)
 
 | PV | Init. | XP | Percep. |
 |---|---|---|---|
@@ -1020,7 +1020,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +25 %, Impie +15 %, Flamme -10 %
 - **Sorts** : Larmes glacées, Complainte, Pluie de phalanges
 - **Butin** : Larme gelée 90 % (×2–4), Voile de deuil 60 % (×1–2) ; **brumes** 8–18
-- **Où le trouver** : Catacombes de l'Appel (`crasse_roc_0_-2`, apparition spontanée) · Charnier des Gradés (`crasse_roc_0_-3`, apparition spontanée) · Champ des Croix (`crasse_roc_1_-1`, apparition spontanée) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_pleureuse_de_l_ossuaire_1`, apparition spontanée) · Terrain 2 (`chasse_pleureuse_de_l_ossuaire_2`, apparition spontanée) · Terrain 3 (`chasse_pleureuse_de_l_ossuaire_3`, apparition spontanée) · Terrain 4 (`chasse_pleureuse_de_l_ossuaire_4`, apparition spontanée) · Repaire de Grande Pleureuse (`chasse_pleureuse_de_l_ossuaire_boss`, apparition spontanée) · Catacombes de l'Appel (`crasse_roc_0_-2`, apparition spontanée) · Charnier des Gradés (`crasse_roc_0_-3`, apparition spontanée) · Champ des Croix (`crasse_roc_1_-1`, apparition spontanée) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, apparition spontanée)
 
 | PV | Init. | XP | Percep. |
 |---|---|---|---|
@@ -1034,7 +1034,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête -10 %
 - **Sorts** : Morsure de rat, Grignotage
 - **Butin** : Queue de rat 60 % (×1–2), Dent de rat 30 %, Coiffe du Fouineur 2 %, Amulette du Fouineur 2 %, Cape du Fouineur 2 % ; **brumes** 1–4
-- **Où le trouver** : Entrée des galeries (`crasse_roc_0_0`, 3 groupes, dont 3 au hasard) · La Rataillerie (`crasse_roc_0_1`, 3 groupes, dont 2 au hasard) · Le Crassier (`crasse_roc_1_0`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_rat_des_galeries_1`, 3 groupes) · Terrain 2 (`chasse_rat_des_galeries_2`, 3 groupes) · Terrain 3 (`chasse_rat_des_galeries_3`, 3 groupes) · Terrain 4 (`chasse_rat_des_galeries_4`, 3 groupes) · Repaire de Rat-roi (`chasse_rat_des_galeries_boss`, 1 groupe) · Entrée des galeries (`crasse_roc_0_0`, 3 groupes, dont 3 au hasard) · La Rataillerie (`crasse_roc_0_1`, 3 groupes, dont 2 au hasard) · Le Crassier (`crasse_roc_1_0`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP |
 |---|---|---|
@@ -1048,7 +1048,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête -5 %, Acier +5 %
 - **Sorts** : Morsure de rat, Grignotage, Morsure royale
 - **Butin** : Queue de rat 90 % (×2–4), Dent de rat 70 % (×1–2), Coiffe du Fouineur 6 %, Amulette du Fouineur 6 %, Cape du Fouineur 6 % ; **brumes** 5–15
-- **Où le trouver** : Entrée des galeries (`crasse_roc_0_0`, apparition spontanée) · La Rataillerie (`crasse_roc_0_1`, apparition spontanée) · Le Crassier (`crasse_roc_1_0`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_rat_des_galeries_1`, apparition spontanée) · Terrain 2 (`chasse_rat_des_galeries_2`, apparition spontanée) · Terrain 3 (`chasse_rat_des_galeries_3`, apparition spontanée) · Terrain 4 (`chasse_rat_des_galeries_4`, apparition spontanée) · Repaire de Rat-roi (`chasse_rat_des_galeries_boss`, apparition spontanée) · Entrée des galeries (`crasse_roc_0_0`, apparition spontanée) · La Rataillerie (`crasse_roc_0_1`, apparition spontanée) · Le Crassier (`crasse_roc_1_0`, apparition spontanée)
 
 | PV | Init. | XP |
 |---|---|---|
@@ -1062,7 +1062,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +20 %, Givre +5 %, Acier -10 %, Flamme -5 %
 - **Sorts** : Suçon, Ultrason
 - **Butin** : Aile de vampipistrelle 55 % (×1–2), Guano luisant 12 %, Anneau du Bonhomme de Neige 3 %, Ceinture du Bonhomme de Neige 3 %, Bottes du Bonhomme de Neige 3 % ; **brumes** 4–9
-- **Où le trouver** : Galerie effondrée (`crasse_roc_1_1`, 3 groupes, dont 2 au hasard) · Forges noires (`crasse_roc_1_2`, 1 groupe) · Puits des Vampipistrelles (`crasse_roc_2_0`, 3 groupes, dont 2 au hasard) · Poste avancé de la Milice (`crasse_roc_2_1`, 1 groupe)
+- **Où le trouver** : Terrain 1 (`chasse_vampipistrelle_1`, 3 groupes) · Terrain 2 (`chasse_vampipistrelle_2`, 3 groupes) · Terrain 3 (`chasse_vampipistrelle_3`, 3 groupes) · Terrain 4 (`chasse_vampipistrelle_4`, 3 groupes) · Repaire de Vampipistrelle comtesse (`chasse_vampipistrelle_boss`, 1 groupe) · Galerie effondrée (`crasse_roc_1_1`, 3 groupes, dont 2 au hasard) · Forges noires (`crasse_roc_1_2`, 1 groupe) · Puits des Vampipistrelles (`crasse_roc_2_0`, 3 groupes, dont 2 au hasard) · Poste avancé de la Milice (`crasse_roc_2_1`, 1 groupe)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1076,7 +1076,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +30 %, Givre +15 %, Acier -5 %
 - **Sorts** : Suçon, Ultrason, Nuée de la comtesse
 - **Butin** : Aile de vampipistrelle 88 % (×2–4), Guano luisant 48 %, Anneau du Bonhomme de Neige 13 %, Ceinture du Bonhomme de Neige 13 %, Bottes du Bonhomme de Neige 13 % ; **brumes** 10–22
-- **Où le trouver** : Galerie effondrée (`crasse_roc_1_1`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · Puits des Vampipistrelles (`crasse_roc_2_0`, apparition spontanée) · Poste avancé de la Milice (`crasse_roc_2_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_vampipistrelle_1`, apparition spontanée) · Terrain 2 (`chasse_vampipistrelle_2`, apparition spontanée) · Terrain 3 (`chasse_vampipistrelle_3`, apparition spontanée) · Terrain 4 (`chasse_vampipistrelle_4`, apparition spontanée) · Repaire de Vampipistrelle comtesse (`chasse_vampipistrelle_boss`, apparition spontanée) · Galerie effondrée (`crasse_roc_1_1`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · Puits des Vampipistrelles (`crasse_roc_2_0`, apparition spontanée) · Poste avancé de la Milice (`crasse_roc_2_1`, apparition spontanée)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1090,7 +1090,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +10 %, Tempête -10 %, Flamme +10 %, Givre -5 %
 - **Sorts** : Coup de bâton, Heures sup', Retenue sur salaire
 - **Butin** : Sifflet de contremaître 50 % (×1–2), Registre des heures 12 %, Anneau du Pyromane Repenti 3 %, Ceinture du Pyromane Repenti 3 %, Bottes du Pyromane Repenti 3 %, Coiffe du Pyromane Récidiviste 3 %, Cape du Pyromane Récidiviste 3 %, Amulette du Pyromane Récidiviste 3 %, Sceptre du Pyromane Récidiviste 2 % ; **brumes** 9–22
-- **Où le trouver** : Route des Charrois (`crasse_roc_0_2`, 3 groupes, dont 2 au hasard) · Forges noires (`crasse_roc_1_2`, 4 groupes, dont 2 au hasard) · L'Abîme du Balourd (`crasse_roc_1_3`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_contremaitre_zele_1`, 3 groupes) · Terrain 2 (`chasse_contremaitre_zele_2`, 3 groupes) · Terrain 3 (`chasse_contremaitre_zele_3`, 3 groupes) · Terrain 4 (`chasse_contremaitre_zele_4`, 3 groupes) · Repaire de Contremaître en chef (`chasse_contremaitre_zele_boss`, 1 groupe) · Route des Charrois (`crasse_roc_0_2`, 3 groupes, dont 2 au hasard) · Forges noires (`crasse_roc_1_2`, 4 groupes, dont 2 au hasard) · L'Abîme du Balourd (`crasse_roc_1_3`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Intel. | Agi. |
 |---|---|---|---|---|---|
@@ -1104,7 +1104,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Tempête -5 %, Flamme +20 %
 - **Sorts** : Coup de bâton, Heures sup', Retenue sur salaire, Licenciement
 - **Butin** : Sifflet de contremaître 80 % (×2–4), Registre des heures 48 %, Anneau du Pyromane Repenti 13 %, Ceinture du Pyromane Repenti 13 %, Bottes du Pyromane Repenti 13 %, Coiffe du Pyromane Récidiviste 13 %, Cape du Pyromane Récidiviste 13 %, Amulette du Pyromane Récidiviste 13 %, Sceptre du Pyromane Récidiviste 10 % ; **brumes** 22–55
-- **Où le trouver** : Route des Charrois (`crasse_roc_0_2`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · L'Abîme du Balourd (`crasse_roc_1_3`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_contremaitre_zele_1`, apparition spontanée) · Terrain 2 (`chasse_contremaitre_zele_2`, apparition spontanée) · Terrain 3 (`chasse_contremaitre_zele_3`, apparition spontanée) · Terrain 4 (`chasse_contremaitre_zele_4`, apparition spontanée) · Repaire de Contremaître en chef (`chasse_contremaitre_zele_boss`, apparition spontanée) · Route des Charrois (`crasse_roc_0_2`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · L'Abîme du Balourd (`crasse_roc_1_3`, apparition spontanée)
 
 | PV | Init. | XP | Force | Intel. | Agi. |
 |---|---|---|---|---|---|
@@ -1118,7 +1118,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Flamme +10 %, Givre -10 %, Tempête -10 %
 - **Sorts** : Masse de ferraille, Boulon chauffé à blanc
 - **Butin** : Boulon tordu 50 % (×1–2), Tôle noircie 12 % ; **brumes** 9–20
-- **Où le trouver** : Arène des Gueulards (`crasse_roc_3_1`, 1 groupe) · Camp des Grognards (`crasse_roc_3_2`, 3 groupes, dont 1 au hasard) · Coulée de scories (`crasse_roc_4_1`, 3 groupes, dont 2 au hasard) · Tribune du Chef (`crasse_roc_4_2`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_ferrailleur_orc_1`, 3 groupes) · Terrain 2 (`chasse_ferrailleur_orc_2`, 3 groupes) · Terrain 3 (`chasse_ferrailleur_orc_3`, 3 groupes) · Terrain 4 (`chasse_ferrailleur_orc_4`, 3 groupes) · Repaire de Ferrailleur blindé (`chasse_ferrailleur_orc_boss`, 1 groupe) · Arène des Gueulards (`crasse_roc_3_1`, 1 groupe) · Camp des Grognards (`crasse_roc_3_2`, 3 groupes, dont 1 au hasard) · Coulée de scories (`crasse_roc_4_1`, 3 groupes, dont 2 au hasard) · Tribune du Chef (`crasse_roc_4_2`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Intel. |
 |---|---|---|---|---|
@@ -1132,7 +1132,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +30 %, Flamme +15 %, Tempête -10 %
 - **Sorts** : Masse de ferraille, Boulon chauffé à blanc, Cri d'encouragement
 - **Butin** : Boulon tordu 90 % (×2–4), Tôle noircie 50 % (×1–2) ; **brumes** 20–40
-- **Où le trouver** : Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Camp des Grognards (`crasse_roc_3_2`, apparition spontanée) · Coulée de scories (`crasse_roc_4_1`, apparition spontanée) · Tribune du Chef (`crasse_roc_4_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ferrailleur_orc_1`, apparition spontanée) · Terrain 2 (`chasse_ferrailleur_orc_2`, apparition spontanée) · Terrain 3 (`chasse_ferrailleur_orc_3`, apparition spontanée) · Terrain 4 (`chasse_ferrailleur_orc_4`, apparition spontanée) · Repaire de Ferrailleur blindé (`chasse_ferrailleur_orc_boss`, apparition spontanée) · Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Camp des Grognards (`crasse_roc_3_2`, apparition spontanée) · Coulée de scories (`crasse_roc_4_1`, apparition spontanée) · Tribune du Chef (`crasse_roc_4_2`, apparition spontanée)
 
 | PV | Init. | XP | Force | Intel. |
 |---|---|---|---|---|
@@ -1195,7 +1195,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Flamme +5 %, Givre -10 %, Sacré +5 %
 - **Sorts** : Coup d'épée réglementaire, Bouclier levé
 - **Butin** : Maillon de cotte 50 % (×1–3), Écusson de milice 12 %, Cape du Forgeron Hargneux 3 %, Ceinture du Forgeron Hargneux 3 %, Bottes du Forgeron Hargneux 3 % ; **brumes** 7–16
-- **Où le trouver** : Forges noires (`crasse_roc_1_2`, 1 groupe, dont 1 au hasard) · Poste avancé de la Milice (`crasse_roc_2_1`, 4 groupes, dont 2 au hasard) · Carrière aux Échos (`crasse_roc_2_2`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_milicien_de_hautepierre_1`, 3 groupes) · Terrain 2 (`chasse_milicien_de_hautepierre_2`, 3 groupes) · Terrain 3 (`chasse_milicien_de_hautepierre_3`, 3 groupes) · Terrain 4 (`chasse_milicien_de_hautepierre_4`, 3 groupes) · Repaire de Sergent de la milice (`chasse_milicien_de_hautepierre_boss`, 1 groupe) · Forges noires (`crasse_roc_1_2`, 1 groupe, dont 1 au hasard) · Poste avancé de la Milice (`crasse_roc_2_1`, 4 groupes, dont 2 au hasard) · Carrière aux Échos (`crasse_roc_2_2`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -1209,7 +1209,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +30 %, Flamme +15 %, Tempête +10 %, Givre -5 %, Sacré +15 %
 - **Sorts** : Coup d'épée réglementaire, Bouclier levé, Rappel à l'ordre
 - **Butin** : Maillon de cotte 80 % (×2–5), Écusson de milice 48 %, Cape du Forgeron Hargneux 13 %, Ceinture du Forgeron Hargneux 13 %, Bottes du Forgeron Hargneux 13 % ; **brumes** 18–40
-- **Où le trouver** : Forges noires (`crasse_roc_1_2`, apparition spontanée) · Poste avancé de la Milice (`crasse_roc_2_1`, apparition spontanée) · Carrière aux Échos (`crasse_roc_2_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_milicien_de_hautepierre_1`, apparition spontanée) · Terrain 2 (`chasse_milicien_de_hautepierre_2`, apparition spontanée) · Terrain 3 (`chasse_milicien_de_hautepierre_3`, apparition spontanée) · Terrain 4 (`chasse_milicien_de_hautepierre_4`, apparition spontanée) · Repaire de Sergent de la milice (`chasse_milicien_de_hautepierre_boss`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · Poste avancé de la Milice (`crasse_roc_2_1`, apparition spontanée) · Carrière aux Échos (`crasse_roc_2_2`, apparition spontanée)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -1223,7 +1223,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +15 %, Impie +10 %, Flamme -10 %, Tempête -5 %
 - **Sorts** : Lance rouillée, Javelot de service, Garde-à-vous
 - **Butin** : Plaque rouillée 50 % (×1–2), Médaille de service 12 % ; **brumes** 9–20
-- **Où le trouver** : Catacombes de l'Appel (`crasse_roc_0_-2`, 1 groupe) · Charnier des Gradés (`crasse_roc_0_-3`, 3 groupes, dont 1 au hasard) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, 3 groupes, dont 2 au hasard) · Crypte du Colonel (`crasse_roc_1_-3`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_veteran_de_la_premiere_ombre_1`, 3 groupes) · Terrain 2 (`chasse_veteran_de_la_premiere_ombre_2`, 3 groupes) · Terrain 3 (`chasse_veteran_de_la_premiere_ombre_3`, 3 groupes) · Terrain 4 (`chasse_veteran_de_la_premiere_ombre_4`, 3 groupes) · Repaire de Adjudant Rotule (`chasse_veteran_de_la_premiere_ombre_boss`, 1 groupe) · Catacombes de l'Appel (`crasse_roc_0_-2`, 1 groupe) · Charnier des Gradés (`crasse_roc_0_-3`, 3 groupes, dont 1 au hasard) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, 3 groupes, dont 2 au hasard) · Crypte du Colonel (`crasse_roc_1_-3`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -1237,7 +1237,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Impie +15 %, Flamme -5 %
 - **Sorts** : Lance rouillée, Javelot de service, Appel, Corvée
 - **Butin** : Plaque rouillée 90 % (×2–4), Médaille de service 50 % (×1–2) ; **brumes** 20–40
-- **Où le trouver** : Catacombes de l'Appel (`crasse_roc_0_-2`, apparition spontanée) · Charnier des Gradés (`crasse_roc_0_-3`, apparition spontanée) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, apparition spontanée) · Crypte du Colonel (`crasse_roc_1_-3`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_veteran_de_la_premiere_ombre_1`, apparition spontanée) · Terrain 2 (`chasse_veteran_de_la_premiere_ombre_2`, apparition spontanée) · Terrain 3 (`chasse_veteran_de_la_premiere_ombre_3`, apparition spontanée) · Terrain 4 (`chasse_veteran_de_la_premiere_ombre_4`, apparition spontanée) · Repaire de Adjudant Rotule (`chasse_veteran_de_la_premiere_ombre_boss`, apparition spontanée) · Catacombes de l'Appel (`crasse_roc_0_-2`, apparition spontanée) · Charnier des Gradés (`crasse_roc_0_-3`, apparition spontanée) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, apparition spontanée) · Crypte du Colonel (`crasse_roc_1_-3`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -1267,7 +1267,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +25 %, Givre +15 %, Flamme -25 %
 - **Sorts** : Coup de branche, Racines
 - **Butin** : Écorce vivante 60 % (×1–3), Sève ancienne 10 % ; **brumes** 5–12
-- **Où le trouver** : Cœur de la Toile (`sylvebrume_0_2`, 1 groupe, dont 1 après La Mère-Toile) · Futaie ancienne (`sylvebrume_1_0`, 3 groupes, dont 2 au hasard) · Coupe rase (`sylvebrume_1_1`, 1 groupe, dont 1 au hasard) · Bosquet des Cerfs (`sylvebrume_2_0`, 2 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_arbre_vivant_1`, 3 groupes) · Terrain 2 (`chasse_arbre_vivant_2`, 3 groupes) · Terrain 3 (`chasse_arbre_vivant_3`, 3 groupes) · Terrain 4 (`chasse_arbre_vivant_4`, 3 groupes) · Repaire de Arbre millénaire (`chasse_arbre_vivant_boss`, 1 groupe) · Cœur de la Toile (`sylvebrume_0_2`, 1 groupe, dont 1 après La Mère-Toile) · Futaie ancienne (`sylvebrume_1_0`, 3 groupes, dont 2 au hasard) · Coupe rase (`sylvebrume_1_1`, 1 groupe, dont 1 au hasard) · Bosquet des Cerfs (`sylvebrume_2_0`, 2 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1281,7 +1281,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +35 %, Givre +25 %, Flamme -20 %
 - **Sorts** : Coup de branche, Racines, Ronces millénaires, Cercle de sève
 - **Butin** : Écorce vivante 90 % (×2–5), Sève ancienne 40 % (×1–2) ; **brumes** 15–35
-- **Où le trouver** : Cœur de la Toile (`sylvebrume_0_2`, apparition spontanée) · Futaie ancienne (`sylvebrume_1_0`, apparition spontanée) · Coupe rase (`sylvebrume_1_1`, apparition spontanée) · Bosquet des Cerfs (`sylvebrume_2_0`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_arbre_vivant_1`, apparition spontanée) · Terrain 2 (`chasse_arbre_vivant_2`, apparition spontanée) · Terrain 3 (`chasse_arbre_vivant_3`, apparition spontanée) · Terrain 4 (`chasse_arbre_vivant_4`, apparition spontanée) · Repaire de Arbre millénaire (`chasse_arbre_vivant_boss`, apparition spontanée) · Cœur de la Toile (`sylvebrume_0_2`, apparition spontanée) · Futaie ancienne (`sylvebrume_1_0`, apparition spontanée) · Coupe rase (`sylvebrume_1_1`, apparition spontanée) · Bosquet des Cerfs (`sylvebrume_2_0`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1295,7 +1295,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +20 %, Flamme -10 %
 - **Sorts** : Coup de ramure, Éclat sylvestre
 - **Butin** : Poil scintillant 50 % (×1–2), Bois de cerf enchanté 20 %, Coiffe du Courant d'Air 3 %, Cape du Courant d'Air 3 %, Amulette du Courant d'Air 3 % ; **brumes** 4–10
-- **Où le trouver** : Futaie ancienne (`sylvebrume_1_0`, 3 groupes, dont 2 au hasard) · Bosquet des Cerfs (`sylvebrume_2_0`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_cerf_enchante_1`, 3 groupes) · Terrain 2 (`chasse_cerf_enchante_2`, 3 groupes) · Terrain 3 (`chasse_cerf_enchante_3`, 3 groupes) · Terrain 4 (`chasse_cerf_enchante_4`, 3 groupes) · Repaire de Grand cerf de la Lisière (`chasse_cerf_enchante_boss`, 1 groupe) · Futaie ancienne (`sylvebrume_1_0`, 3 groupes, dont 2 au hasard) · Bosquet des Cerfs (`sylvebrume_2_0`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -1309,7 +1309,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +30 %, Flamme -5 %, Acier +10 %
 - **Sorts** : Coup de ramure, Éclat sylvestre, Charge du grand cerf
 - **Butin** : Poil scintillant 90 % (×2–4), Bois de cerf enchanté 60 % (×1–2), Coiffe du Courant d'Air 8 %, Cape du Courant d'Air 8 %, Amulette du Courant d'Air 8 % ; **brumes** 12–30
-- **Où le trouver** : Futaie ancienne (`sylvebrume_1_0`, apparition spontanée) · Bosquet des Cerfs (`sylvebrume_2_0`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_cerf_enchante_1`, apparition spontanée) · Terrain 2 (`chasse_cerf_enchante_2`, apparition spontanée) · Terrain 3 (`chasse_cerf_enchante_3`, apparition spontanée) · Terrain 4 (`chasse_cerf_enchante_4`, apparition spontanée) · Repaire de Grand cerf de la Lisière (`chasse_cerf_enchante_boss`, apparition spontanée) · Futaie ancienne (`sylvebrume_1_0`, apparition spontanée) · Bosquet des Cerfs (`sylvebrume_2_0`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -1323,7 +1323,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +15 %, Flamme -10 %
 - **Sorts** : Bave froide, Suçon
 - **Butin** : Bave de limace 60 % (×1–2), Mucus épais 15 % ; **brumes** 1–4
-- **Où le trouver** : Rond des Rumeurs (`sylvebrume_3_0`, 3 groupes, dont 2 au hasard) · Souche-Relais (`sylvebrume_3_1`, 2 groupes, dont 1 au hasard) · Sous-bois des Spores (`sylvebrume_4_0`, 3 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_limace_gourmande_1`, 3 groupes) · Terrain 2 (`chasse_limace_gourmande_2`, 3 groupes) · Terrain 3 (`chasse_limace_gourmande_3`, 3 groupes) · Terrain 4 (`chasse_limace_gourmande_4`, 3 groupes) · Repaire de Limace reine (`chasse_limace_gourmande_boss`, 1 groupe) · Rond des Rumeurs (`sylvebrume_3_0`, 3 groupes, dont 2 au hasard) · Souche-Relais (`sylvebrume_3_1`, 2 groupes, dont 1 au hasard) · Sous-bois des Spores (`sylvebrume_4_0`, 3 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Percep. |
 |---|---|---|---|
@@ -1337,7 +1337,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +20 %, Flamme -5 %
 - **Sorts** : Bave froide, Suçon, Bavardage
 - **Butin** : Bave de limace 90 % (×2–4), Mucus épais 60 % (×1–2) ; **brumes** 5–12
-- **Où le trouver** : Rond des Rumeurs (`sylvebrume_3_0`, apparition spontanée) · Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Sous-bois des Spores (`sylvebrume_4_0`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_limace_gourmande_1`, apparition spontanée) · Terrain 2 (`chasse_limace_gourmande_2`, apparition spontanée) · Terrain 3 (`chasse_limace_gourmande_3`, apparition spontanée) · Terrain 4 (`chasse_limace_gourmande_4`, apparition spontanée) · Repaire de Limace reine (`chasse_limace_gourmande_boss`, apparition spontanée) · Rond des Rumeurs (`sylvebrume_3_0`, apparition spontanée) · Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Sous-bois des Spores (`sylvebrume_4_0`, apparition spontanée)
 
 | PV | Init. | XP | Percep. |
 |---|---|---|---|
@@ -1351,7 +1351,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +15 %, Tempête +10 %, Flamme -20 %
 - **Sorts** : Spores, Bouderie
 - **Butin** : Chapeau de morille 60 % (×1–2), Spores grincheuses 12 %, Coiffe du Mauvais Œil 2 %, Cape du Mauvais Œil 2 %, Amulette du Mauvais Œil 2 % ; **brumes** 3–5
-- **Où le trouver** : Clairière de la Lisière (`sylvebrume_0_0`, 3 groupes, dont 2 au hasard) · Sous-bois moussu (`sylvebrume_0_1`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_morille_grincheuse_1`, 3 groupes) · Terrain 2 (`chasse_morille_grincheuse_2`, 3 groupes) · Terrain 3 (`chasse_morille_grincheuse_3`, 3 groupes) · Terrain 4 (`chasse_morille_grincheuse_4`, 3 groupes) · Repaire de Vieille Morille rancunière (`chasse_morille_grincheuse_boss`, 1 groupe) · Clairière de la Lisière (`sylvebrume_0_0`, 3 groupes, dont 2 au hasard) · Sous-bois moussu (`sylvebrume_0_1`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP |
 |---|---|---|
@@ -1365,7 +1365,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +25 %, Tempête +20 %, Acier +10 %, Flamme -15 %
 - **Sorts** : Spores, Bouderie, Nuage de rancune
 - **Butin** : Chapeau de morille 90 % (×2–4), Spores grincheuses 48 %, Coiffe du Mauvais Œil 12 %, Cape du Mauvais Œil 12 %, Amulette du Mauvais Œil 12 % ; **brumes** 8–12
-- **Où le trouver** : Clairière de la Lisière (`sylvebrume_0_0`, apparition spontanée) · Sous-bois moussu (`sylvebrume_0_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_morille_grincheuse_1`, apparition spontanée) · Terrain 2 (`chasse_morille_grincheuse_2`, apparition spontanée) · Terrain 3 (`chasse_morille_grincheuse_3`, apparition spontanée) · Terrain 4 (`chasse_morille_grincheuse_4`, apparition spontanée) · Repaire de Vieille Morille rancunière (`chasse_morille_grincheuse_boss`, apparition spontanée) · Clairière de la Lisière (`sylvebrume_0_0`, apparition spontanée) · Sous-bois moussu (`sylvebrume_0_1`, apparition spontanée)
 
 | PV | Init. | XP | Percep. |
 |---|---|---|---|
@@ -1379,7 +1379,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +15 %, Acier +5 %, Flamme -15 %
 - **Sorts** : Nuage de spores, Bavardage
 - **Butin** : Spores bavardes 55 % (×1–2), Chapeau de vesse 15 % ; **brumes** 3–8
-- **Où le trouver** : Souche-Relais (`sylvebrume_3_1`, 3 groupes, dont 2 au hasard) · Cave à champignons (`sylvebrume_3_2`, 1 groupe) · Sous-bois des Spores (`sylvebrume_4_0`, 3 groupes, dont 1 au hasard) · Humus profond (`sylvebrume_4_1`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_vesse_de_loup_bavarde_1`, 3 groupes) · Terrain 2 (`chasse_vesse_de_loup_bavarde_2`, 3 groupes) · Terrain 3 (`chasse_vesse_de_loup_bavarde_3`, 3 groupes) · Terrain 4 (`chasse_vesse_de_loup_bavarde_4`, 3 groupes) · Repaire de Pied-de-Mouton ancestral (`chasse_vesse_de_loup_bavarde_boss`, 1 groupe) · Souche-Relais (`sylvebrume_3_1`, 3 groupes, dont 2 au hasard) · Cave à champignons (`sylvebrume_3_2`, 1 groupe) · Sous-bois des Spores (`sylvebrume_4_0`, 3 groupes, dont 1 au hasard) · Humus profond (`sylvebrume_4_1`, 2 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Intel. | Percep. |
 |---|---|---|---|---|
@@ -1393,7 +1393,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +20 %, Acier +10 %, Flamme -10 %
 - **Sorts** : Nuage de spores, Bavardage, Ragot
 - **Butin** : Spores bavardes 90 % (×2–4), Chapeau de vesse 60 % (×1–2) ; **brumes** 12–26
-- **Où le trouver** : Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Cave à champignons (`sylvebrume_3_2`, apparition spontanée) · Sous-bois des Spores (`sylvebrume_4_0`, apparition spontanée) · Humus profond (`sylvebrume_4_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_vesse_de_loup_bavarde_1`, apparition spontanée) · Terrain 2 (`chasse_vesse_de_loup_bavarde_2`, apparition spontanée) · Terrain 3 (`chasse_vesse_de_loup_bavarde_3`, apparition spontanée) · Terrain 4 (`chasse_vesse_de_loup_bavarde_4`, apparition spontanée) · Repaire de Pied-de-Mouton ancestral (`chasse_vesse_de_loup_bavarde_boss`, apparition spontanée) · Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Cave à champignons (`sylvebrume_3_2`, apparition spontanée) · Sous-bois des Spores (`sylvebrume_4_0`, apparition spontanée) · Humus profond (`sylvebrume_4_1`, apparition spontanée)
 
 | PV | Init. | XP | Intel. | Percep. |
 |---|---|---|---|---|
@@ -1407,7 +1407,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +10 %, Givre +10 %, Acier -10 %, Tempête -10 %
 - **Sorts** : Jet de flamme, Jet de givre
 - **Butin** : Fragment indécis 55 % (×1–2), Larme de source 15 % ; **brumes** 3–8
-- **Où le trouver** : Brasier source (`sylvebrume_0_-2`, 3 groupes, dont 2 au hasard) · Glacier source (`sylvebrume_0_-3`, 1 groupe) · Forge source (`sylvebrume_1_-1`, 3 groupes, dont 1 au hasard) · Orage source (`sylvebrume_1_-2`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_elementaire_mal_eclos_1`, 3 groupes) · Terrain 2 (`chasse_elementaire_mal_eclos_2`, 3 groupes) · Terrain 3 (`chasse_elementaire_mal_eclos_3`, 3 groupes) · Terrain 4 (`chasse_elementaire_mal_eclos_4`, 3 groupes) · Repaire de Grand Mal-Éclos (`chasse_elementaire_mal_eclos_boss`, 1 groupe) · Brasier source (`sylvebrume_0_-2`, 3 groupes, dont 2 au hasard) · Glacier source (`sylvebrume_0_-3`, 1 groupe) · Forge source (`sylvebrume_1_-1`, 3 groupes, dont 1 au hasard) · Orage source (`sylvebrume_1_-2`, 2 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Intel. | Percep. |
 |---|---|---|---|---|
@@ -1421,7 +1421,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Givre +15 %, Acier +5 %, Tempête +5 %
 - **Sorts** : Jet de flamme, Jet de givre, Crise d'identité
 - **Butin** : Fragment indécis 90 % (×2–4), Larme de source 60 % (×1–2) ; **brumes** 12–26
-- **Où le trouver** : Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Glacier source (`sylvebrume_0_-3`, apparition spontanée) · Forge source (`sylvebrume_1_-1`, apparition spontanée) · Orage source (`sylvebrume_1_-2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_elementaire_mal_eclos_1`, apparition spontanée) · Terrain 2 (`chasse_elementaire_mal_eclos_2`, apparition spontanée) · Terrain 3 (`chasse_elementaire_mal_eclos_3`, apparition spontanée) · Terrain 4 (`chasse_elementaire_mal_eclos_4`, apparition spontanée) · Repaire de Grand Mal-Éclos (`chasse_elementaire_mal_eclos_boss`, apparition spontanée) · Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Glacier source (`sylvebrume_0_-3`, apparition spontanée) · Forge source (`sylvebrume_1_-1`, apparition spontanée) · Orage source (`sylvebrume_1_-2`, apparition spontanée)
 
 | PV | Init. | XP | Intel. | Percep. |
 |---|---|---|---|---|
@@ -1435,7 +1435,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Tempête +15 %, Givre -15 %
 - **Sorts** : Crépitement, Saut
 - **Butin** : Étincelle captive 60 % (×1–2), Braise vive 15 % ; **brumes** 1–4
-- **Où le trouver** : Bassin des Éclosions (`sylvebrume_0_-1`, 3 groupes, dont 2 au hasard) · Brasier source (`sylvebrume_0_-2`, 2 groupes, dont 1 au hasard) · Forge source (`sylvebrume_1_-1`, 3 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_etincelle_folle_1`, 3 groupes) · Terrain 2 (`chasse_etincelle_folle_2`, 3 groupes) · Terrain 3 (`chasse_etincelle_folle_3`, 3 groupes) · Terrain 4 (`chasse_etincelle_folle_4`, 3 groupes) · Repaire de Grande Étincelle (`chasse_etincelle_folle_boss`, 1 groupe) · Bassin des Éclosions (`sylvebrume_0_-1`, 3 groupes, dont 2 au hasard) · Brasier source (`sylvebrume_0_-2`, 2 groupes, dont 1 au hasard) · Forge source (`sylvebrume_1_-1`, 3 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Intel. | Agi. |
 |---|---|---|---|---|
@@ -1449,7 +1449,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Tempête +20 %, Givre -10 %
 - **Sorts** : Crépitement, Saut, Jet de flamme
 - **Butin** : Étincelle captive 90 % (×2–4), Braise vive 60 % (×1–2) ; **brumes** 5–12
-- **Où le trouver** : Bassin des Éclosions (`sylvebrume_0_-1`, apparition spontanée) · Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Forge source (`sylvebrume_1_-1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_etincelle_folle_1`, apparition spontanée) · Terrain 2 (`chasse_etincelle_folle_2`, apparition spontanée) · Terrain 3 (`chasse_etincelle_folle_3`, apparition spontanée) · Terrain 4 (`chasse_etincelle_folle_4`, apparition spontanée) · Repaire de Grande Étincelle (`chasse_etincelle_folle_boss`, apparition spontanée) · Bassin des Éclosions (`sylvebrume_0_-1`, apparition spontanée) · Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Forge source (`sylvebrume_1_-1`, apparition spontanée)
 
 | PV | Init. | XP | Intel. | Agi. |
 |---|---|---|---|---|
@@ -1463,7 +1463,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +10 %, Givre +5 %, Tempête -10 %
 - **Sorts** : Coup de cognée, Attention, ça tombe !
 - **Butin** : Copeaux de bois 55 % (×1–3), Bon de coupe 12 %, Anneau de l'Enfant de Chœur 3 %, Ceinture de l'Enfant de Chœur 3 %, Bottes de l'Enfant de Chœur 3 %, Coiffe du Bedeau Zélé 3 %, Cape du Bedeau Zélé 3 %, Amulette du Bedeau Zélé 3 %, Masse du Bedeau Zélé 2 % ; **brumes** 8–19
-- **Où le trouver** : Coupe rase (`sylvebrume_1_1`, 3 groupes, dont 2 au hasard) · Toiles grises (`sylvebrume_1_2`, 1 groupe) · Scierie de Brumerive (`sylvebrume_2_1`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_bucheron_de_brumerive_1`, 3 groupes) · Terrain 2 (`chasse_bucheron_de_brumerive_2`, 3 groupes) · Terrain 3 (`chasse_bucheron_de_brumerive_3`, 3 groupes) · Terrain 4 (`chasse_bucheron_de_brumerive_4`, 3 groupes) · Repaire de Abatteur en chef (`chasse_bucheron_de_brumerive_boss`, 1 groupe) · Coupe rase (`sylvebrume_1_1`, 3 groupes, dont 2 au hasard) · Toiles grises (`sylvebrume_1_2`, 1 groupe) · Scierie de Brumerive (`sylvebrume_2_1`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -1477,7 +1477,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Givre +15 %, Flamme +10 %, Tempête -5 %
 - **Sorts** : Coup de cognée, Attention, ça tombe !, Souche piégée
 - **Butin** : Copeaux de bois 88 % (×2–5), Bon de coupe 48 %, Anneau de l'Enfant de Chœur 13 %, Ceinture de l'Enfant de Chœur 13 %, Bottes de l'Enfant de Chœur 13 %, Coiffe du Bedeau Zélé 13 %, Cape du Bedeau Zélé 13 %, Amulette du Bedeau Zélé 13 %, Masse du Bedeau Zélé 10 % ; **brumes** 20–48
-- **Où le trouver** : Coupe rase (`sylvebrume_1_1`, apparition spontanée) · Toiles grises (`sylvebrume_1_2`, apparition spontanée) · Scierie de Brumerive (`sylvebrume_2_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_bucheron_de_brumerive_1`, apparition spontanée) · Terrain 2 (`chasse_bucheron_de_brumerive_2`, apparition spontanée) · Terrain 3 (`chasse_bucheron_de_brumerive_3`, apparition spontanée) · Terrain 4 (`chasse_bucheron_de_brumerive_4`, apparition spontanée) · Repaire de Abatteur en chef (`chasse_bucheron_de_brumerive_boss`, apparition spontanée) · Coupe rase (`sylvebrume_1_1`, apparition spontanée) · Toiles grises (`sylvebrume_1_2`, apparition spontanée) · Scierie de Brumerive (`sylvebrume_2_1`, apparition spontanée)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -1491,7 +1491,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +25 %, Givre +15 %, Flamme -15 %
 - **Sorts** : Coup de source, Jaillissement
 - **Butin** : Galet de source 50 % (×1–2), Noyau de gardien 12 % ; **brumes** 9–20
-- **Où le trouver** : Brasier source (`sylvebrume_0_-2`, 1 groupe) · Glacier source (`sylvebrume_0_-3`, 3 groupes, dont 1 au hasard) · Orage source (`sylvebrume_1_-2`, 3 groupes, dont 2 au hasard) · Puits des Origines (`sylvebrume_1_-3`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_gardien_de_source_1`, 3 groupes) · Terrain 2 (`chasse_gardien_de_source_2`, 3 groupes) · Terrain 3 (`chasse_gardien_de_source_3`, 3 groupes) · Terrain 4 (`chasse_gardien_de_source_4`, 3 groupes) · Repaire de Gardien du Puits (`chasse_gardien_de_source_boss`, 1 groupe) · Brasier source (`sylvebrume_0_-2`, 1 groupe) · Glacier source (`sylvebrume_0_-3`, 3 groupes, dont 1 au hasard) · Orage source (`sylvebrume_1_-2`, 3 groupes, dont 2 au hasard) · Puits des Origines (`sylvebrume_1_-3`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1505,7 +1505,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +30 %, Givre +20 %, Flamme -10 %
 - **Sorts** : Coup de source, Jaillissement, Crise d'identité
 - **Butin** : Galet de source 90 % (×2–4), Noyau de gardien 50 % (×1–2) ; **brumes** 20–40
-- **Où le trouver** : Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Glacier source (`sylvebrume_0_-3`, apparition spontanée) · Orage source (`sylvebrume_1_-2`, apparition spontanée) · Puits des Origines (`sylvebrume_1_-3`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_gardien_de_source_1`, apparition spontanée) · Terrain 2 (`chasse_gardien_de_source_2`, apparition spontanée) · Terrain 3 (`chasse_gardien_de_source_3`, apparition spontanée) · Terrain 4 (`chasse_gardien_de_source_4`, apparition spontanée) · Repaire de Gardien du Puits (`chasse_gardien_de_source_boss`, apparition spontanée) · Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Glacier source (`sylvebrume_0_-3`, apparition spontanée) · Orage source (`sylvebrume_1_-2`, apparition spontanée) · Puits des Origines (`sylvebrume_1_-3`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1568,7 +1568,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Givre +10 %, Flamme -15 %
 - **Sorts** : Filaments, Étreinte racinaire
 - **Butin** : Filament blanc 50 % (×1–2), Motte d'humus 12 % ; **brumes** 9–20
-- **Où le trouver** : Souche-Relais (`sylvebrume_3_1`, 1 groupe) · Cave à champignons (`sylvebrume_3_2`, 3 groupes, dont 1 au hasard) · Humus profond (`sylvebrume_4_1`, 3 groupes, dont 2 au hasard) · Cœur du Réseau (`sylvebrume_4_2`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_mycelium_errant_1`, 3 groupes) · Terrain 2 (`chasse_mycelium_errant_2`, 3 groupes) · Terrain 3 (`chasse_mycelium_errant_3`, 3 groupes) · Terrain 4 (`chasse_mycelium_errant_4`, 3 groupes) · Repaire de Grand Réseau errant (`chasse_mycelium_errant_boss`, 1 groupe) · Souche-Relais (`sylvebrume_3_1`, 1 groupe) · Cave à champignons (`sylvebrume_3_2`, 3 groupes, dont 1 au hasard) · Humus profond (`sylvebrume_4_1`, 3 groupes, dont 2 au hasard) · Cœur du Réseau (`sylvebrume_4_2`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1582,7 +1582,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +25 %, Givre +15 %, Flamme -10 %
 - **Sorts** : Filaments, Étreinte racinaire, Bavardage
 - **Butin** : Filament blanc 90 % (×2–4), Motte d'humus 50 % (×1–2) ; **brumes** 20–40
-- **Où le trouver** : Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Cave à champignons (`sylvebrume_3_2`, apparition spontanée) · Humus profond (`sylvebrume_4_1`, apparition spontanée) · Cœur du Réseau (`sylvebrume_4_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_mycelium_errant_1`, apparition spontanée) · Terrain 2 (`chasse_mycelium_errant_2`, apparition spontanée) · Terrain 3 (`chasse_mycelium_errant_3`, apparition spontanée) · Terrain 4 (`chasse_mycelium_errant_4`, apparition spontanée) · Repaire de Grand Réseau errant (`chasse_mycelium_errant_boss`, apparition spontanée) · Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Cave à champignons (`sylvebrume_3_2`, apparition spontanée) · Humus profond (`sylvebrume_4_1`, apparition spontanée) · Cœur du Réseau (`sylvebrume_4_2`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1596,7 +1596,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +20 %, Impie +10 %, Flamme -15 %
 - **Sorts** : Morsure glacée, Toile collante
 - **Butin** : Fil de brume 55 % (×1–3), Crochet d'araignée 12 %, Coiffe du Bonhomme de Neige 3 %, Cape du Bonhomme de Neige 3 %, Amulette du Bonhomme de Neige 3 %, Coiffe du Yéti Frileux 3 %, Cape du Yéti Frileux 3 %, Amulette du Yéti Frileux 3 %, Bâton du Yéti Frileux 2 % ; **brumes** 9–21
-- **Où le trouver** : Cœur de la Toile (`sylvebrume_0_2`, 3 groupes, dont 2 au hasard) · Toiles grises (`sylvebrume_1_2`, 4 groupes, dont 2 au hasard) · Orée du Sud (`sylvebrume_2_2`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_tisseuse_de_brume_1`, 3 groupes) · Terrain 2 (`chasse_tisseuse_de_brume_2`, 3 groupes) · Terrain 3 (`chasse_tisseuse_de_brume_3`, 3 groupes) · Terrain 4 (`chasse_tisseuse_de_brume_4`, 3 groupes) · Repaire de Grande Tisseuse (`chasse_tisseuse_de_brume_boss`, 1 groupe) · Cœur de la Toile (`sylvebrume_0_2`, 3 groupes, dont 2 au hasard) · Toiles grises (`sylvebrume_1_2`, 4 groupes, dont 2 au hasard) · Orée du Sud (`sylvebrume_2_2`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1610,7 +1610,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Givre +30 %, Impie +20 %, Acier +10 %, Flamme -10 %
 - **Sorts** : Morsure glacée, Toile collante, Cocon
 - **Butin** : Fil de brume 88 % (×2–5), Crochet d'araignée 48 %, Coiffe du Bonhomme de Neige 13 %, Cape du Bonhomme de Neige 13 %, Amulette du Bonhomme de Neige 13 %, Coiffe du Yéti Frileux 13 %, Cape du Yéti Frileux 13 %, Amulette du Yéti Frileux 13 %, Bâton du Yéti Frileux 10 % ; **brumes** 22–52
-- **Où le trouver** : Cœur de la Toile (`sylvebrume_0_2`, apparition spontanée) · Toiles grises (`sylvebrume_1_2`, apparition spontanée) · Orée du Sud (`sylvebrume_2_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_tisseuse_de_brume_1`, apparition spontanée) · Terrain 2 (`chasse_tisseuse_de_brume_2`, apparition spontanée) · Terrain 3 (`chasse_tisseuse_de_brume_3`, apparition spontanée) · Terrain 4 (`chasse_tisseuse_de_brume_4`, apparition spontanée) · Repaire de Grande Tisseuse (`chasse_tisseuse_de_brume_boss`, apparition spontanée) · Cœur de la Toile (`sylvebrume_0_2`, apparition spontanée) · Toiles grises (`sylvebrume_1_2`, apparition spontanée) · Orée du Sud (`sylvebrume_2_2`, apparition spontanée)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1640,7 +1640,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +25 %, Flamme +5 %, Acier -10 %
 - **Sorts** : Coup de bec, Piqué
 - **Butin** : Plume de corbac 55 % (×1–3), Message intercepté 12 %, Anneau du Coup de Vent 3 %, Ceinture du Coup de Vent 3 %, Bottes du Coup de Vent 3 % ; **brumes** 15–34
-- **Où le trouver** : Bois-Corbeau (`hautepierre_1_0`, 4 groupes, dont 2 au hasard) · Vigie aux Corbacs (`hautepierre_1_1`, 3 groupes, dont 2 au hasard) · Colline Pelée (`hautepierre_3_0`, 2 groupes, dont 1 au hasard) · Ruines de la Vieille Garde (`hautepierre_3_1`, 1 groupe, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_corbac_espion_1`, 3 groupes) · Terrain 2 (`chasse_corbac_espion_2`, 3 groupes) · Terrain 3 (`chasse_corbac_espion_3`, 3 groupes) · Terrain 4 (`chasse_corbac_espion_4`, 3 groupes) · Repaire de Corbac chef espion (`chasse_corbac_espion_boss`, 1 groupe) · Bois-Corbeau (`hautepierre_1_0`, 4 groupes, dont 2 au hasard) · Vigie aux Corbacs (`hautepierre_1_1`, 3 groupes, dont 2 au hasard) · Colline Pelée (`hautepierre_3_0`, 2 groupes, dont 1 au hasard) · Ruines de la Vieille Garde (`hautepierre_3_1`, 1 groupe, dont 1 au hasard)
 
 | PV | Init. | XP | Agi. |
 |---|---|---|---|
@@ -1654,7 +1654,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +35 %, Flamme +15 %, Givre +10 %, Acier -5 %
 - **Sorts** : Coup de bec, Piqué, Rapport détaillé
 - **Butin** : Plume de corbac 88 % (×2–5), Message intercepté 48 %, Anneau du Coup de Vent 13 %, Ceinture du Coup de Vent 13 %, Bottes du Coup de Vent 13 %, Anneau de la Tornade Mal Lunée 8 %, Ceinture de la Tornade Mal Lunée 8 %, Bottes de la Tornade Mal Lunée 8 % ; **brumes** 38–85
-- **Où le trouver** : Bois-Corbeau (`hautepierre_1_0`, apparition spontanée) · Vigie aux Corbacs (`hautepierre_1_1`, apparition spontanée) · Colline Pelée (`hautepierre_3_0`, apparition spontanée) · Ruines de la Vieille Garde (`hautepierre_3_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_corbac_espion_1`, apparition spontanée) · Terrain 2 (`chasse_corbac_espion_2`, apparition spontanée) · Terrain 3 (`chasse_corbac_espion_3`, apparition spontanée) · Terrain 4 (`chasse_corbac_espion_4`, apparition spontanée) · Repaire de Corbac chef espion (`chasse_corbac_espion_boss`, apparition spontanée) · Bois-Corbeau (`hautepierre_1_0`, apparition spontanée) · Vigie aux Corbacs (`hautepierre_1_1`, apparition spontanée) · Colline Pelée (`hautepierre_3_0`, apparition spontanée) · Ruines de la Vieille Garde (`hautepierre_3_1`, apparition spontanée)
 
 | PV | Init. | XP | Agi. |
 |---|---|---|---|
@@ -1668,7 +1668,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +10 %, Givre +5 %, Sacré -10 %
 - **Sorts** : Coup de surin, La bourse ou la vie
 - **Butin** : Bourse vide 55 % (×1–2), Carte au trésor douteuse 12 %, Coiffe du Chat Noir 3 %, Cape du Chat Noir 3 %, Amulette du Chat Noir 3 %, Dague du Chat Noir 2 % ; **brumes** 11–26
-- **Où le trouver** : Route de l'Ouest (`hautepierre_0_2`, 3 groupes, dont 2 au hasard) · Rives du Fleuve Gris (`hautepierre_1_3`, 1 groupe, dont 1 au hasard) · Route du Nord (`hautepierre_2_0`, 3 groupes, dont 2 au hasard) · Route de l'Est (`hautepierre_4_2`, 3 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_detrousseur_1`, 3 groupes) · Terrain 2 (`chasse_detrousseur_2`, 3 groupes) · Terrain 3 (`chasse_detrousseur_3`, 3 groupes) · Terrain 4 (`chasse_detrousseur_4`, 3 groupes) · Repaire de Chef de bande (`chasse_detrousseur_boss`, 1 groupe) · Route de l'Ouest (`hautepierre_0_2`, 3 groupes, dont 2 au hasard) · Rives du Fleuve Gris (`hautepierre_1_3`, 1 groupe, dont 1 au hasard) · Route du Nord (`hautepierre_2_0`, 3 groupes, dont 2 au hasard) · Route de l'Est (`hautepierre_4_2`, 3 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1682,7 +1682,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Tempête +20 %, Givre +15 %, Acier +10 %, Flamme +10 %, Sacré -5 %
 - **Sorts** : Coup de surin, La bourse ou la vie, Embuscade
 - **Butin** : Bourse vide 88 % (×2–4), Carte au trésor douteuse 48 %, Coiffe du Chat Noir 13 %, Cape du Chat Noir 13 %, Amulette du Chat Noir 13 %, Dague du Chat Noir 10 %, Coiffe du Porte-Malheur 8 %, Cape du Porte-Malheur 8 %, Amulette du Porte-Malheur 8 %, Dague du Porte-Malheur 6 % ; **brumes** 28–65
-- **Où le trouver** : Route de l'Ouest (`hautepierre_0_2`, apparition spontanée) · Rives du Fleuve Gris (`hautepierre_1_3`, apparition spontanée) · Route du Nord (`hautepierre_2_0`, apparition spontanée) · Route de l'Est (`hautepierre_4_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_detrousseur_1`, apparition spontanée) · Terrain 2 (`chasse_detrousseur_2`, apparition spontanée) · Terrain 3 (`chasse_detrousseur_3`, apparition spontanée) · Terrain 4 (`chasse_detrousseur_4`, apparition spontanée) · Repaire de Chef de bande (`chasse_detrousseur_boss`, apparition spontanée) · Route de l'Ouest (`hautepierre_0_2`, apparition spontanée) · Rives du Fleuve Gris (`hautepierre_1_3`, apparition spontanée) · Route du Nord (`hautepierre_2_0`, apparition spontanée) · Route de l'Est (`hautepierre_4_2`, apparition spontanée)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1696,7 +1696,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +25 %, Givre +15 %, Flamme -20 %, Sacré -10 %
 - **Sorts** : Coup de massue, Lancer de rocher
 - **Butin** : Dent de troll 55 % (×1–2), Recette de troll 12 %, Anneau de l'Enclume Rancunière 3 %, Ceinture de l'Enclume Rancunière 3 %, Bottes de l'Enclume Rancunière 3 % ; **brumes** 17–40
-- **Où le trouver** : Vigie aux Corbacs (`hautepierre_1_1`, 1 groupe, dont 1 au hasard) · Rives du Fleuve Gris (`hautepierre_1_3`, 3 groupes, dont 2 au hasard) · Pont des Trolls (`hautepierre_2_3`, 4 groupes, dont 2 au hasard) · Gorges du Troll (`hautepierre_2_4`, 2 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_troll_des_ponts_1`, 3 groupes) · Terrain 2 (`chasse_troll_des_ponts_2`, 3 groupes) · Terrain 3 (`chasse_troll_des_ponts_3`, 3 groupes) · Terrain 4 (`chasse_troll_des_ponts_4`, 3 groupes) · Repaire de Troll gastronome (`chasse_troll_des_ponts_boss`, 1 groupe) · Vigie aux Corbacs (`hautepierre_1_1`, 1 groupe, dont 1 au hasard) · Rives du Fleuve Gris (`hautepierre_1_3`, 3 groupes, dont 2 au hasard) · Pont des Trolls (`hautepierre_2_3`, 4 groupes, dont 2 au hasard) · Gorges du Troll (`hautepierre_2_4`, 2 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1710,7 +1710,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +35 %, Givre +25 %, Tempête +10 %, Flamme -15 %, Sacré -5 %
 - **Sorts** : Coup de massue, Lancer de rocher, Marinade
 - **Butin** : Dent de troll 88 % (×2–4), Recette de troll 48 %, Anneau de l'Enclume Rancunière 13 %, Ceinture de l'Enclume Rancunière 13 %, Bottes de l'Enclume Rancunière 13 %, Anneau de l'Hiver Qui Vient 8 %, Ceinture de l'Hiver Qui Vient 8 %, Bottes de l'Hiver Qui Vient 8 % ; **brumes** 42–100
-- **Où le trouver** : Vigie aux Corbacs (`hautepierre_1_1`, apparition spontanée) · Rives du Fleuve Gris (`hautepierre_1_3`, apparition spontanée) · Pont des Trolls (`hautepierre_2_3`, apparition spontanée) · Gorges du Troll (`hautepierre_2_4`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_troll_des_ponts_1`, apparition spontanée) · Terrain 2 (`chasse_troll_des_ponts_2`, apparition spontanée) · Terrain 3 (`chasse_troll_des_ponts_3`, apparition spontanée) · Terrain 4 (`chasse_troll_des_ponts_4`, apparition spontanée) · Repaire de Troll gastronome (`chasse_troll_des_ponts_boss`, apparition spontanée) · Vigie aux Corbacs (`hautepierre_1_1`, apparition spontanée) · Rives du Fleuve Gris (`hautepierre_1_3`, apparition spontanée) · Pont des Trolls (`hautepierre_2_3`, apparition spontanée) · Gorges du Troll (`hautepierre_2_4`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1724,7 +1724,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +30 %, Impie +15 %, Givre -20 %, Sacré -15 %
 - **Sorts** : Cendres ardentes, Bal de minuit
 - **Butin** : Cendre tiède 55 % (×1–3), Invitation au bal 12 %, Coiffe du Dragon Retraité 2 %, Cape du Dragon Retraité 2 %, Amulette du Dragon Retraité 2 %, Sceptre du Dragon Retraité 2 % ; **brumes** 21–48
-- **Où le trouver** : Camp des Cendrillons (`hautepierre_3_3`, 4 groupes, dont 2 au hasard) · Champs du Pèle-Ennemi (`hautepierre_3_4`, 2 groupes, dont 2 au hasard) · Plaine Cendrée (`hautepierre_4_3`, 3 groupes, dont 2 au hasard) · La Brèche (`hautepierre_4_4`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_cendrillon_1`, 3 groupes) · Terrain 2 (`chasse_cendrillon_2`, 3 groupes) · Terrain 3 (`chasse_cendrillon_3`, 3 groupes) · Terrain 4 (`chasse_cendrillon_4`, 3 groupes) · Repaire de Marraine Cendrée (`chasse_cendrillon_boss`, 1 groupe) · Camp des Cendrillons (`hautepierre_3_3`, 4 groupes, dont 2 au hasard) · Champs du Pèle-Ennemi (`hautepierre_3_4`, 2 groupes, dont 2 au hasard) · Plaine Cendrée (`hautepierre_4_3`, 3 groupes, dont 2 au hasard) · La Brèche (`hautepierre_4_4`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Intel. |
 |---|---|---|---|
@@ -1738,7 +1738,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +40 %, Impie +25 %, Acier +10 %, Givre -15 %, Sacré -10 %
 - **Sorts** : Cendres ardentes, Bal de minuit, Coup de baguette
 - **Butin** : Cendre tiède 88 % (×2–5), Invitation au bal 48 %, Coiffe du Dragon Retraité 10 %, Cape du Dragon Retraité 10 %, Amulette du Dragon Retraité 10 %, Sceptre du Dragon Retraité 8 % ; **brumes** 52–120
-- **Où le trouver** : Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Champs du Pèle-Ennemi (`hautepierre_3_4`, apparition spontanée) · Plaine Cendrée (`hautepierre_4_3`, apparition spontanée) · La Brèche (`hautepierre_4_4`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_cendrillon_1`, apparition spontanée) · Terrain 2 (`chasse_cendrillon_2`, apparition spontanée) · Terrain 3 (`chasse_cendrillon_3`, apparition spontanée) · Terrain 4 (`chasse_cendrillon_4`, apparition spontanée) · Repaire de Marraine Cendrée (`chasse_cendrillon_boss`, apparition spontanée) · Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Champs du Pèle-Ennemi (`hautepierre_3_4`, apparition spontanée) · Plaine Cendrée (`hautepierre_4_3`, apparition spontanée) · La Brèche (`hautepierre_4_4`, apparition spontanée)
 
 | PV | Init. | XP | Intel. |
 |---|---|---|---|
@@ -1752,7 +1752,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +10 %, Flamme +20 %, Givre +30 %, Tempête -15 %
 - **Sorts** : Griffes de pierre, Gargouillis
 - **Butin** : Éclat de gargouille 55 % (×1–3), Cœur de pierre 12 %, Coiffe de l'Hiver Qui Vient 2 %, Cape de l'Hiver Qui Vient 2 %, Amulette de l'Hiver Qui Vient 2 %, Bâton de l'Hiver Qui Vient 2 %, Anneau du Porte-Malheur 2 %, Ceinture du Porte-Malheur 2 %, Bottes du Porte-Malheur 2 % ; **brumes** 22–49
-- **Où le trouver** : Ruines de la Vieille Garde (`hautepierre_3_1`, 3 groupes, dont 2 au hasard) · Camp des Cendrillons (`hautepierre_3_3`, 1 groupe, dont 1 au hasard) · Cimetière des Gargouilles (`hautepierre_4_1`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_gargouille_1`, 3 groupes) · Terrain 2 (`chasse_gargouille_2`, 3 groupes) · Terrain 3 (`chasse_gargouille_3`, 3 groupes) · Terrain 4 (`chasse_gargouille_4`, 3 groupes) · Repaire de Gargouille de la Grande Porte (`chasse_gargouille_boss`, 1 groupe) · Ruines de la Vieille Garde (`hautepierre_3_1`, 3 groupes, dont 2 au hasard) · Camp des Cendrillons (`hautepierre_3_3`, 1 groupe, dont 1 au hasard) · Cimetière des Gargouilles (`hautepierre_4_1`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1766,7 +1766,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +20 %, Flamme +30 %, Givre +40 %, Tempête -10 %
 - **Sorts** : Griffes de pierre, Gargouillis, Regard de pierre
 - **Butin** : Éclat de gargouille 88 % (×2–5), Cœur de pierre 48 %, Coiffe de l'Hiver Qui Vient 10 %, Cape de l'Hiver Qui Vient 10 %, Amulette de l'Hiver Qui Vient 10 %, Bâton de l'Hiver Qui Vient 8 %, Anneau du Porte-Malheur 10 %, Ceinture du Porte-Malheur 10 %, Bottes du Porte-Malheur 10 % ; **brumes** 55–122
-- **Où le trouver** : Ruines de la Vieille Garde (`hautepierre_3_1`, apparition spontanée) · Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Cimetière des Gargouilles (`hautepierre_4_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_gargouille_1`, apparition spontanée) · Terrain 2 (`chasse_gargouille_2`, apparition spontanée) · Terrain 3 (`chasse_gargouille_3`, apparition spontanée) · Terrain 4 (`chasse_gargouille_4`, apparition spontanée) · Repaire de Gargouille de la Grande Porte (`chasse_gargouille_boss`, apparition spontanée) · Ruines de la Vieille Garde (`hautepierre_3_1`, apparition spontanée) · Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Cimetière des Gargouilles (`hautepierre_4_1`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1797,7 +1797,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +30 %, Tempête +20 %, Flamme +10 %, Givre -15 %
 - **Sorts** : Charge d'olifant, Barrissement
 - **Butin** : Cuir d'olifant 55 % (×1–2), Ivoire d'olifant 12 %, Anneau du Seigneur des Enclumes 2 %, Ceinture du Seigneur des Enclumes 2 %, Bottes du Seigneur des Enclumes 2 %, Coiffe de la Tornade Mal Lunée 2 %, Cape de la Tornade Mal Lunée 2 %, Amulette de la Tornade Mal Lunée 2 %, Arc de la Tornade Mal Lunée 2 % ; **brumes** 29–68
-- **Où le trouver** : Camp des Cendrillons (`hautepierre_3_3`, 1 groupe) · Champs du Pèle-Ennemi (`hautepierre_3_4`, 4 groupes, dont 2 au hasard) · La Brèche (`hautepierre_4_4`, 3 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_olifant_de_guerre_1`, 3 groupes) · Terrain 2 (`chasse_olifant_de_guerre_2`, 3 groupes) · Terrain 3 (`chasse_olifant_de_guerre_3`, 3 groupes) · Terrain 4 (`chasse_olifant_de_guerre_4`, 3 groupes) · Repaire de Olifant-tour (`chasse_olifant_de_guerre_boss`, 1 groupe) · Camp des Cendrillons (`hautepierre_3_3`, 1 groupe) · Champs du Pèle-Ennemi (`hautepierre_3_4`, 4 groupes, dont 2 au hasard) · La Brèche (`hautepierre_4_4`, 3 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -1811,7 +1811,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Acier +40 %, Tempête +30 %, Flamme +20 %, Givre -10 %
 - **Sorts** : Charge d'olifant, Barrissement, Piétinement
 - **Butin** : Cuir d'olifant 88 % (×2–4), Ivoire d'olifant 48 %, Anneau du Seigneur des Enclumes 10 %, Ceinture du Seigneur des Enclumes 10 %, Bottes du Seigneur des Enclumes 10 %, Coiffe de la Tornade Mal Lunée 10 %, Cape de la Tornade Mal Lunée 10 %, Amulette de la Tornade Mal Lunée 10 %, Arc de la Tornade Mal Lunée 8 % ; **brumes** 72–170
-- **Où le trouver** : Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Champs du Pèle-Ennemi (`hautepierre_3_4`, apparition spontanée) · La Brèche (`hautepierre_4_4`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_olifant_de_guerre_1`, apparition spontanée) · Terrain 2 (`chasse_olifant_de_guerre_2`, apparition spontanée) · Terrain 3 (`chasse_olifant_de_guerre_3`, apparition spontanée) · Terrain 4 (`chasse_olifant_de_guerre_4`, apparition spontanée) · Repaire de Olifant-tour (`chasse_olifant_de_guerre_boss`, apparition spontanée) · Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Champs du Pèle-Ennemi (`hautepierre_3_4`, apparition spontanée) · La Brèche (`hautepierre_4_4`, apparition spontanée)
 
 | PV | Init. | XP | Force |
 |---|---|---|---|
@@ -1871,7 +1871,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Tempête +20 %, Acier -10 %, Givre -10 %
 - **Sorts** : Plumes ardentes, Battement d'ailes
 - **Butin** : Plume d'ampa brun 55 % (×1–2), Bec d'ampa brun 10 %, Cœur d'ampa brun 0 % ; **brumes** 9–20
-- **Où le trouver** : Gué des Ampas (`grandesplaines_-1_1`, 2 groupes, dont 2 au hasard) · Pâturages du Vent (`grandesplaines_-2_0`, 3 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 1 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 2 au hasard) · Relais des Coursiers (`grandesplaines_0_1`, 3 groupes, dont 2 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_brun_1`, 3 groupes) · Terrain 2 (`chasse_ampa_brun_2`, 3 groupes) · Terrain 3 (`chasse_ampa_brun_3`, 3 groupes) · Terrain 4 (`chasse_ampa_brun_4`, 3 groupes) · Repaire de Grand ampa brun (`chasse_ampa_brun_boss`, 1 groupe) · Gué des Ampas (`grandesplaines_-1_1`, 2 groupes, dont 2 au hasard) · Pâturages du Vent (`grandesplaines_-2_0`, 3 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 1 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 2 au hasard) · Relais des Coursiers (`grandesplaines_0_1`, 3 groupes, dont 2 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Intel. | Agi. |
 |---|---|---|---|---|
@@ -1885,7 +1885,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Tempête +20 %, Acier -10 %, Givre -10 %
 - **Sorts** : Plumes ardentes, Battement d'ailes
 - **Butin** : Plume d'ampa brun 90 % (×2–4), Bec d'ampa brun 30 %, Cœur d'ampa brun 1 % ; **brumes** 18–40
-- **Où le trouver** : Gué des Ampas (`grandesplaines_-1_1`, apparition spontanée) · Pâturages du Vent (`grandesplaines_-2_0`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Relais des Coursiers (`grandesplaines_0_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_brun_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_brun_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_brun_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_brun_4`, apparition spontanée) · Repaire de Grand ampa brun (`chasse_ampa_brun_boss`, apparition spontanée) · Gué des Ampas (`grandesplaines_-1_1`, apparition spontanée) · Pâturages du Vent (`grandesplaines_-2_0`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Relais des Coursiers (`grandesplaines_0_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
 
 | PV | Init. | XP | Intel. | Agi. |
 |---|---|---|---|---|
@@ -1899,7 +1899,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme -10 %, Tempête -10 %, Acier +20 %, Givre +20 %
 - **Sorts** : Coup de bec, Cri glacé
 - **Butin** : Plume d'ampa cramoisi 55 % (×1–2), Bec d'ampa cramoisi 10 %, Cœur d'ampa cramoisi 0 % ; **brumes** 9–20
-- **Où le trouver** : Bout des Plaines (`grandesplaines_-1_3`, 3 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Falaise Cristalline (`grandesplaines_-2_3`, 3 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 3 groupes, dont 2 au hasard) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 3 groupes, dont 2 au hasard) · Collines Rousses (`grandesplaines_-4_2`, 2 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_cramoisi_1`, 3 groupes) · Terrain 2 (`chasse_ampa_cramoisi_2`, 3 groupes) · Terrain 3 (`chasse_ampa_cramoisi_3`, 3 groupes) · Terrain 4 (`chasse_ampa_cramoisi_4`, 3 groupes) · Repaire de Grand ampa cramoisi (`chasse_ampa_cramoisi_boss`, 1 groupe) · Bout des Plaines (`grandesplaines_-1_3`, 3 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Falaise Cristalline (`grandesplaines_-2_3`, 3 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 3 groupes, dont 2 au hasard) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 3 groupes, dont 2 au hasard) · Collines Rousses (`grandesplaines_-4_2`, 2 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1913,7 +1913,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme -10 %, Tempête -10 %, Acier +20 %, Givre +20 %
 - **Sorts** : Coup de bec, Cri glacé
 - **Butin** : Plume d'ampa cramoisi 90 % (×2–4), Bec d'ampa cramoisi 30 %, Cœur d'ampa cramoisi 1 % ; **brumes** 18–40
-- **Où le trouver** : Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée) · Collines Rousses (`grandesplaines_-4_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_cramoisi_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_cramoisi_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_cramoisi_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_cramoisi_4`, apparition spontanée) · Repaire de Grand ampa cramoisi (`chasse_ampa_cramoisi_boss`, apparition spontanée) · Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée) · Collines Rousses (`grandesplaines_-4_2`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -1927,7 +1927,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme -10 %, Tempête +20 %, Acier -10 %, Givre +20 %
 - **Sorts** : Battement d'ailes, Cri glacé
 - **Butin** : Plume d'ampa empire 55 % (×1–2), Bec d'ampa empire 10 %, Cœur d'ampa empire 0 % ; **brumes** 9–20
-- **Où le trouver** : Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 1 au hasard) · Bout des Plaines (`grandesplaines_-1_3`, 3 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 3 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 3 groupes, dont 2 au hasard) · Mare aux Hérons (`grandesplaines_-4_0`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_empire_1`, 3 groupes) · Terrain 2 (`chasse_ampa_empire_2`, 3 groupes) · Terrain 3 (`chasse_ampa_empire_3`, 3 groupes) · Terrain 4 (`chasse_ampa_empire_4`, 3 groupes) · Repaire de Grand ampa empire (`chasse_ampa_empire_boss`, 1 groupe) · Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 1 au hasard) · Bout des Plaines (`grandesplaines_-1_3`, 3 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 3 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 3 groupes, dont 2 au hasard) · Mare aux Hérons (`grandesplaines_-4_0`, 2 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1941,7 +1941,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme -10 %, Tempête +20 %, Acier -10 %, Givre +20 %
 - **Sorts** : Battement d'ailes, Cri glacé
 - **Butin** : Plume d'ampa empire 90 % (×2–4), Bec d'ampa empire 30 %, Cœur d'ampa empire 1 % ; **brumes** 18–40
-- **Où le trouver** : Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Mare aux Hérons (`grandesplaines_-4_0`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_empire_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_empire_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_empire_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_empire_4`, apparition spontanée) · Repaire de Grand ampa empire (`chasse_ampa_empire_boss`, apparition spontanée) · Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Mare aux Hérons (`grandesplaines_-4_0`, apparition spontanée)
 
 | PV | Init. | XP | Percep. | Agi. |
 |---|---|---|---|---|
@@ -1955,7 +1955,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Tempête -10 %, Acier +20 %, Givre -10 %
 - **Sorts** : Plumes ardentes, Coup de bec
 - **Butin** : Plume d'ampa ocre 55 % (×1–2), Bec d'ampa ocre 10 %, Cœur d'ampa ocre 0 % ; **brumes** 9–20
-- **Où le trouver** : Gué des Ampas (`grandesplaines_-1_1`, 2 groupes, dont 1 au hasard) · Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 2 au hasard) · Pâturages du Vent (`grandesplaines_-2_0`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Haras abandonné (`grandesplaines_-3_0`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 1 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_ocre_1`, 3 groupes) · Terrain 2 (`chasse_ampa_ocre_2`, 3 groupes) · Terrain 3 (`chasse_ampa_ocre_3`, 3 groupes) · Terrain 4 (`chasse_ampa_ocre_4`, 3 groupes) · Repaire de Grand ampa ocre (`chasse_ampa_ocre_boss`, 1 groupe) · Gué des Ampas (`grandesplaines_-1_1`, 2 groupes, dont 1 au hasard) · Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 2 au hasard) · Pâturages du Vent (`grandesplaines_-2_0`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Haras abandonné (`grandesplaines_-3_0`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 1 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Force | Intel. |
 |---|---|---|---|---|
@@ -1969,7 +1969,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Tempête -10 %, Acier +20 %, Givre -10 %
 - **Sorts** : Plumes ardentes, Coup de bec
 - **Butin** : Plume d'ampa ocre 90 % (×2–4), Bec d'ampa ocre 30 %, Cœur d'ampa ocre 1 % ; **brumes** 18–40
-- **Où le trouver** : Gué des Ampas (`grandesplaines_-1_1`, apparition spontanée) · Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Pâturages du Vent (`grandesplaines_-2_0`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Haras abandonné (`grandesplaines_-3_0`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_ocre_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_ocre_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_ocre_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_ocre_4`, apparition spontanée) · Repaire de Grand ampa ocre (`chasse_ampa_ocre_boss`, apparition spontanée) · Gué des Ampas (`grandesplaines_-1_1`, apparition spontanée) · Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Pâturages du Vent (`grandesplaines_-2_0`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Haras abandonné (`grandesplaines_-3_0`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
 
 | PV | Init. | XP | Force | Intel. |
 |---|---|---|---|---|
@@ -1983,7 +1983,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Tempête -10 %, Acier -10 %, Givre +20 %
 - **Sorts** : Plumes ardentes, Cri glacé
 - **Butin** : Plume d'ampa roux 55 % (×1–2), Bec d'ampa roux 10 %, Cœur d'ampa roux 0 % ; **brumes** 9–20
-- **Où le trouver** : Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 2 groupes, dont 2 au hasard) · Mare aux Hérons (`grandesplaines_-4_0`, 3 groupes, dont 2 au hasard) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 3 groupes, dont 2 au hasard) · Collines Rousses (`grandesplaines_-4_2`, 2 groupes, dont 2 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_roux_1`, 3 groupes) · Terrain 2 (`chasse_ampa_roux_2`, 3 groupes) · Terrain 3 (`chasse_ampa_roux_3`, 3 groupes) · Terrain 4 (`chasse_ampa_roux_4`, 3 groupes) · Repaire de Grand ampa roux (`chasse_ampa_roux_boss`, 1 groupe) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 2 groupes, dont 2 au hasard) · Mare aux Hérons (`grandesplaines_-4_0`, 3 groupes, dont 2 au hasard) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 3 groupes, dont 2 au hasard) · Collines Rousses (`grandesplaines_-4_2`, 2 groupes, dont 2 au hasard)
 
 | PV | Init. | XP | Intel. | Percep. |
 |---|---|---|---|---|
@@ -1997,7 +1997,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +20 %, Tempête -10 %, Acier -10 %, Givre +20 %
 - **Sorts** : Plumes ardentes, Cri glacé
 - **Butin** : Plume d'ampa roux 90 % (×2–4), Bec d'ampa roux 30 %, Cœur d'ampa roux 1 % ; **brumes** 18–40
-- **Où le trouver** : Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Mare aux Hérons (`grandesplaines_-4_0`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée) · Collines Rousses (`grandesplaines_-4_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_roux_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_roux_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_roux_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_roux_4`, apparition spontanée) · Repaire de Grand ampa roux (`chasse_ampa_roux_boss`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Mare aux Hérons (`grandesplaines_-4_0`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée) · Collines Rousses (`grandesplaines_-4_2`, apparition spontanée)
 
 | PV | Init. | XP | Intel. | Percep. |
 |---|---|---|---|---|
@@ -2011,7 +2011,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme -10 %, Tempête +20 %, Acier +20 %, Givre -10 %
 - **Sorts** : Coup de bec, Battement d'ailes
 - **Butin** : Plume d'ampa stratos 55 % (×1–2), Bec d'ampa stratos 10 %, Cœur d'ampa stratos 0 % ; **brumes** 9–20
-- **Où le trouver** : Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Falaise Cristalline (`grandesplaines_-2_3`, 3 groupes, dont 2 au hasard) · Haras abandonné (`grandesplaines_-3_0`, 3 groupes, dont 2 au hasard) · Relais des Coursiers (`grandesplaines_0_1`, 2 groupes, dont 2 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 1 au hasard)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_stratos_1`, 3 groupes) · Terrain 2 (`chasse_ampa_stratos_2`, 3 groupes) · Terrain 3 (`chasse_ampa_stratos_3`, 3 groupes) · Terrain 4 (`chasse_ampa_stratos_4`, 3 groupes) · Repaire de Grand ampa stratos (`chasse_ampa_stratos_boss`, 1 groupe) · Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Falaise Cristalline (`grandesplaines_-2_3`, 3 groupes, dont 2 au hasard) · Haras abandonné (`grandesplaines_-3_0`, 3 groupes, dont 2 au hasard) · Relais des Coursiers (`grandesplaines_0_1`, 2 groupes, dont 2 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 1 au hasard)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -2025,7 +2025,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme -10 %, Tempête +20 %, Acier +20 %, Givre -10 %
 - **Sorts** : Coup de bec, Battement d'ailes
 - **Butin** : Plume d'ampa stratos 90 % (×2–4), Bec d'ampa stratos 30 %, Cœur d'ampa stratos 1 % ; **brumes** 18–40
-- **Où le trouver** : Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée) · Haras abandonné (`grandesplaines_-3_0`, apparition spontanée) · Relais des Coursiers (`grandesplaines_0_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_stratos_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_stratos_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_stratos_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_stratos_4`, apparition spontanée) · Repaire de Grand ampa stratos (`chasse_ampa_stratos_boss`, apparition spontanée) · Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée) · Haras abandonné (`grandesplaines_-3_0`, apparition spontanée) · Relais des Coursiers (`grandesplaines_0_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -2083,7 +2083,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Tempête +15 %, Acier +15 %, Givre +15 %
 - **Sorts** : Coup de bec, Cri glacé, Plumage scintillant
 - **Butin** : Plume d'ampa cristal 25 % (×1–2), Bec d'ampa cristal 10 %, Cœur d'ampa cristal 0 % ; **brumes** 15–30
-- **Où le trouver** : Bout des Plaines (`grandesplaines_-1_3`, 1 groupe, dont 1 réapparition 300–480 s) · Falaise Cristalline (`grandesplaines_-2_3`, 1 groupe, dont 1 réapparition 300–480 s)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_cristal_1`, 3 groupes) · Terrain 2 (`chasse_ampa_cristal_2`, 3 groupes) · Terrain 3 (`chasse_ampa_cristal_3`, 3 groupes) · Terrain 4 (`chasse_ampa_cristal_4`, 3 groupes) · Repaire de Grand ampa cristal (`chasse_ampa_cristal_boss`, 1 groupe) · Bout des Plaines (`grandesplaines_-1_3`, 1 groupe, dont 1 réapparition 300–480 s) · Falaise Cristalline (`grandesplaines_-2_3`, 1 groupe, dont 1 réapparition 300–480 s)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -2097,7 +2097,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Tempête +15 %, Acier +15 %, Givre +15 %
 - **Sorts** : Coup de bec, Cri glacé, Plumage scintillant
 - **Butin** : Plume d'ampa cristal 60 % (×2–4), Bec d'ampa cristal 30 %, Cœur d'ampa cristal 1 % ; **brumes** 30–60
-- **Où le trouver** : Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_cristal_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_cristal_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_cristal_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_cristal_4`, apparition spontanée) · Repaire de Grand ampa cristal (`chasse_ampa_cristal_boss`, apparition spontanée) · Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée)
 
 | PV | Init. | XP | Force | Percep. |
 |---|---|---|---|---|
@@ -2111,7 +2111,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Tempête +15 %, Acier +15 %, Givre +15 %
 - **Sorts** : Coup de bec, Battement d'ailes, Course folle
 - **Butin** : Plume d'ampa onyx 25 % (×1–2), Bec d'ampa onyx 10 %, Cœur d'ampa onyx 0 % ; **brumes** 15–30
-- **Où le trouver** : Nid des Ampas (`grandesplaines_-2_2`, 1 groupe, dont 1 réapparition 300–480 s) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 1 groupe, dont 1 réapparition 300–480 s)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_onyx_1`, 3 groupes) · Terrain 2 (`chasse_ampa_onyx_2`, 3 groupes) · Terrain 3 (`chasse_ampa_onyx_3`, 3 groupes) · Terrain 4 (`chasse_ampa_onyx_4`, 3 groupes) · Repaire de Grand ampa onyx (`chasse_ampa_onyx_boss`, 1 groupe) · Nid des Ampas (`grandesplaines_-2_2`, 1 groupe, dont 1 réapparition 300–480 s) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 1 groupe, dont 1 réapparition 300–480 s)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|
@@ -2125,7 +2125,7 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Résistances** : Flamme +15 %, Tempête +15 %, Acier +15 %, Givre +15 %
 - **Sorts** : Coup de bec, Battement d'ailes, Course folle
 - **Butin** : Plume d'ampa onyx 60 % (×2–4), Bec d'ampa onyx 30 %, Cœur d'ampa onyx 1 % ; **brumes** 30–60
-- **Où le trouver** : Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée)
+- **Où le trouver** : Terrain 1 (`chasse_ampa_onyx_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_onyx_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_onyx_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_onyx_4`, apparition spontanée) · Repaire de Grand ampa onyx (`chasse_ampa_onyx_boss`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée)
 
 | PV | Init. | XP | Force | Agi. |
 |---|---|---|---|---|

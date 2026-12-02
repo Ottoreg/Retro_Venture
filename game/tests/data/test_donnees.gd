@@ -285,7 +285,7 @@ func test_un_elite_par_famille_de_monstres() -> void:
 	var placed := {}
 	for path in _find_json(DATA_ROOT.path_join("cartes")):
 		var map := DataLoader.load_map(path)
-		if map != null:
+		if map != null and not map.id.begins_with("chasse_"):  # Zones de chasse (GDD § 6.3) : l'élite garde le repaire.
 			for group in map.groups:
 				for monster_id: String in GameMap.possible_monsters(group):
 					placed[monster_id] = true

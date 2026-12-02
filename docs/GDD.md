@@ -1844,6 +1844,13 @@ local » à tout le monde, les elfes ne le donnent qu'après trois siècles de d
   celles d'un combat normal.
 - **Tous les joueurs ensemble** : les actes I et II (séparation des mondes, § 13.2) sont appelés à
   disparaître (décision de l'auteur), donc pas de restriction d'accès par l'avancement.
+- **Codé le 02/12/2026 (instance de joueurs)** : **une zone de chasse par famille de monstres** (monstre de base et
+  son élite, 47 zones), demande de l'auteur : **4 terrains de 3 groupes** de 2 à 5 monstres de la famille, en file vers
+  la droite, puis **le repaire** où l'élite de la famille tient lieu de boss (avec 3 monstres de la famille ; les
+  familles n'ont pas toutes un boss). Instance d'un donjon (§ 12, champ `donjon` : le 1er terrain, où l'on se réveille).
+  Un **chasseur** par zone, près de son départ (Brumerive, Crasse-Roc, Sylvebrume, Hautepierre, Courses d'Ampas),
+  propose les familles de sa zone (champ `chasses` des PNJ, `World.HUNT_PRICE`, protocole v32) ; rabatteur au 1er
+  terrain et porteur de trophées au repaire vidé pour rentrer. Instance de guilde : attend les guildes (§ 13.7).
 
 ---
 

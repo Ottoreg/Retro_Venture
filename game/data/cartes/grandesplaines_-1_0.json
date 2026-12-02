@@ -22,7 +22,7 @@
     "..:::::::::::::::..",
     " .|||||||||||||||..",
     "............a......",
-    " ..................",
+    " .....c............",
     ":::::::::@:::::::::",
     " ........:.......A.",
     ".....A..b:.........",
@@ -60,6 +60,49 @@
       "repliques": [
         "L'enclos, c'est ici. Vous me laissez la bête, je la dresse, vous revenez quand elle ne mord plus.",
         "Une mangeoire, un abreuvoir, une brosse, un épouvantail : chacun fait gagner du temps. Le fumier, je vous le rends, c'est cadeau."
+      ]
+    },
+    {
+      "marqueur": "c",
+      "id": "chasseur_grandesplaines",
+      "nom": "Pampa, rabatteuse des plaines",
+      "repliques": [
+        "Les ampas courent vite, mais dans une réserve fermée ils finissent par tourner en rond.",
+        "Cinq cents brumes par cavalier, monture non comprise."
+      ],
+      "chasses": [
+        {
+          "carte": "chasse_ampa_brun_1",
+          "nom": "Ampa brun (palier 2)"
+        },
+        {
+          "carte": "chasse_ampa_cramoisi_1",
+          "nom": "Ampa cramoisi (palier 2)"
+        },
+        {
+          "carte": "chasse_ampa_empire_1",
+          "nom": "Ampa empire (palier 2)"
+        },
+        {
+          "carte": "chasse_ampa_ocre_1",
+          "nom": "Ampa ocre (palier 2)"
+        },
+        {
+          "carte": "chasse_ampa_roux_1",
+          "nom": "Ampa roux (palier 2)"
+        },
+        {
+          "carte": "chasse_ampa_stratos_1",
+          "nom": "Ampa stratos (palier 2)"
+        },
+        {
+          "carte": "chasse_ampa_cristal_1",
+          "nom": "Ampa cristal (palier 3)"
+        },
+        {
+          "carte": "chasse_ampa_onyx_1",
+          "nom": "Ampa onyx (palier 3)"
+        }
       ]
     }
   ]
