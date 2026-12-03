@@ -31,190 +31,190 @@ Prix de boutique : selon la rareté (revente à 25 %).
 
 ## Armes
 
-| Nom | Niv. | Rareté | Bonus | Conditions | Attaque | Obtention | Description |
-|---|---|---|---|---|---|---|---|
-| **Arc** | 1 | Commun | — | — | 4 PA, portée 2–5, 1/tour : 5–8 Tempête | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Bâton** | 1 | Commun | — | — | 3 PA, portée 1–2, 1/tour : 4–7 Givre | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Dague** | 1 | Commun | — | — | 3 PA, portée 1, 2/tour : 5–8 Impie | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Masse** | 1 | Commun | — | — | 4 PA, portée 1, 1/tour : 7–11 Sacré | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Sceptre** | 1 | Commun | — | — | 4 PA, portée 2–5, 1/tour : 5–8 Flamme | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Épée** | 1 | Commun | — | — | 4 PA, portée 1, 1/tour : 7–11 Acier | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Arc du Coup de Vent** *(Panoplie du Coup de Vent)* | 15 | Peu commun | Agilité 6–9, Vitalité 8–12 | — | 4 PA, portée 2–6, 1/tour : 12–17 Tempête | boutique 120 brumes<br>butin : Loup cendreux 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
-| **Bâton du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 15 | Peu commun | Perception 6–9, Vitalité 8–12 | — | 3 PA, portée 1–4, 2/tour : 10–14 Givre | boutique 120 brumes<br>butin : Grande Tisseuse 10 %, Tisseuse de brume 2 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
-| **Dague du Chat Noir** *(Panoplie du Chat Noir)* | 15 | Peu commun | Agilité 3–5, Perception 3–5, Vitalité 8–12 | — | 3 PA, portée 1, 2/tour : 9–13 Impie | boutique 120 brumes<br>butin : Chef de bande 10 %, Détrousseur des grands chemins 2 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
-| **Marteau de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 15 | Peu commun | Force 6–9, Vitalité 8–12 | — | 4 PA, portée 1, 1/tour : 14–20 Acier | boutique 120 brumes<br>butin : Défonceur de portes 10 %, Gobelin briseur 2 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
-| **Masse du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 15 | Peu commun | Force 3–5, Intelligence 3–5, Vitalité 8–12 | — | 4 PA, portée 1, 1/tour : 14–20 Sacré | boutique 120 brumes<br>butin : Abatteur en chef 10 %, Bûcheron de Brumerive 2 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
-| **Sceptre du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 15 | Peu commun | Intelligence 6–9, Vitalité 8–12 | — | 4 PA, portée 2–6, 1/tour : 12–17 Flamme | boutique 120 brumes<br>butin : Contremaître en chef 10 %, Contremaître zélé 2 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
-| **Arc de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 30 | Rare | Agilité 12–17, Vitalité 15–22 | — | 4 PA, portée 2–7, 1/tour : 17–25 Tempête | boutique 350 brumes<br>butin : Olifant-tour 8 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
-| **Bâton de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 30 | Rare | Perception 12–17, Vitalité 15–22 | — | 3 PA, portée 1–4, 2/tour : 14–20 Givre | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 8 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
-| **Dague du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 30 | Rare | Agilité 7–9, Perception 7–9, Vitalité 15–22 | — | 3 PA, portée 1, 2/tour : 13–19 Impie | boutique 350 brumes<br>butin : Chef de bande 6 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
-| **Marteau du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 30 | Rare | Force 12–17, Vitalité 15–22 | — | 4 PA, portée 1, 1/tour : 21–30 Acier | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 6 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
-| **Masse de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 30 | Rare | Force 7–9, Intelligence 7–9, Vitalité 15–22 | — | 4 PA, portée 1, 1/tour : 21–30 Sacré | boutique 350 brumes<br>butin : Le Souverain Cendré 6 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
-| **Sceptre du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 30 | Rare | Intelligence 12–17, Vitalité 15–22 | — | 4 PA, portée 2–6, 1/tour : 17–25 Flamme | boutique 350 brumes<br>butin : Marraine Cendrée 8 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
+| Nom | Palier | Rareté | Bonus | Attaque | Obtention | Description |
+|---|---|---|---|---|---|---|
+| **Arc** | 1 | Commun | — | 4 PA, portée 2–5, 1/tour : 5–8 Tempête | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Bâton** | 1 | Commun | — | 3 PA, portée 1–2, 1/tour : 4–7 Givre | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Dague** | 1 | Commun | — | 3 PA, portée 1, 2/tour : 5–8 Impie | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Masse** | 1 | Commun | — | 4 PA, portée 1, 1/tour : 7–11 Sacré | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Sceptre** | 1 | Commun | — | 4 PA, portée 2–5, 1/tour : 5–8 Flamme | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Épée** | 1 | Commun | — | 4 PA, portée 1, 1/tour : 7–11 Acier | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Arc du Coup de Vent** *(Panoplie du Coup de Vent)* | 3 | Peu commun | Agilité 6–9, Vitalité 8–12 | 4 PA, portée 2–6, 1/tour : 12–17 Tempête | boutique 120 brumes<br>butin : Loup cendreux 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
+| **Bâton du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 3 | Peu commun | Perception 6–9, Vitalité 8–12 | 3 PA, portée 1–4, 2/tour : 10–14 Givre | boutique 120 brumes<br>butin : Grande Tisseuse 10 %, Tisseuse de brume 2 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
+| **Dague du Chat Noir** *(Panoplie du Chat Noir)* | 3 | Peu commun | Agilité 3–5, Perception 3–5, Vitalité 8–12 | 3 PA, portée 1, 2/tour : 9–13 Impie | boutique 120 brumes<br>butin : Chef de bande 10 %, Détrousseur des grands chemins 2 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
+| **Marteau de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 3 | Peu commun | Force 6–9, Vitalité 8–12 | 4 PA, portée 1, 1/tour : 14–20 Acier | boutique 120 brumes<br>butin : Défonceur de portes 10 %, Gobelin briseur 2 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
+| **Masse du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 3 | Peu commun | Force 3–5, Intelligence 3–5, Vitalité 8–12 | 4 PA, portée 1, 1/tour : 14–20 Sacré | boutique 120 brumes<br>butin : Abatteur en chef 10 %, Bûcheron de Brumerive 2 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
+| **Sceptre du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 3 | Peu commun | Intelligence 6–9, Vitalité 8–12 | 4 PA, portée 2–6, 1/tour : 12–17 Flamme | boutique 120 brumes<br>butin : Contremaître en chef 10 %, Contremaître zélé 2 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
+| **Arc de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 4 | Rare | Agilité 12–17, Vitalité 15–22 | 4 PA, portée 2–7, 1/tour : 17–25 Tempête | boutique 350 brumes<br>butin : Olifant-tour 8 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
+| **Bâton de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 4 | Rare | Perception 12–17, Vitalité 15–22 | 3 PA, portée 1–4, 2/tour : 14–20 Givre | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 8 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
+| **Dague du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 4 | Rare | Agilité 7–9, Perception 7–9, Vitalité 15–22 | 3 PA, portée 1, 2/tour : 13–19 Impie | boutique 350 brumes<br>butin : Chef de bande 6 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
+| **Marteau du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 4 | Rare | Force 12–17, Vitalité 15–22 | 4 PA, portée 1, 1/tour : 21–30 Acier | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 6 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
+| **Masse de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 4 | Rare | Force 7–9, Intelligence 7–9, Vitalité 15–22 | 4 PA, portée 1, 1/tour : 21–30 Sacré | boutique 350 brumes<br>butin : Le Souverain Cendré 6 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
+| **Sceptre du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 4 | Rare | Intelligence 12–17, Vitalité 15–22 | 4 PA, portée 2–6, 1/tour : 17–25 Flamme | boutique 350 brumes<br>butin : Marraine Cendrée 8 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
 
 ## Coiffes
 
-| Nom | Niv. | Rareté | Bonus | Conditions | Obtention | Description |
-|---|---|---|---|---|---|---|
-| **Coiffe** | 1 | Commun | — | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Coiffe de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 3 | Commun | Force 2–4, Intelligence 2–4, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
-| **Coiffe du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 3 | Commun | Perception 5–8, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
-| **Coiffe du Courant d'Air** *(Panoplie du Courant d'Air)* | 3 | Commun | Agilité 5–8, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Grand cerf de la Lisière 8 %, Cerf enchanté 3 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
-| **Coiffe du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 3 | Commun | Force 5–8, Vitalité 5–10 | — | boutique 40 brumes | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
-| **Coiffe du Fouineur** *(Panoplie du Fouineur)* | 3 | Commun | Prospection 10–20, Perception 2–4 | — | boutique 40 brumes<br>butin : Rat-roi 6 %, Rat des galeries 2 % | Il trouve toujours quelque chose. Parfois même ce qu'il cherchait. |
-| **Coiffe du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 3 | Commun | Agilité 2–4, Perception 2–4, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Vieille Morille rancunière 12 %, Morille grincheuse 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
-| **Coiffe du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 3 | Commun | Intelligence 5–8, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
-| **Coiffe de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 15 | Peu commun | Force 9–13, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Défonceur de portes 13 %, Gobelin briseur 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
-| **Coiffe du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 15 | Peu commun | Force 5–7, Intelligence 5–7, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
-| **Coiffe du Chat Noir** *(Panoplie du Chat Noir)* | 15 | Peu commun | Agilité 5–7, Perception 5–7, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Chef de bande 13 %, Détrousseur des grands chemins 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
-| **Coiffe du Coup de Vent** *(Panoplie du Coup de Vent)* | 15 | Peu commun | Agilité 9–13, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Loup cendreux 4 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
-| **Coiffe du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 15 | Peu commun | Intelligence 9–13, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
-| **Coiffe du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 15 | Peu commun | Perception 9–13, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
-| **Coiffe de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 30 | Rare | Perception 16–22, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
-| **Coiffe de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 30 | Rare | Force 9–12, Intelligence 9–12, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
-| **Coiffe de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 30 | Rare | Agilité 16–22, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
-| **Coiffe du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 30 | Rare | Intelligence 16–22, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Marraine Cendrée 10 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
-| **Coiffe du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 30 | Rare | Agilité 9–12, Perception 9–12, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Chef de bande 8 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
-| **Coiffe du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 30 | Rare | Force 16–22, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
+| Nom | Palier | Rareté | Bonus | Obtention | Description |
+|---|---|---|---|---|---|
+| **Coiffe** | 1 | Commun | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Coiffe de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 1 | Commun | Force 2–4, Intelligence 2–4, Vitalité 5–10 | boutique 40 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
+| **Coiffe du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 1 | Commun | Perception 5–8, Vitalité 5–10 | boutique 40 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
+| **Coiffe du Courant d'Air** *(Panoplie du Courant d'Air)* | 1 | Commun | Agilité 5–8, Vitalité 5–10 | boutique 40 brumes<br>butin : Grand cerf de la Lisière 8 %, Cerf enchanté 3 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
+| **Coiffe du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 1 | Commun | Force 5–8, Vitalité 5–10 | boutique 40 brumes | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
+| **Coiffe du Fouineur** *(Panoplie du Fouineur)* | 1 | Commun | Prospection 10–20, Perception 2–4 | boutique 40 brumes<br>butin : Rat-roi 6 %, Rat des galeries 2 % | Il trouve toujours quelque chose. Parfois même ce qu'il cherchait. |
+| **Coiffe du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 1 | Commun | Agilité 2–4, Perception 2–4, Vitalité 5–10 | boutique 40 brumes<br>butin : Vieille Morille rancunière 12 %, Morille grincheuse 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
+| **Coiffe du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 1 | Commun | Intelligence 5–8, Vitalité 5–10 | boutique 40 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
+| **Coiffe de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 3 | Peu commun | Force 9–13, Vitalité 12–18 | boutique 120 brumes<br>butin : Défonceur de portes 13 %, Gobelin briseur 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
+| **Coiffe du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 3 | Peu commun | Force 5–7, Intelligence 5–7, Vitalité 12–18 | boutique 120 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
+| **Coiffe du Chat Noir** *(Panoplie du Chat Noir)* | 3 | Peu commun | Agilité 5–7, Perception 5–7, Vitalité 12–18 | boutique 120 brumes<br>butin : Chef de bande 13 %, Détrousseur des grands chemins 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
+| **Coiffe du Coup de Vent** *(Panoplie du Coup de Vent)* | 3 | Peu commun | Agilité 9–13, Vitalité 12–18 | boutique 120 brumes<br>butin : Loup cendreux 4 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
+| **Coiffe du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 3 | Peu commun | Intelligence 9–13, Vitalité 12–18 | boutique 120 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
+| **Coiffe du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 3 | Peu commun | Perception 9–13, Vitalité 12–18 | boutique 120 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
+| **Coiffe de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 4 | Rare | Perception 16–22, Vitalité 25–35 | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
+| **Coiffe de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 4 | Rare | Force 9–12, Intelligence 9–12, Vitalité 25–35 | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
+| **Coiffe de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 4 | Rare | Agilité 16–22, Vitalité 25–35 | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
+| **Coiffe du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 4 | Rare | Intelligence 16–22, Vitalité 25–35 | boutique 350 brumes<br>butin : Marraine Cendrée 10 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
+| **Coiffe du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 4 | Rare | Agilité 9–12, Perception 9–12, Vitalité 25–35 | boutique 350 brumes<br>butin : Chef de bande 8 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
+| **Coiffe du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 4 | Rare | Force 16–22, Vitalité 25–35 | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
 
 ## Capes
 
-| Nom | Niv. | Rareté | Bonus | Conditions | Obtention | Description |
-|---|---|---|---|---|---|---|
-| **Cape** | 1 | Commun | — | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Cape de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 3 | Commun | Force 2–4, Intelligence 2–4, Prospection 2–4 | — | boutique 40 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
-| **Cape du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 3 | Commun | Perception 4–7, Prospection 2–4 | — | boutique 40 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
-| **Cape du Courant d'Air** *(Panoplie du Courant d'Air)* | 3 | Commun | Agilité 4–7, Prospection 2–4 | — | boutique 40 brumes<br>butin : Grand cerf de la Lisière 8 %, Cerf enchanté 3 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
-| **Cape du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 3 | Commun | Force 4–7, Prospection 2–4 | — | boutique 40 brumes<br>butin : Sergent de la milice 13 %, Milicien de Hautepierre 3 % | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
-| **Cape du Fouineur** *(Panoplie du Fouineur)* | 3 | Commun | Prospection 12–24 | — | boutique 40 brumes<br>butin : Rat-roi 6 %, Rat des galeries 2 % | Il trouve toujours quelque chose. Parfois même ce qu'il cherchait. |
-| **Cape du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 3 | Commun | Agilité 2–4, Perception 2–4, Prospection 2–4 | — | boutique 40 brumes<br>butin : Vieille Morille rancunière 12 %, Morille grincheuse 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
-| **Cape du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 3 | Commun | Intelligence 4–7, Prospection 2–4 | — | boutique 40 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
-| **Cape de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 15 | Peu commun | Force 8–12, Prospection 4–6 | — | boutique 120 brumes<br>butin : Défonceur de portes 13 %, Gobelin briseur 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
-| **Cape du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 15 | Peu commun | Force 4–7, Intelligence 4–7, Prospection 4–6 | — | boutique 120 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
-| **Cape du Chat Noir** *(Panoplie du Chat Noir)* | 15 | Peu commun | Agilité 4–7, Perception 4–7, Prospection 4–6 | — | boutique 120 brumes<br>butin : Chef de bande 13 %, Détrousseur des grands chemins 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
-| **Cape du Coup de Vent** *(Panoplie du Coup de Vent)* | 15 | Peu commun | Agilité 8–12, Prospection 4–6 | — | boutique 120 brumes<br>butin : Loup cendreux 4 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
-| **Cape du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 15 | Peu commun | Intelligence 8–12, Prospection 4–6 | — | boutique 120 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
-| **Cape du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 15 | Peu commun | Perception 8–12, Prospection 4–6 | — | boutique 120 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
-| **Cape de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 30 | Rare | Perception 14–20, Prospection 7–10 | — | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
-| **Cape de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 30 | Rare | Force 8–11, Intelligence 8–11, Prospection 7–10 | — | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
-| **Cape de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 30 | Rare | Agilité 14–20, Prospection 7–10 | — | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
-| **Cape du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 30 | Rare | Intelligence 14–20, Prospection 7–10 | — | boutique 350 brumes<br>butin : Marraine Cendrée 10 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
-| **Cape du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 30 | Rare | Agilité 8–11, Perception 8–11, Prospection 7–10 | — | boutique 350 brumes<br>butin : Chef de bande 8 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
-| **Cape du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 30 | Rare | Force 14–20, Prospection 7–10 | — | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
+| Nom | Palier | Rareté | Bonus | Obtention | Description |
+|---|---|---|---|---|---|
+| **Cape** | 1 | Commun | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Cape de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 1 | Commun | Force 2–4, Intelligence 2–4, Prospection 2–4 | boutique 40 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
+| **Cape du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 1 | Commun | Perception 4–7, Prospection 2–4 | boutique 40 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
+| **Cape du Courant d'Air** *(Panoplie du Courant d'Air)* | 1 | Commun | Agilité 4–7, Prospection 2–4 | boutique 40 brumes<br>butin : Grand cerf de la Lisière 8 %, Cerf enchanté 3 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
+| **Cape du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 1 | Commun | Force 4–7, Prospection 2–4 | boutique 40 brumes<br>butin : Sergent de la milice 13 %, Milicien de Hautepierre 3 % | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
+| **Cape du Fouineur** *(Panoplie du Fouineur)* | 1 | Commun | Prospection 12–24 | boutique 40 brumes<br>butin : Rat-roi 6 %, Rat des galeries 2 % | Il trouve toujours quelque chose. Parfois même ce qu'il cherchait. |
+| **Cape du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 1 | Commun | Agilité 2–4, Perception 2–4, Prospection 2–4 | boutique 40 brumes<br>butin : Vieille Morille rancunière 12 %, Morille grincheuse 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
+| **Cape du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 1 | Commun | Intelligence 4–7, Prospection 2–4 | boutique 40 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
+| **Cape de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 3 | Peu commun | Force 8–12, Prospection 4–6 | boutique 120 brumes<br>butin : Défonceur de portes 13 %, Gobelin briseur 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
+| **Cape du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 3 | Peu commun | Force 4–7, Intelligence 4–7, Prospection 4–6 | boutique 120 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
+| **Cape du Chat Noir** *(Panoplie du Chat Noir)* | 3 | Peu commun | Agilité 4–7, Perception 4–7, Prospection 4–6 | boutique 120 brumes<br>butin : Chef de bande 13 %, Détrousseur des grands chemins 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
+| **Cape du Coup de Vent** *(Panoplie du Coup de Vent)* | 3 | Peu commun | Agilité 8–12, Prospection 4–6 | boutique 120 brumes<br>butin : Loup cendreux 4 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
+| **Cape du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 3 | Peu commun | Intelligence 8–12, Prospection 4–6 | boutique 120 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
+| **Cape du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 3 | Peu commun | Perception 8–12, Prospection 4–6 | boutique 120 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
+| **Cape de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 4 | Rare | Perception 14–20, Prospection 7–10 | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
+| **Cape de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 4 | Rare | Force 8–11, Intelligence 8–11, Prospection 7–10 | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
+| **Cape de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 4 | Rare | Agilité 14–20, Prospection 7–10 | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
+| **Cape du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 4 | Rare | Intelligence 14–20, Prospection 7–10 | boutique 350 brumes<br>butin : Marraine Cendrée 10 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
+| **Cape du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 4 | Rare | Agilité 8–11, Perception 8–11, Prospection 7–10 | boutique 350 brumes<br>butin : Chef de bande 8 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
+| **Cape du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 4 | Rare | Force 14–20, Prospection 7–10 | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
 
 ## Amulettes
 
-| Nom | Niv. | Rareté | Bonus | Conditions | Obtention | Description |
-|---|---|---|---|---|---|---|
-| **Amulette** | 1 | Commun | — | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Amulette de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 3 | Commun | Force 3–5, Intelligence 3–5 | — | boutique 40 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
-| **Amulette du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 3 | Commun | Perception 6–10 | — | boutique 40 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
-| **Amulette du Courant d'Air** *(Panoplie du Courant d'Air)* | 3 | Commun | Agilité 6–10 | — | boutique 40 brumes<br>butin : Grand cerf de la Lisière 8 %, Cerf enchanté 3 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
-| **Amulette du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 3 | Commun | Force 6–10 | — | boutique 40 brumes | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
-| **Amulette du Fouineur** *(Panoplie du Fouineur)* | 3 | Commun | Prospection 15–25 | — | boutique 40 brumes<br>butin : Rat-roi 6 %, Rat des galeries 2 % | Il trouve toujours quelque chose. Parfois même ce qu'il cherchait. |
-| **Amulette du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 3 | Commun | Agilité 3–5, Perception 3–5 | — | boutique 40 brumes<br>butin : Vieille Morille rancunière 12 %, Morille grincheuse 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
-| **Amulette du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 3 | Commun | Intelligence 6–10 | — | boutique 40 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
-| **Amulette de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 15 | Peu commun | Force 6–9, PA 1 | — | boutique 120 brumes<br>butin : Défonceur de portes 13 %, Gobelin briseur 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
-| **Amulette du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 15 | Peu commun | Force 3–5, Intelligence 3–5, PA 1 | — | boutique 120 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
-| **Amulette du Chat Noir** *(Panoplie du Chat Noir)* | 15 | Peu commun | Agilité 3–5, Perception 3–5, PA 1 | — | boutique 120 brumes<br>butin : Chef de bande 13 %, Détrousseur des grands chemins 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
-| **Amulette du Coup de Vent** *(Panoplie du Coup de Vent)* | 15 | Peu commun | Agilité 6–9, PA 1 | — | boutique 120 brumes<br>butin : Loup cendreux 4 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
-| **Amulette du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 15 | Peu commun | Intelligence 6–9, PA 1 | — | boutique 120 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
-| **Amulette du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 15 | Peu commun | Perception 6–9, PA 1 | — | boutique 120 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
-| **Amulette de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 30 | Rare | Perception 10–14, PA 1 | — | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
-| **Amulette de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 30 | Rare | Force 6–8, Intelligence 6–8, PA 1 | — | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
-| **Amulette de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 30 | Rare | Agilité 10–14, PA 1 | — | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
-| **Amulette du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 30 | Rare | Intelligence 10–14, PA 1 | — | boutique 350 brumes<br>butin : Marraine Cendrée 10 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
-| **Amulette du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 30 | Rare | Agilité 6–8, Perception 6–8, PA 1 | — | boutique 350 brumes<br>butin : Chef de bande 8 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
-| **Amulette du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 30 | Rare | Force 10–14, PA 1 | — | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
+| Nom | Palier | Rareté | Bonus | Obtention | Description |
+|---|---|---|---|---|---|
+| **Amulette** | 1 | Commun | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Amulette de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 1 | Commun | Force 3–5, Intelligence 3–5 | boutique 40 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
+| **Amulette du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 1 | Commun | Perception 6–10 | boutique 40 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
+| **Amulette du Courant d'Air** *(Panoplie du Courant d'Air)* | 1 | Commun | Agilité 6–10 | boutique 40 brumes<br>butin : Grand cerf de la Lisière 8 %, Cerf enchanté 3 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
+| **Amulette du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 1 | Commun | Force 6–10 | boutique 40 brumes | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
+| **Amulette du Fouineur** *(Panoplie du Fouineur)* | 1 | Commun | Prospection 15–25 | boutique 40 brumes<br>butin : Rat-roi 6 %, Rat des galeries 2 % | Il trouve toujours quelque chose. Parfois même ce qu'il cherchait. |
+| **Amulette du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 1 | Commun | Agilité 3–5, Perception 3–5 | boutique 40 brumes<br>butin : Vieille Morille rancunière 12 %, Morille grincheuse 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
+| **Amulette du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 1 | Commun | Intelligence 6–10 | boutique 40 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
+| **Amulette de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 3 | Peu commun | Force 6–9, PA 1 | boutique 120 brumes<br>butin : Défonceur de portes 13 %, Gobelin briseur 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
+| **Amulette du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 3 | Peu commun | Force 3–5, Intelligence 3–5, PA 1 | boutique 120 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
+| **Amulette du Chat Noir** *(Panoplie du Chat Noir)* | 3 | Peu commun | Agilité 3–5, Perception 3–5, PA 1 | boutique 120 brumes<br>butin : Chef de bande 13 %, Détrousseur des grands chemins 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
+| **Amulette du Coup de Vent** *(Panoplie du Coup de Vent)* | 3 | Peu commun | Agilité 6–9, PA 1 | boutique 120 brumes<br>butin : Loup cendreux 4 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
+| **Amulette du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 3 | Peu commun | Intelligence 6–9, PA 1 | boutique 120 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
+| **Amulette du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 3 | Peu commun | Perception 6–9, PA 1 | boutique 120 brumes<br>butin : Grande Tisseuse 13 %, Tisseuse de brume 3 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
+| **Amulette de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 4 | Rare | Perception 10–14, PA 1 | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
+| **Amulette de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 4 | Rare | Force 6–8, Intelligence 6–8, PA 1 | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
+| **Amulette de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 4 | Rare | Agilité 10–14, PA 1 | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
+| **Amulette du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 4 | Rare | Intelligence 10–14, PA 1 | boutique 350 brumes<br>butin : Marraine Cendrée 10 %, Cendrillon 2 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
+| **Amulette du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 4 | Rare | Agilité 6–8, Perception 6–8, PA 1 | boutique 350 brumes<br>butin : Chef de bande 8 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
+| **Amulette du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 4 | Rare | Force 10–14, PA 1 | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
 
 ## Anneaux
 
-| Nom | Niv. | Rareté | Bonus | Conditions | Obtention | Description |
-|---|---|---|---|---|---|---|
-| **Anneau** | 1 | Commun | — | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Anneau de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 3 | Commun | Force 1–3, Intelligence 1–3, Vitalité 3–6 | — | boutique 40 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
-| **Anneau du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 3 | Commun | Perception 3–6, Vitalité 3–6 | — | boutique 40 brumes<br>butin : Vampipistrelle comtesse 13 %, Vampipistrelle 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
-| **Anneau du Courant d'Air** *(Panoplie du Courant d'Air)* | 3 | Commun | Agilité 3–6, Vitalité 3–6 | — | boutique 40 brumes<br>butin : Frondeur vétéran 6 %, Gobelin frondeur 2 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
-| **Anneau du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 3 | Commun | Force 3–6, Vitalité 3–6 | — | boutique 40 brumes | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
-| **Anneau du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 3 | Commun | Agilité 1–3, Perception 1–3, Vitalité 3–6 | — | boutique 40 brumes<br>butin : Loup alpha 6 %, Loup des collines 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
-| **Anneau du Pressé** *(Panoplie du Pressé)* | 3 | Commun | Initiative 10–20, Dommages 1 | — | boutique 40 brumes<br>butin : Grouilleur ancestral 6 %, Grouilleur 2 % | Toujours le premier, jamais à l'heure. |
-| **Anneau du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 3 | Commun | Intelligence 3–6, Vitalité 3–6 | — | boutique 40 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
-| **Anneau de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 15 | Peu commun | Force 7–10, Vitalité 8–12 | — | boutique 120 brumes<br>butin : Troll gastronome 13 %, Troll des ponts 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
-| **Anneau du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 15 | Peu commun | Force 4–6, Intelligence 4–6, Vitalité 8–12 | — | boutique 120 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
-| **Anneau du Chat Noir** *(Panoplie du Chat Noir)* | 15 | Peu commun | Agilité 4–6, Perception 4–6, Vitalité 8–12 | — | boutique 120 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
-| **Anneau du Coup de Vent** *(Panoplie du Coup de Vent)* | 15 | Peu commun | Agilité 7–10, Vitalité 8–12 | — | boutique 120 brumes<br>butin : Corbac chef espion 13 %, Corbac espion 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
-| **Anneau du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 15 | Peu commun | Intelligence 7–10, Vitalité 8–12 | — | boutique 120 brumes<br>butin : Grouilleur de braise 4 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
-| **Anneau du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 15 | Peu commun | Perception 7–10, Vitalité 8–12 | — | boutique 120 brumes<br>butin : Arbre calciné 4 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
-| **Anneau de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 30 | Rare | Perception 12–17, Vitalité 15–22 | — | boutique 350 brumes<br>butin : Troll gastronome 8 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
-| **Anneau de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 30 | Rare | Force 7–9, Intelligence 7–9, Vitalité 15–22 | — | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
-| **Anneau de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 30 | Rare | Agilité 12–17, Vitalité 15–22 | — | boutique 350 brumes<br>butin : Corbac chef espion 8 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
-| **Anneau du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 30 | Rare | Intelligence 12–17, Vitalité 15–22 | — | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
-| **Anneau du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 30 | Rare | Agilité 7–9, Perception 7–9, Vitalité 15–22 | — | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
-| **Anneau du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 30 | Rare | Force 12–17, Vitalité 15–22 | — | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
+| Nom | Palier | Rareté | Bonus | Obtention | Description |
+|---|---|---|---|---|---|
+| **Anneau** | 1 | Commun | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Anneau de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 1 | Commun | Force 1–3, Intelligence 1–3, Vitalité 3–6 | boutique 40 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
+| **Anneau du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 1 | Commun | Perception 3–6, Vitalité 3–6 | boutique 40 brumes<br>butin : Vampipistrelle comtesse 13 %, Vampipistrelle 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
+| **Anneau du Courant d'Air** *(Panoplie du Courant d'Air)* | 1 | Commun | Agilité 3–6, Vitalité 3–6 | boutique 40 brumes<br>butin : Frondeur vétéran 6 %, Gobelin frondeur 2 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
+| **Anneau du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 1 | Commun | Force 3–6, Vitalité 3–6 | boutique 40 brumes | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
+| **Anneau du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 1 | Commun | Agilité 1–3, Perception 1–3, Vitalité 3–6 | boutique 40 brumes<br>butin : Loup alpha 6 %, Loup des collines 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
+| **Anneau du Pressé** *(Panoplie du Pressé)* | 1 | Commun | Initiative 10–20, Dommages 1 | boutique 40 brumes<br>butin : Grouilleur ancestral 6 %, Grouilleur 2 % | Toujours le premier, jamais à l'heure. |
+| **Anneau du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 1 | Commun | Intelligence 3–6, Vitalité 3–6 | boutique 40 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
+| **Anneau de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 3 | Peu commun | Force 7–10, Vitalité 8–12 | boutique 120 brumes<br>butin : Troll gastronome 13 %, Troll des ponts 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
+| **Anneau du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 3 | Peu commun | Force 4–6, Intelligence 4–6, Vitalité 8–12 | boutique 120 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
+| **Anneau du Chat Noir** *(Panoplie du Chat Noir)* | 3 | Peu commun | Agilité 4–6, Perception 4–6, Vitalité 8–12 | boutique 120 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
+| **Anneau du Coup de Vent** *(Panoplie du Coup de Vent)* | 3 | Peu commun | Agilité 7–10, Vitalité 8–12 | boutique 120 brumes<br>butin : Corbac chef espion 13 %, Corbac espion 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
+| **Anneau du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 3 | Peu commun | Intelligence 7–10, Vitalité 8–12 | boutique 120 brumes<br>butin : Grouilleur de braise 4 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
+| **Anneau du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 3 | Peu commun | Perception 7–10, Vitalité 8–12 | boutique 120 brumes<br>butin : Arbre calciné 4 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
+| **Anneau de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 4 | Rare | Perception 12–17, Vitalité 15–22 | boutique 350 brumes<br>butin : Troll gastronome 8 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
+| **Anneau de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 4 | Rare | Force 7–9, Intelligence 7–9, Vitalité 15–22 | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
+| **Anneau de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 4 | Rare | Agilité 12–17, Vitalité 15–22 | boutique 350 brumes<br>butin : Corbac chef espion 8 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
+| **Anneau du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 4 | Rare | Intelligence 12–17, Vitalité 15–22 | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
+| **Anneau du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 4 | Rare | Agilité 7–9, Perception 7–9, Vitalité 15–22 | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
+| **Anneau du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 4 | Rare | Force 12–17, Vitalité 15–22 | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
 
 ## Ceintures
 
-| Nom | Niv. | Rareté | Bonus | Conditions | Obtention | Description |
-|---|---|---|---|---|---|---|
-| **Ceinture** | 1 | Commun | — | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Ceinture de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 3 | Commun | Force 2–4, Intelligence 2–4, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
-| **Ceinture du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 3 | Commun | Perception 4–7, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Vampipistrelle comtesse 13 %, Vampipistrelle 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
-| **Ceinture du Courant d'Air** *(Panoplie du Courant d'Air)* | 3 | Commun | Agilité 4–7, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Frondeur vétéran 6 %, Gobelin frondeur 2 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
-| **Ceinture du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 3 | Commun | Force 4–7, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Sergent de la milice 13 %, Milicien de Hautepierre 3 % | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
-| **Ceinture du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 3 | Commun | Agilité 2–4, Perception 2–4, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Loup alpha 6 %, Loup des collines 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
-| **Ceinture du Pressé** *(Panoplie du Pressé)* | 3 | Commun | Initiative 10–20, Dommages 1–2 | — | boutique 40 brumes<br>butin : Grouilleur ancestral 6 %, Grouilleur 2 % | Toujours le premier, jamais à l'heure. |
-| **Ceinture du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 3 | Commun | Intelligence 4–7, Vitalité 5–10 | — | boutique 40 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
-| **Ceinture de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 15 | Peu commun | Force 8–12, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Troll gastronome 13 %, Troll des ponts 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
-| **Ceinture du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 15 | Peu commun | Force 4–7, Intelligence 4–7, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
-| **Ceinture du Chat Noir** *(Panoplie du Chat Noir)* | 15 | Peu commun | Agilité 4–7, Perception 4–7, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
-| **Ceinture du Coup de Vent** *(Panoplie du Coup de Vent)* | 15 | Peu commun | Agilité 8–12, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Corbac chef espion 13 %, Corbac espion 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
-| **Ceinture du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 15 | Peu commun | Intelligence 8–12, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Grouilleur de braise 4 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
-| **Ceinture du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 15 | Peu commun | Perception 8–12, Vitalité 12–18 | — | boutique 120 brumes<br>butin : Arbre calciné 4 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
-| **Ceinture de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 30 | Rare | Perception 14–20, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Troll gastronome 8 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
-| **Ceinture de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 30 | Rare | Force 8–11, Intelligence 8–11, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
-| **Ceinture de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 30 | Rare | Agilité 14–20, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Corbac chef espion 8 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
-| **Ceinture du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 30 | Rare | Intelligence 14–20, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
-| **Ceinture du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 30 | Rare | Agilité 8–11, Perception 8–11, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
-| **Ceinture du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 30 | Rare | Force 14–20, Vitalité 25–35 | — | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
+| Nom | Palier | Rareté | Bonus | Obtention | Description |
+|---|---|---|---|---|---|
+| **Ceinture** | 1 | Commun | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Ceinture de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 1 | Commun | Force 2–4, Intelligence 2–4, Vitalité 5–10 | boutique 40 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
+| **Ceinture du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 1 | Commun | Perception 4–7, Vitalité 5–10 | boutique 40 brumes<br>butin : Vampipistrelle comtesse 13 %, Vampipistrelle 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
+| **Ceinture du Courant d'Air** *(Panoplie du Courant d'Air)* | 1 | Commun | Agilité 4–7, Vitalité 5–10 | boutique 40 brumes<br>butin : Frondeur vétéran 6 %, Gobelin frondeur 2 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
+| **Ceinture du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 1 | Commun | Force 4–7, Vitalité 5–10 | boutique 40 brumes<br>butin : Sergent de la milice 13 %, Milicien de Hautepierre 3 % | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
+| **Ceinture du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 1 | Commun | Agilité 2–4, Perception 2–4, Vitalité 5–10 | boutique 40 brumes<br>butin : Loup alpha 6 %, Loup des collines 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
+| **Ceinture du Pressé** *(Panoplie du Pressé)* | 1 | Commun | Initiative 10–20, Dommages 1–2 | boutique 40 brumes<br>butin : Grouilleur ancestral 6 %, Grouilleur 2 % | Toujours le premier, jamais à l'heure. |
+| **Ceinture du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 1 | Commun | Intelligence 4–7, Vitalité 5–10 | boutique 40 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
+| **Ceinture de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 3 | Peu commun | Force 8–12, Vitalité 12–18 | boutique 120 brumes<br>butin : Troll gastronome 13 %, Troll des ponts 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
+| **Ceinture du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 3 | Peu commun | Force 4–7, Intelligence 4–7, Vitalité 12–18 | boutique 120 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
+| **Ceinture du Chat Noir** *(Panoplie du Chat Noir)* | 3 | Peu commun | Agilité 4–7, Perception 4–7, Vitalité 12–18 | boutique 120 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
+| **Ceinture du Coup de Vent** *(Panoplie du Coup de Vent)* | 3 | Peu commun | Agilité 8–12, Vitalité 12–18 | boutique 120 brumes<br>butin : Corbac chef espion 13 %, Corbac espion 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
+| **Ceinture du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 3 | Peu commun | Intelligence 8–12, Vitalité 12–18 | boutique 120 brumes<br>butin : Grouilleur de braise 4 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
+| **Ceinture du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 3 | Peu commun | Perception 8–12, Vitalité 12–18 | boutique 120 brumes<br>butin : Arbre calciné 4 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
+| **Ceinture de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 4 | Rare | Perception 14–20, Vitalité 25–35 | boutique 350 brumes<br>butin : Troll gastronome 8 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
+| **Ceinture de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 4 | Rare | Force 8–11, Intelligence 8–11, Vitalité 25–35 | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
+| **Ceinture de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 4 | Rare | Agilité 14–20, Vitalité 25–35 | boutique 350 brumes<br>butin : Corbac chef espion 8 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
+| **Ceinture du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 4 | Rare | Intelligence 14–20, Vitalité 25–35 | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
+| **Ceinture du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 4 | Rare | Agilité 8–11, Perception 8–11, Vitalité 25–35 | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
+| **Ceinture du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 4 | Rare | Force 14–20, Vitalité 25–35 | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
 
 ## Bottes
 
-| Nom | Niv. | Rareté | Bonus | Conditions | Obtention | Description |
-|---|---|---|---|---|---|---|
-| **Bottes** | 1 | Commun | — | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
-| **Bottes de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 3 | Commun | Force 1–3, Intelligence 1–3, Initiative 5–10 | — | boutique 40 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
-| **Bottes du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 3 | Commun | Perception 3–6, Initiative 5–10 | — | boutique 40 brumes<br>butin : Vampipistrelle comtesse 13 %, Vampipistrelle 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
-| **Bottes du Courant d'Air** *(Panoplie du Courant d'Air)* | 3 | Commun | Agilité 3–6, Initiative 5–10 | — | boutique 40 brumes<br>butin : Frondeur vétéran 6 %, Gobelin frondeur 2 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
-| **Bottes du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 3 | Commun | Force 3–6, Initiative 5–10 | — | boutique 40 brumes<br>butin : Sergent de la milice 13 %, Milicien de Hautepierre 3 % | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
-| **Bottes du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 3 | Commun | Agilité 1–3, Perception 1–3, Initiative 5–10 | — | boutique 40 brumes<br>butin : Loup alpha 6 %, Loup des collines 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
-| **Bottes du Pressé** *(Panoplie du Pressé)* | 3 | Commun | Initiative 15–25, Agilité 2–4 | — | boutique 40 brumes<br>butin : Grouilleur ancestral 6 %, Grouilleur 2 % | Toujours le premier, jamais à l'heure. |
-| **Bottes du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 3 | Commun | Intelligence 3–6, Initiative 5–10 | — | boutique 40 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
-| **Bottes de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 15 | Peu commun | Force 7–10, Initiative 25–40 | — | boutique 120 brumes<br>butin : Troll gastronome 13 %, Troll des ponts 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
-| **Bottes du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 15 | Peu commun | Force 4–6, Intelligence 4–6, Initiative 25–40 | — | boutique 120 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
-| **Bottes du Chat Noir** *(Panoplie du Chat Noir)* | 15 | Peu commun | Agilité 4–6, Perception 4–6, Initiative 25–40 | — | boutique 120 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
-| **Bottes du Coup de Vent** *(Panoplie du Coup de Vent)* | 15 | Peu commun | Agilité 7–10, Initiative 25–40 | — | boutique 120 brumes<br>butin : Corbac chef espion 13 %, Corbac espion 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
-| **Bottes du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 15 | Peu commun | Intelligence 7–10, Initiative 25–40 | — | boutique 120 brumes<br>butin : Grouilleur de braise 4 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
-| **Bottes du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 15 | Peu commun | Perception 7–10, Initiative 25–40 | — | boutique 120 brumes<br>butin : Arbre calciné 4 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
-| **Bottes de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 30 | Rare | Perception 10–14, PM 1 | — | boutique 350 brumes<br>butin : Troll gastronome 8 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
-| **Bottes de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 30 | Rare | Force 6–8, Intelligence 6–8, PM 1 | — | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
-| **Bottes de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 30 | Rare | Agilité 10–14, PM 1 | — | boutique 350 brumes<br>butin : Corbac chef espion 8 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
-| **Bottes du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 30 | Rare | Intelligence 10–14, PM 1 | — | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
-| **Bottes du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 30 | Rare | Agilité 6–8, Perception 6–8, PM 1 | — | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
-| **Bottes du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 30 | Rare | Force 10–14, PM 1 | — | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
+| Nom | Palier | Rareté | Bonus | Obtention | Description |
+|---|---|---|---|---|---|
+| **Bottes** | 1 | Commun | — | forgé à l'enclume (modèle de la forge) | Objet forgé à l'enclume. |
+| **Bottes de l'Enfant de Chœur** *(Panoplie de l'Enfant de Chœur)* | 1 | Commun | Force 1–3, Intelligence 1–3, Initiative 5–10 | boutique 40 brumes<br>butin : Abatteur en chef 13 %, Bûcheron de Brumerive 3 % | Immaculé, béni, repassé. On se demande comment il reste aussi propre en combat. |
+| **Bottes du Bonhomme de Neige** *(Panoplie du Bonhomme de Neige)* | 1 | Commun | Perception 3–6, Initiative 5–10 | boutique 40 brumes<br>butin : Vampipistrelle comtesse 13 %, Vampipistrelle 3 % | Frais toute l'année. Ne pas porter près d'un feu de camp, ni d'un pyromane, même repenti. |
+| **Bottes du Courant d'Air** *(Panoplie du Courant d'Air)* | 1 | Commun | Agilité 3–6, Initiative 5–10 | boutique 40 brumes<br>butin : Frondeur vétéran 6 %, Gobelin frondeur 2 % | On ne le voit pas arriver. On le sent passer, surtout dans le dos. |
+| **Bottes du Forgeron Hargneux** *(Panoplie du Forgeron Hargneux)* | 1 | Commun | Force 3–6, Initiative 5–10 | boutique 40 brumes<br>butin : Sergent de la milice 13 %, Milicien de Hautepierre 3 % | Coulé dans la même fonte que l'enclume du forgeron. Et dans la même humeur. |
+| **Bottes du Mauvais Œil** *(Panoplie du Mauvais Œil)* | 1 | Commun | Agilité 1–3, Perception 1–3, Initiative 5–10 | boutique 40 brumes<br>butin : Loup alpha 6 %, Loup des collines 2 % | Porte malheur à tout le monde, sauf à son propriétaire. Pour l'instant. |
+| **Bottes du Pressé** *(Panoplie du Pressé)* | 1 | Commun | Initiative 15–25, Agilité 2–4 | boutique 40 brumes<br>butin : Grouilleur ancestral 6 %, Grouilleur 2 % | Toujours le premier, jamais à l'heure. |
+| **Bottes du Pyromane Repenti** *(Panoplie du Pyromane Repenti)* | 1 | Commun | Intelligence 3–6, Initiative 5–10 | boutique 40 brumes<br>butin : Contremaître en chef 13 %, Contremaître zélé 3 % | Il a juré de ne plus rien brûler. Ses vêtements, eux, n'ont rien juré. |
+| **Bottes de l'Enclume Rancunière** *(Panoplie de l'Enclume Rancunière)* | 3 | Peu commun | Force 7–10, Initiative 25–40 | boutique 120 brumes<br>butin : Troll gastronome 13 %, Troll des ponts 3 % | Forgée par un forgeron qui n'a jamais digéré qu'on lui demande un rabais. |
+| **Bottes du Bedeau Zélé** *(Panoplie du Bedeau Zélé)* | 3 | Peu commun | Force 4–6, Intelligence 4–6, Initiative 25–40 | boutique 120 brumes<br>butin : Pillard émérite 13 %, Gobelin pillard 3 % | Il sonne les cloches à l'heure, mouche les cierges à l'heure et frappe les hérétiques à l'heure. |
+| **Bottes du Chat Noir** *(Panoplie du Chat Noir)* | 3 | Peu commun | Agilité 4–6, Perception 4–6, Initiative 25–40 | boutique 120 brumes<br>butin : Grand Épouvantail 13 %, Épouvantail démotivé 3 % | Elle vous croise la route à chaque pas. Vos ennemis, eux, n'ont plus aucune chance. |
+| **Bottes du Coup de Vent** *(Panoplie du Coup de Vent)* | 3 | Peu commun | Agilité 7–10, Initiative 25–40 | boutique 120 brumes<br>butin : Corbac chef espion 13 %, Corbac espion 3 % | Taillée pour aller vite. Les boutons, eux, sont partis devant. |
+| **Bottes du Pyromane Récidiviste** *(Panoplie du Pyromane Récidiviste)* | 3 | Peu commun | Intelligence 7–10, Initiative 25–40 | boutique 120 brumes<br>butin : Grouilleur de braise 4 % | Il avait juré de ne plus rien brûler. Il a tenu trois semaines. Ses vêtements l'avaient prévenu. |
+| **Bottes du Yéti Frileux** *(Panoplie du Yéti Frileux)* | 3 | Peu commun | Perception 7–10, Initiative 25–40 | boutique 120 brumes<br>butin : Arbre calciné 4 % | Le yéti la portait par-dessus sa fourrure, avec une écharpe. Il avait quand même froid. |
+| **Bottes de l'Hiver Qui Vient** *(Panoplie de l'Hiver Qui Vient)* | 4 | Rare | Perception 10–14, PM 1 | boutique 350 brumes<br>butin : Troll gastronome 8 % | On l'annonce depuis des années. Il est enfin arrivé, et il a apporté ses affaires. |
+| **Bottes de l'Inquisiteur Bienveillant** *(Panoplie de l'Inquisiteur Bienveillant)* | 4 | Rare | Force 6–8, Intelligence 6–8, PM 1 | boutique 350 brumes<br>butin : Grondin, Bélier de la Brèche 8 % | Il pose ses questions gentiment. Puis il insiste. Toujours avec bienveillance. |
+| **Bottes de la Tornade Mal Lunée** *(Panoplie de la Tornade Mal Lunée)* | 4 | Rare | Agilité 10–14, PM 1 | boutique 350 brumes<br>butin : Corbac chef espion 8 % | Elle se lève du mauvais pied et emporte tout le monde avec elle. |
+| **Bottes du Dragon Retraité** *(Panoplie du Dragon Retraité)* | 4 | Rare | Intelligence 10–14, PM 1 | boutique 350 brumes<br>butin : Le Souverain Cendré 8 % | La garde-robe d'un dragon parti à la retraite. Il touche une pension en or et ne crache plus que sur la météo. |
+| **Bottes du Porte-Malheur** *(Panoplie du Porte-Malheur)* | 4 | Rare | Agilité 6–8, Perception 6–8, PM 1 | boutique 350 brumes<br>butin : Gargouille de la Grande Porte 10 %, Gargouille 2 % | Tout ce qui peut mal tourner tourne mal. Pour les autres, surtout. |
+| **Bottes du Seigneur des Enclumes** *(Panoplie du Seigneur des Enclumes)* | 4 | Rare | Force 10–14, PM 1 | boutique 350 brumes<br>butin : Olifant-tour 10 %, Olifant de guerre 2 % | Une enclume pour les gouverner toutes. Et dans le métal, les marteler. |
 
 ## Ressources
 
-| Nom | Niv. | Rareté | Forge | Obtention | Description |
+| Nom | Palier | Rareté | Forge | Obtention | Description |
 |---|---|---|---|---|---|
 | **Abreuvoir** | 1 | Commun | — | boutique 4 brumes | Un baquet d'eau claire, au début. Posé à l'enclos, il accélère le dressage. |
 | **Aile de vampipistrelle** | 1 | Commun | +1 Force, cuir | boutique 4 brumes<br>butin : Vampipistrelle comtesse 88 %, Vampipistrelle 55 % | Fine comme du papier, solide comme du cuir, et elle sent la cave. |
 | **Bandeau de braillard** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Grand Gueulard 90 %, Apprenti braillard 55 % | Il empêche la sueur de couler dans les yeux pendant qu'on crie. |
 | **Bave de limace** | 1 | Commun | +1 Perception | boutique 4 brumes<br>butin : Limace reine 90 %, Limace gourmande 60 % | Froide, gluante et étrangement brillante. Les Mycéliens la détestent. |
 | **Bec de colombe** | 1 | Rare | +3 Dommages Sacré | butin : Colombe baptiste 10 % | Il a béni bien des crânes. |
-| **Blé** | 1 | Commun | — | boutique 4 brumes<br>Agriculteur : Blé niv. 1 | Du blé. Les humains en font du pain, les gobelins des projectiles. |
+| **Blé** | 1 | Commun | — | boutique 4 brumes<br>Agriculteur : Blé, palier 1 | Du blé. Les humains en font du pain, les gobelins des projectiles. |
 | **Bois de cerf enchanté** | 1 | Peu commun | +1 Intelligence | boutique 12 brumes<br>butin : Grand cerf de la Lisière 60 %, Cerf enchanté 20 % | Une ramure qui murmure quand le vent passe. |
-| **Bois de chêne** | 1 | Peu commun | +1 Force, bois | boutique 12 brumes<br>Bûcheron : Chêne niv. 3 | Dur comme une tête de nain, et presque aussi vieux. |
-| **Bois de frêne** | 1 | Commun | +1 Agilité, bois | boutique 4 brumes<br>Bûcheron : Frêne niv. 1 | Souple et droit. Les elfes en font des arcs, les humains des manches de pioche. |
+| **Bois de chêne** | 1 | Peu commun | +1 Force, bois | boutique 12 brumes<br>Bûcheron : Chêne, palier 3 | Dur comme une tête de nain, et presque aussi vieux. |
+| **Bois de frêne** | 1 | Commun | +1 Agilité, bois | boutique 4 brumes<br>Bûcheron : Frêne, palier 1 | Souple et droit. Les elfes en font des arcs, les humains des manches de pioche. |
 | **Braise vive** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Grande Étincelle 60 %, Étincelle folle 15 % | Elle ne s'éteint jamais. Elle boude, parfois. |
 | **Brosse** | 1 | Commun | — | boutique 4 brumes | Pour les plumes. L'ampa adore, l'éleveur un peu moins. Posée à l'enclos, elle accélère le dressage. |
 | **Caillou de fronde** | 1 | Commun | +1 Perception | boutique 4 brumes<br>butin : Frondeur vétéran 90 %, Gobelin frondeur 60 % | Un caillou. Rond. Réglementaire, d'après le gobelin qui le tenait. |
@@ -222,45 +222,45 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Carnet de factures** | 1 | Peu commun | +1 Intelligence | boutique 12 brumes<br>butin : Contrôleur des Poids et Mesures 60 %, Apprenti mineur 15 % | Toutes adressées à « Monsieur Quelqu'un ». Toutes impayées. |
 | **Chapeau de morille** | 1 | Commun | +1 Intelligence | boutique 4 brumes<br>butin : Vieille Morille rancunière 90 %, Morille grincheuse 60 %<br>« Des champignons qui insultent » : sur Morille grincheuse, Vieille Morille rancunière (50 %) | Alvéolé, parfumé, vexé. Il continue de bouder même détaché. |
 | **Chapeau de vesse** | 1 | Peu commun | +1 Agilité | boutique 12 brumes<br>butin : Pied-de-Mouton ancestral 60 %, Vesse-de-loup bavarde 15 % | Il fait « pouf » quand on appuie dessus. Personne ne résiste. |
-| **Chêne des Anciens** | 1 | Rare | +1 % Résistance Acier, bois | Bûcheron : Chêne niv. 3, récolte rare | Une bûche si vieille qu'elle se souvient de l'Âge de l'Aube. Elle refuse d'en parler. |
+| **Chêne des Anciens** | 1 | Rare | +1 % Résistance Acier, bois | Bûcheron : Chêne, palier 3, récolte rare | Une bûche si vieille qu'elle se souvient de l'Âge de l'Aube. Elle refuse d'en parler. |
 | **Cloche de poche** | 1 | Peu commun | +1 Perception | boutique 12 brumes<br>butin : Grand Gueulard 60 %, Apprenti braillard 15 % | Pour s'entraîner à crier plus fort qu'elle. Elle a perdu. |
 | **Corne spiralée** | 1 | Peu commun | +1 Perception | boutique 12 brumes<br>butin : Grand Bélier Corne-de-Brume 60 %, Bélier des cimes 15 % | En y collant l'oreille, on entend le vent. Et un bêlement lointain. |
 | **Croc de loup** | 1 | Commun | +1 Perception | boutique 4 brumes<br>butin : Loup alpha 90 %, Loup des collines 50 % | Pointu, un peu baveux. Les forgerons en raffolent pour une raison qu'ils gardent pour eux. |
-| **Cuivre vert-de-gris** | 1 | Rare | +1 Dommages Flamme, minerai | Mineur : Cuivre niv. 1, récolte rare | Un cuivre qui a pris l'air pendant un siècle. Il a de la patine, et de l'opinion. |
-| **Cœur de frêne** | 1 | Rare | +1 % Résistance Tempête, bois | Bûcheron : Frêne niv. 1, récolte rare | Le centre d'un frêne qui a tenu trois tempêtes. Il en garde la souplesse, et la rancune. |
+| **Cuivre vert-de-gris** | 1 | Rare | +1 Dommages Flamme, minerai | Mineur : Cuivre, palier 1, récolte rare | Un cuivre qui a pris l'air pendant un siècle. Il a de la patine, et de l'opinion. |
+| **Cœur de frêne** | 1 | Rare | +1 % Résistance Tempête, bois | Bûcheron : Frêne, palier 1, récolte rare | Le centre d'un frêne qui a tenu trois tempêtes. Il en garde la souplesse, et la rancune. |
 | **Dent de rat** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Rat-roi 70 %, Rat des galeries 30 %<br>« Le dentier de Mamie Ratine » : sur Rat des galeries, Rat-roi (50 %) | Jaune, pointue, et encore un peu mordante. |
 | **Défense de goret** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Goret à trois défenses 60 %, Goret de braise 15 % | Une défense de goret. La troisième, celle de l'élite, vaut plus cher. |
 | **Esquille d'os** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Fémur du Général 90 %, Os errant 60 % | Un éclat d'os errant. Il cherche encore son squelette. |
 | **Essence** | 1 | Rare | — | **aucune** | Essence infusée à l'enclume : appliquée à un équipement, elle y ajoute sa caractéristique (ou renforce la ligne). |
-| **Fer météorique** | 1 | Rare | +1 Dommages Acier, minerai | Mineur : Fer niv. 3, récolte rare | Tombé du ciel il y a longtemps. Les gobelins disent que c'était une réclamation. |
+| **Fer météorique** | 1 | Rare | +1 Dommages Acier, minerai | Mineur : Fer, palier 3, récolte rare | Tombé du ciel il y a longtemps. Les gobelins disent que c'était une réclamation. |
 | **Feuille de papier** | 1 | Commun | — | boutique 4 brumes | Posée sur l'enclume, elle reçoit le patron de l'objet forgé. En attendant que l'agriculteur en fasse, les marchands la vendent. |
 | **Fiche de paie gobeline** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Frondeur vétéran 50 %, Gobelin frondeur 15 %<br>« Aux armes, citoyens (surtout vous) » : sur Gobelin frondeur, Frondeur vétéran (50 %)<br>« Fausse fiche de présence » : sur Gobelin frondeur, Frondeur vétéran (50 %) | « Salaire : 0. Primes : 0. Retenue pour usure de cailloux : 3. » Document historique. |
 | **Fragment indécis** | 1 | Commun | +1 Intelligence | boutique 4 brumes<br>butin : Grand Mal-Éclos 90 %, Élémentaire mal éclos 55 % | Un bout d'élémentaire qui change de couleur quand on ne le regarde pas. |
 | **Fumier** | 1 | Commun | — | **aucune** | Ce que rend l'enclos. Posé sur une ressource qui pousse dans une instance de métier, il divise par deux le temps qui reste. |
 | **Glande acide** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Grouilleur ancestral 50 %, Grouilleur 15 % | À manipuler avec des gants. Et une pince. Et de loin. |
-| **Goujon** | 1 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (goujon) niv. 1 | Petit, gris, et persuadé d'être un brochet. |
-| **Goujon doré** | 1 | Rare | — | Pêcheur : Remous (goujon) niv. 1, récolte rare | Un goujon qui a réussi. Il ne parle plus aux autres. |
+| **Goujon** | 1 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (goujon), palier 1 | Petit, gris, et persuadé d'être un brochet. |
+| **Goujon doré** | 1 | Rare | — | Pêcheur : Remous (goujon), palier 1, récolte rare | Un goujon qui a réussi. Il ne parle plus aux autres. |
 | **Griffe de taupe** | 1 | Commun | +1 Force | boutique 4 brumes<br>butin : Taupe contremaîtresse 90 %, Taupe-pioche 60 % | Plus solide qu'une pioche naine. Ne le dites pas aux nains. |
 | **Guano luisant** | 1 | Peu commun | +1 % Critique | boutique 12 brumes<br>butin : Vampipistrelle comtesse 48 %, Vampipistrelle 12 %<br>« Guano-culture » : sur Vampipistrelle, Vampipistrelle comtesse (50 %)<br>« Heures supplémentaires (non payées) » : sur Vampipistrelle, Vampipistrelle comtesse (50 %) | De l'or, d'après Gnark. De l'or qui sent mauvais, mais de l'or. |
 | **Laine d'agneau géant** | 1 | Commun | +1 Force | boutique 4 brumes<br>butin : Agneau-Montagne 90 %, Agneau géant 60 % | Assez pour un pull. Un pull de géant, donc un seul brin. |
 | **Larme de source** | 1 | Peu commun | +1 Perception | boutique 12 brumes<br>butin : Grand Mal-Éclos 60 %, Élémentaire mal éclos 15 % | Une goutte des quatre sources à la fois. Elle ne sait pas si elle est chaude ou froide. |
 | **Larme gelée** | 1 | Commun | +1 Perception | boutique 4 brumes<br>butin : Grande Pleureuse 90 %, Pleureuse de l'Ossuaire 55 % | Une larme de pleureuse. Elle ne fond jamais, elle non plus ne s'arrête pas. |
 | **Licol** | 1 | Commun | — | boutique 4 brumes | Une corde, un nœud, beaucoup d'optimisme. Il en faut un pour apprivoiser un monstre. En attendant que le Costumier en tresse, les marchands le vendent. |
-| **Lin** | 1 | Commun | +1 Prospection, tissu | boutique 4 brumes<br>Agriculteur : Lin niv. 3 | Fibre souple et bleutée : la base des chemises qui grattent. |
-| **Lin des fées** | 1 | Rare | +1 Portée, tissu | Agriculteur : Lin niv. 3, récolte rare | Si fin qu'on le voit à peine. Les elfes jurent l'avoir inventé. |
+| **Lin** | 1 | Commun | +1 Prospection, tissu | boutique 4 brumes<br>Agriculteur : Lin, palier 3 | Fibre souple et bleutée : la base des chemises qui grattent. |
+| **Lin des fées** | 1 | Rare | +1 Portée, tissu | Agriculteur : Lin, palier 3, récolte rare | Si fin qu'on le voit à peine. Les elfes jurent l'avoir inventé. |
 | **Mangeoire** | 1 | Commun | — | boutique 4 brumes | Une auge en bois. L'ampa y mange, donc il écoute. Posée à l'enclos, elle accélère le dressage. |
-| **Minerai de cuivre** | 1 | Commun | +1 Intelligence, minerai | boutique 4 brumes<br>Mineur : Cuivre niv. 1 | Ça brille un peu, ça verdit beaucoup. |
-| **Minerai de fer** | 1 | Peu commun | +1 Force, minerai | boutique 12 brumes<br>Mineur : Fer niv. 3 | Lourd, terne, indispensable. Comme un garde de Hautepierre. |
+| **Minerai de cuivre** | 1 | Commun | +1 Intelligence, minerai | boutique 4 brumes<br>Mineur : Cuivre, palier 1 | Ça brille un peu, ça verdit beaucoup. |
+| **Minerai de fer** | 1 | Peu commun | +1 Force, minerai | boutique 12 brumes<br>Mineur : Fer, palier 3 | Lourd, terne, indispensable. Comme un garde de Hautepierre. |
 | **Moelle fossile** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Fémur du Général 60 %, Os errant 15 % | Trois siècles d'âge. Toujours nourrissante, paraît-il. |
 | **Monture sauvage** | 1 | Rare | — | **aucune** | Une bête apprivoisée, pas encore dressée : elle vous suit, mais seulement quand elle l'a décidé. Il faudra la dresser à l'enclos avant de la monter. |
 | **Mucus épais** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Limace reine 60 %, Limace gourmande 15 % | Ça colle. Ça colle vraiment beaucoup. |
 | **Mèche de lampe** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Contrôleur des Poids et Mesures 90 %, Apprenti mineur 55 % | Elle grésille encore. Facturée à la minute d'éclairage. |
-| **Ortie** | 1 | Commun | — | boutique 4 brumes<br>Herboriste : Ortie niv. 1 | Elle pique. C'est sa façon de dire bonjour. |
-| **Ortie royale** | 1 | Rare | — | Herboriste : Ortie niv. 1, récolte rare | Elle pique avec distinction, et exige qu'on la cueille avec des gants brodés. |
+| **Ortie** | 1 | Commun | — | boutique 4 brumes<br>Herboriste : Ortie, palier 1 | Elle pique. C'est sa façon de dire bonjour. |
+| **Ortie royale** | 1 | Rare | — | Herboriste : Ortie, palier 1, récolte rare | Elle pique avec distinction, et exige qu'on la cueille avec des gants brodés. |
 | **Patron** | 1 | Peu commun | — | **aucune** | Patron d'un objet forgé : ses ressources, ses jets et ses effets. |
 | **Peau de loup** | 1 | Commun | +10 Initiative, cuir | boutique 4 brumes<br>butin : Loup alpha 70 %, Loup des collines 30 %<br>« Les moutons d'Alric » : sur Loup des collines, Loup alpha (50 %) | Chaude, souple, et presque pas trouée. |
-| **Perche** | 1 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (perche) niv. 3 | Rayée comme un garde de la Citadelle, et aussi aimable. |
-| **Perche arc-en-ciel** | 1 | Rare | — | Pêcheur : Remous (perche) niv. 3, récolte rare | Toutes les couleurs à la fois. Les elfes la trouvent vulgaire. |
+| **Perche** | 1 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (perche), palier 3 | Rayée comme un garde de la Citadelle, et aussi aimable. |
+| **Perche arc-en-ciel** | 1 | Rare | — | Pêcheur : Remous (perche), palier 3, récolte rare | Toutes les couleurs à la fois. Les elfes la trouvent vulgaire. |
 | **Plume de colombe** | 1 | Commun | +1 Force, +1 Intelligence | butin : Colombe baptiste 50 % | Blanche comme une âme avant le premier mensonge. |
 | **Poil scintillant** | 1 | Commun | +1 Force | boutique 4 brumes<br>butin : Grand cerf de la Lisière 90 %, Cerf enchanté 50 %<br>« L'ode au Grand Cerf » : sur Cerf enchanté, Grand cerf de la Lisière (50 %) | Il brille encore un peu dans le noir, comme le cerf qui l'a perdu. |
 | **Queue de rat** | 1 | Commun | +1 Prospection, cuir | boutique 4 brumes<br>butin : Rat-roi 90 %, Rat des galeries 60 %<br>« Objectifs de productivité » : sur Rat des galeries, Rat-roi (50 %) | Ne demandez pas à quoi ça sert. Les gobelins, eux, savent. |
@@ -271,23 +271,23 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Squelette de colombe** | 1 | Légendaire | +1 PM | butin : Colombe baptiste 0 % | Léger, si léger qu'il vole encore un peu. |
 | **Sève ancienne** | 1 | Rare | +1 Intelligence | boutique 35 brumes<br>butin : Arbre millénaire 40 %, Arbre vivant 10 %<br>« Les arbres sont nerveux » : sur Arbre vivant, Arbre millénaire (50 %) | Ambrée, épaisse, plus vieille que Brumerive. |
 | **Toison crépitante** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Grand Bélier Corne-de-Brume 90 %, Bélier des cimes 55 % | Elle grésille encore. Ne la portez pas sous l'orage. |
-| **Trèfle** | 1 | Commun | — | boutique 4 brumes<br>Herboriste : Trèfle niv. 3 | Trois feuilles. Toujours trois. On a compté. |
-| **Trèfle à quatre feuilles** | 1 | Rare | — | Herboriste : Trèfle niv. 3, récolte rare | La chance en personne. Elle a pourtant mis du temps à se montrer. |
+| **Trèfle** | 1 | Commun | — | boutique 4 brumes<br>Herboriste : Trèfle, palier 3 | Trois feuilles. Toujours trois. On a compté. |
+| **Trèfle à quatre feuilles** | 1 | Rare | — | Herboriste : Trèfle, palier 3, récolte rare | La chance en personne. Elle a pourtant mis du temps à se montrer. |
 | **Velours de taupe** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Taupe contremaîtresse 60 %, Taupe-pioche 15 % | Doux comme la terre meuble. Sent aussi la terre meuble. |
 | **Voile de deuil** | 1 | Peu commun | +4 Vitalité | boutique 12 brumes<br>butin : Grande Pleureuse 60 %, Pleureuse de l'Ossuaire 15 % | Noir, léger, et toujours un peu humide. |
 | **Écorce vivante** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Arbre millénaire 90 %, Arbre vivant 60 % | Elle bouge encore un peu. C'est normal, paraît-il. |
-| **Épi doré** | 1 | Rare | — | Agriculteur : Blé niv. 1, récolte rare | Un épi qui brille au soleil. Personne ne sait s'il se mange ou s'il se porte. |
+| **Épi doré** | 1 | Rare | — | Agriculteur : Blé, palier 1, récolte rare | Un épi qui brille au soleil. Personne ne sait s'il se mange ou s'il se porte. |
 | **Épouvantail** | 1 | Commun | — | boutique 4 brumes | Il ne fait peur à personne, mais l'ampa s'habitue aux silhouettes. Posé à l'enclos, il accélère le dressage. |
 | **Étincelle captive** | 1 | Commun | +1 Agilité | boutique 4 brumes<br>butin : Grande Étincelle 90 %, Étincelle folle 60 % | Elle saute dans le bocal. Ne l'ouvrez pas près des cheveux. |
-| **Avoine** | 2 | Commun | — | boutique 4 brumes<br>Agriculteur : Avoine niv. 8 | Les chevaux en raffolent, les aventuriers s'en contentent. |
-| **Avoine du Champion** | 2 | Rare | — | Agriculteur : Avoine niv. 8, récolte rare | Un cheval en a mangé une fois. Il a gagné une course qu'il ne courait pas. |
+| **Avoine** | 2 | Commun | — | boutique 4 brumes<br>Agriculteur : Avoine, palier 8 | Les chevaux en raffolent, les aventuriers s'en contentent. |
+| **Avoine du Champion** | 2 | Rare | — | Agriculteur : Avoine, palier 8, récolte rare | Un cheval en a mangé une fois. Il a gagné une course qu'il ne courait pas. |
 | **Bec d'ampa brun** | 2 | Rare | +2 Intelligence, +2 Agilité | butin : Grand ampa brun 30 %, Ampa brun 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
 | **Bec d'ampa cramoisi** | 2 | Rare | +2 Force, +2 Perception | butin : Grand ampa cramoisi 30 %, Ampa cramoisi 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
 | **Bec d'ampa empire** | 2 | Rare | +2 Agilité, +2 Perception | butin : Grand ampa empire 30 %, Ampa empire 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
 | **Bec d'ampa ocre** | 2 | Rare | +2 Intelligence, +2 Force | butin : Grand ampa ocre 30 %, Ampa ocre 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
 | **Bec d'ampa roux** | 2 | Rare | +2 Intelligence, +2 Perception | butin : Grand ampa roux 30 %, Ampa roux 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
 | **Bec d'ampa stratos** | 2 | Rare | +2 Force, +2 Agilité | butin : Grand ampa stratos 30 %, Ampa stratos 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
-| **Bois d'if** | 2 | Peu commun | +2 Perception, bois | boutique 12 brumes<br>Bûcheron : If niv. 8 | Sombre, souple, toxique. Les rôdeurs l'adorent, les chèvres beaucoup moins. |
+| **Bois d'if** | 2 | Peu commun | +2 Perception, bois | boutique 12 brumes<br>Bûcheron : If, palier 8 | Sombre, souple, toxique. Les rôdeurs l'adorent, les chèvres beaucoup moins. |
 | **Bon de coupe** | 2 | Peu commun | +2 Perception | boutique 12 brumes<br>butin : Abatteur en chef 48 %, Bûcheron de Brumerive 12 %<br>« Coupe rase » : sur Bûcheron de Brumerive, Abatteur en chef (50 %) | Autorisation de couper « quelques arbres ». Le mot « quelques » a été rayé. |
 | **Boulon tordu** | 2 | Commun | +2 Force | boutique 4 brumes<br>butin : Ferrailleur blindé 90 %, Ferrailleur orc 50 % | Un boulon de ferrailleur. Il a été droit, une fois, peut-être. |
 | **Certificat médical de paille** | 2 | Rare | +1 % Résistance Tempête | butin : Épouvantail en arrêt maladie 10 % | Signé par un médecin introuvable. Valable trois semaines, renouvelable. |
@@ -311,13 +311,13 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Galet de source** | 2 | Commun | +2 Force | boutique 4 brumes<br>butin : Gardien du Puits 90 %, Gardien de source 50 % | Poli par les quatre éléments. Très dur, très lisse, très fier. |
 | **Glaive brisé d'ange** | 2 | Rare | +3 Dommages Acier | butin : Ange 12 % | La paix, oui, mais armée. |
 | **Gnôle de raid** | 2 | Commun | +2 Force | boutique 4 brumes<br>butin : Défonceur de portes 88 %, Gobelin briseur 55 % | Désinfecte, dégraisse, décape. Se boit aussi, paraît-il. |
-| **If funèbre** | 2 | Rare | +1 % Résistance Givre, bois | Bûcheron : If niv. 8, récolte rare | Il pousse près des tombes. Les archers l'adorent ; les fossoyeurs, moins. |
+| **If funèbre** | 2 | Rare | +1 % Résistance Givre, bois | Bûcheron : If, palier 8, récolte rare | Il pousse près des tombes. Les archers l'adorent ; les fossoyeurs, moins. |
 | **Lame de la faux du Père Fauchard** | 2 | Rare | +1 Dommages Tempête | butin : Père Fauchard, Épouvantail en chef 15 % | Aiguisée tous les dimanches, par principe. |
 | **Louche de Krasbouk** | 2 | Rare | +8 Vitalité | boutique 35 brumes<br>butin : Krasbouk, Chef de Raid (syndiqué) 90 % | Elle a servi la soupe et assommé des héros. Parfois les deux. |
 | **Maillon de cotte** | 2 | Commun | +2 Intelligence | boutique 4 brumes<br>butin : Sergent de la milice 80 %, Milicien de Hautepierre 50 % | Un anneau de cotte de mailles. Il en faut beaucoup pour faire une cotte, et un milicien pour la remplir. |
-| **Menthe glaciale** | 2 | Rare | — | Herboriste : Menthe niv. 8, récolte rare | Une feuille et l'haleine gèle. Les dragons la détestent. |
-| **Menthe poivrée** | 2 | Commun | — | boutique 4 brumes<br>Herboriste : Menthe niv. 8 | Fraîche au nez, brûlante au palais. Indécise, comme un elfe au marché. |
-| **Minerai d'étain** | 2 | Commun | +2 Agilité, minerai | boutique 4 brumes<br>Mineur : Étain niv. 8 | Il crie quand on le tord. Si, si : écoutez bien. |
+| **Menthe glaciale** | 2 | Rare | — | Herboriste : Menthe, palier 8, récolte rare | Une feuille et l'haleine gèle. Les dragons la détestent. |
+| **Menthe poivrée** | 2 | Commun | — | boutique 4 brumes<br>Herboriste : Menthe, palier 8 | Fraîche au nez, brûlante au palais. Indécise, comme un elfe au marché. |
+| **Minerai d'étain** | 2 | Commun | +2 Agilité, minerai | boutique 4 brumes<br>Mineur : Étain, palier 8 | Il crie quand on le tord. Si, si : écoutez bien. |
 | **Motte d'humus** | 2 | Peu commun | +8 Vitalité | boutique 12 brumes<br>butin : Grand Réseau errant 50 %, Mycélium errant 12 % | De la terre riche, très riche. On y entend des rumeurs. |
 | **Mâchoire de Gorgrak** | 2 | Rare | +1 Dommages Flamme | boutique 35 brumes<br>butin : Gorgrak la Grande Gueule 100 % | Une mâchoire de rechange du chef. Elle claque encore toute seule. |
 | **Mèche de barbe du Doyen** | 2 | Rare | +1 Dommages Tempête | boutique 35 brumes<br>butin : Le Doyen Lentissime 100 % | Il a mis trois jours à remarquer qu'elle manquait. |
@@ -345,22 +345,22 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Sifflet de contremaître** | 2 | Commun | +2 Agilité | boutique 4 brumes<br>butin : Contremaître en chef 80 %, Contremaître zélé 50 %<br>« Le péage de Zibeline » : sur Contremaître zélé, Contremaître en chef (50 %) | Trois coups : au travail. Deux coups : plus vite. Un coup : vous êtes viré. |
 | **Soie de la Mère-Toile** | 2 | Rare | +1 PM | boutique 35 brumes<br>butin : La Mère-Toile 100 % | Un écheveau tissé depuis l'Âge de l'Aube. Elle n'a jamais fini un seul napperon. |
 | **Souffle en bouteille** | 2 | Commun | +2 Intelligence | boutique 4 brumes<br>butin : Grand Esprit des cimes 90 %, Esprit des bourrasques 50 % | Une bourrasque mise en bouteille. Ouvrez-la dehors. |
-| **Truite** | 2 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (truite) niv. 8 | Elle remonte le courant par principe. |
-| **Truite saumonée** | 2 | Rare | — | Pêcheur : Remous (truite) niv. 8, récolte rare | Elle se prend pour un saumon. On n'ose pas la contrarier. |
+| **Truite** | 2 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (truite), palier 8 | Elle remonte le courant par principe. |
+| **Truite saumonée** | 2 | Rare | — | Pêcheur : Remous (truite), palier 8, récolte rare | Elle se prend pour un saumon. On n'ose pas la contrarier. |
 | **Tôle noircie** | 2 | Peu commun | +8 Vitalité | boutique 12 brumes<br>butin : Ferrailleur blindé 50 %, Ferrailleur orc 12 % | Un morceau d'armure de récupération. Récupéré, puis récupéré encore. |
 | **Écho de la Rumeur** | 2 | Rare | +1 Dommages Givre | boutique 35 brumes<br>butin : La Rumeur 100 % | Un ragot condensé. Il répète sans fin quelque chose sur vous. |
 | **Écusson de milice** | 2 | Peu commun | +2 Force | boutique 12 brumes<br>butin : Sergent de la milice 48 %, Milicien de Hautepierre 12 %<br>« Inspection surprise » : sur Milicien de Hautepierre, Sergent de la milice (50 %) | Une tour blanche sur fond bleu. Les gobelins le collectionnent, les miliciens le regrettent. |
 | **Épaulette du Colonel** | 2 | Rare | +1 Dommages | boutique 35 brumes<br>butin : Le Colonel Ossature 100 % | Les galons d'un homme qui n'a jamais accepté d'être démobilisé. |
-| **Étain chantant** | 2 | Rare | +1 Dommages Tempête, minerai | Mineur : Étain niv. 8, récolte rare | Il crie quand on le plie. Les forgerons trouvent ça touchant ; les voisins, non. |
+| **Étain chantant** | 2 | Rare | +1 Dommages Tempête, minerai | Mineur : Étain, palier 8, récolte rare | Il crie quand on le plie. Les forgerons trouvent ça touchant ; les voisins, non. |
 | **Aile de Raphaël** | 3 | Rare | +10 Soins Sacré | butin : Archange Raphaël 10 % | Elle guérit tout, sauf l'orgueil. |
-| **Argent lunaire** | 3 | Rare | +2 Dommages Givre, minerai | Mineur : Argent niv. 15, récolte rare | Il brille même la nuit, surtout la nuit. Les loups le regardent bizarrement. |
+| **Argent lunaire** | 3 | Rare | +2 Dommages Givre, minerai | Mineur : Argent, palier 15, récolte rare | Il brille même la nuit, surtout la nuit. Les loups le regardent bizarrement. |
 | **Bec d'ampa cristal** | 3 | Rare | +1 Dégâts dévastateurs | butin : Grand ampa cristal 30 %, Ampa cristal 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
 | **Bec d'ampa onyx** | 3 | Rare | +1 Dégâts spectraux | butin : Grand ampa onyx 30 %, Ampa onyx 10 % | Crochu, jaune, et encore vexé. Les forgerons s'en servent ; les ampas s'en souviennent. |
-| **Bois de hêtre** | 3 | Peu commun | +3 Force, bois | boutique 12 brumes<br>Bûcheron : Hêtre niv. 15 | Blond, dur, régulier. On en fait des manches, des tables et des excuses. |
+| **Bois de hêtre** | 3 | Peu commun | +3 Force, bois | boutique 12 brumes<br>Bûcheron : Hêtre, palier 15 | Blond, dur, régulier. On en fait des manches, des tables et des excuses. |
 | **Bourse vide** | 3 | Commun | +30 Initiative | boutique 4 brumes<br>butin : Chef de bande 88 %, Détrousseur des grands chemins 55 % | Vide. Comme toutes celles qu'il a volées, apparemment. Il ne comprend pas non plus. |
 | **Braise de grouilleur** | 3 | Commun | +30 Initiative | boutique 4 brumes<br>butin : Grouilleur de braise 50 % | Il en crachait ; vous la ramassez. Chacun son métier. |
-| **Brochet** | 3 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (brochet) niv. 15 | Des dents partout. Il mord l'hameçon, puis le pêcheur. |
-| **Brochet centenaire** | 3 | Rare | — | Pêcheur : Remous (brochet) niv. 15, récolte rare | Il a mangé trois cannes à pêche et un pêcheur distrait. |
+| **Brochet** | 3 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (brochet), palier 15 | Des dents partout. Il mord l'hameçon, puis le pêcheur. |
+| **Brochet centenaire** | 3 | Rare | — | Pêcheur : Remous (brochet), palier 15, récolte rare | Il a mangé trois cannes à pêche et un pêcheur distrait. |
 | **Calice toujours ruisselant** | 3 | Rare | — | **aucune** | Remis par l'Archange Raphaël au sommet de la tour. Gravé sous le pied : « Un disciple aux trente brumes garde une coupe vide pour les visiteurs. Il sait déjà ce qu'il y versera. » |
 | **Carapace fumante** | 3 | Commun | +12 Vitalité | boutique 4 brumes<br>butin : Grouilleur de braise 50 % | Elle fume encore, comme son ancien propriétaire. |
 | **Carte au trésor douteuse** | 3 | Peu commun | +12 Vitalité | boutique 12 brumes<br>butin : Chef de bande 48 %, Détrousseur des grands chemins 12 % | Une croix rouge, une flèche, et la mention « à peu près par là ». |
@@ -373,9 +373,9 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Cœur d'ampa onyx** | 3 | Légendaire | +1 PM | butin : Grand ampa onyx 1 %, Ampa onyx 0 % | Il bat encore, au rythme d'une course. Ne le posez pas trop près de la porte. |
 | **Dent de troll** | 3 | Commun | +3 Intelligence | boutique 4 brumes<br>butin : Troll gastronome 88 %, Troll des ponts 55 %<br>« La recette du troll » : sur Troll des ponts, Troll gastronome (50 %) | Grosse comme un poing, jaune comme un vieux fromage. Le troll en a d'autres. |
 | **Glande incandescente** | 3 | Rare | +2 Dommages Flamme | boutique 35 brumes<br>butin : Grouilleur de braise 3 % | À ne pas presser à mains nues. |
-| **Hêtre centenaire** | 3 | Rare | +1 % Résistance Acier, bois | Bûcheron : Hêtre niv. 15, récolte rare | Cent ans de patience dans chaque cerne. Il se fend quand il l'a décidé. |
+| **Hêtre centenaire** | 3 | Rare | +1 % Résistance Acier, bois | Bûcheron : Hêtre, palier 15, récolte rare | Cent ans de patience dans chaque cerne. Il se fend quand il l'a décidé. |
 | **Message intercepté** | 3 | Peu commun | +3 Agilité | boutique 12 brumes<br>butin : Corbac chef espion 48 %, Corbac espion 12 %<br>« Messages interceptés » : sur Corbac espion, Corbac chef espion (40 %) | « Rapport n° 412 : RAS. Rapport n° 413 : toujours RAS. Rapport n° 414 : j'ai faim. » |
-| **Minerai d'argent** | 3 | Peu commun | +3 Perception, minerai | boutique 12 brumes<br>Mineur : Argent niv. 15 | Brillant, précieux, et mortel pour les choses qui ne devraient pas exister. |
+| **Minerai d'argent** | 3 | Peu commun | +3 Perception, minerai | boutique 12 brumes<br>Mineur : Argent, palier 15 | Brillant, précieux, et mortel pour les choses qui ne devraient pas exister. |
 | **Nœud de braise** | 3 | Rare | +2 Dommages Flamme | boutique 35 brumes<br>butin : Arbre calciné 3 % | Le cœur de l'arbre n'a pas fini de brûler. |
 | **Plume d'ampa cristal** | 3 | Rare | +1 % Dégâts dévastateurs | boutique 35 brumes<br>butin : Grand ampa cristal 60 %, Ampa cristal 25 % | Une plume cristal. Les éleveurs la reconnaissent à l'odeur, les autres à la couleur. |
 | **Plume d'ampa onyx** | 3 | Rare | +1 % Dégâts spectraux | boutique 35 brumes<br>butin : Grand ampa onyx 60 %, Ampa onyx 25 % | Une plume onyx. Les éleveurs la reconnaissent à l'odeur, les autres à la couleur. |
@@ -384,86 +384,86 @@ Prix de boutique : selon la rareté (revente à 25 %).
 | **Poil roussi** | 3 | Commun | +3 Force | boutique 4 brumes<br>butin : Loup cendreux 50 % | Sent le chien mouillé tombé dans un feu de camp. |
 | **Recette de troll** | 3 | Peu commun | +3 Perception | boutique 12 brumes<br>butin : Troll gastronome 48 %, Troll des ponts 12 %<br>« Droit de passage » : sur Troll des ponts, Troll gastronome (40 %)<br>« La recette du troll » : sur Troll des ponts, Troll gastronome (35 %) | « Aventurier rôti, trois façons. » Il manque la troisième, heureusement. |
 | **Sacré cœur de Raphaël** | 3 | Légendaire | +30 Soins | butin : Archange Raphaël 0 % | Un cœur qui soigne tout ce qu'il touche. |
-| **Sauge** | 3 | Commun | — | boutique 4 brumes<br>Herboriste : Sauge niv. 15 | La plante des sages. Elle ne rend pas sage, mais elle sent bon. |
-| **Sauge des Anciens** | 3 | Rare | — | Herboriste : Sauge niv. 15, récolte rare | Cueillie au pied d'une tour en ruine. Elle radote un peu. |
-| **Seigle** | 3 | Commun | — | boutique 4 brumes<br>Agriculteur : Seigle niv. 15 | Un grain sombre qui tient au corps et à la mâchoire. |
-| **Seigle ergoté** | 3 | Rare | — | Agriculteur : Seigle niv. 15, récolte rare | Taché de noir. À ne pas manger, à moins d'aimer les visions de troll dansant. |
+| **Sauge** | 3 | Commun | — | boutique 4 brumes<br>Herboriste : Sauge, palier 15 | La plante des sages. Elle ne rend pas sage, mais elle sent bon. |
+| **Sauge des Anciens** | 3 | Rare | — | Herboriste : Sauge, palier 15, récolte rare | Cueillie au pied d'une tour en ruine. Elle radote un peu. |
+| **Seigle** | 3 | Commun | — | boutique 4 brumes<br>Agriculteur : Seigle, palier 15 | Un grain sombre qui tient au corps et à la mâchoire. |
+| **Seigle ergoté** | 3 | Rare | — | Agriculteur : Seigle, palier 15, récolte rare | Taché de noir. À ne pas manger, à moins d'aimer les visions de troll dansant. |
 | **Sève brûlante** | 3 | Commun | +3 Agilité | boutique 4 brumes<br>butin : Arbre calciné 50 % | Coule vite, colle fort, brûle un peu. |
 | **Tunique déchirée de Raphaël** | 3 | Commun | +3 % Résistance Impie | butin : Archange Raphaël 55 % | L'Archange en a d'autres, il les fait laver au ciel. |
 | **Éclat de cendre** | 3 | Rare | +1 Portée | boutique 35 brumes<br>butin : Grondin, Bélier de la Brèche 100 %<br>« Authentiques fausses reliques » : sur Loup cendreux, Grouilleur de braise, Arbre calciné (30 %) | Un fragment noir qui brûle sans flamme. Les Corrompus en ont plein le corps. |
 | **Écorce calcinée** | 3 | Commun | +1 % Résistance Flamme | boutique 4 brumes<br>butin : Arbre calciné 50 % | Elle s'effrite en reproches. |
-| **Anguille des galeries** | 4 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (anguille des galeries) niv. 22 | Elle glisse entre les doigts et entre les lois du Syndicat. |
-| **Anguille électrique** | 4 | Rare | — | Pêcheur : Remous (anguille des galeries) niv. 22, récolte rare | Elle pique comme une ortie royale, mais en plus vexée. |
-| **Bois de malorme** | 4 | Rare | +4 Intelligence, bois | boutique 35 brumes<br>Bûcheron : Malorme niv. 22 | Un orme aux feuilles d'or. Les elfes jurent qu'ils l'ont vu en premier. |
-| **Chanvre** | 4 | Commun | +40 Initiative, tissu | boutique 4 brumes<br>Agriculteur : Chanvre niv. 22 | Fibre solide : cordes, licols, et sacs qui ne craquent pas. |
-| **Chanvre d'acier** | 4 | Rare | +1 Portée, tissu | Agriculteur : Chanvre niv. 22, récolte rare | Une corde tressée avec ça a déjà retenu un olifant. Il s'en souvient. |
+| **Anguille des galeries** | 4 | Commun | — | boutique 4 brumes<br>Pêcheur : Remous (anguille des galeries), palier 22 | Elle glisse entre les doigts et entre les lois du Syndicat. |
+| **Anguille électrique** | 4 | Rare | — | Pêcheur : Remous (anguille des galeries), palier 22, récolte rare | Elle pique comme une ortie royale, mais en plus vexée. |
+| **Bois de malorme** | 4 | Rare | +4 Intelligence, bois | boutique 35 brumes<br>Bûcheron : Malorme, palier 22 | Un orme aux feuilles d'or. Les elfes jurent qu'ils l'ont vu en premier. |
+| **Chanvre** | 4 | Commun | +40 Initiative, tissu | boutique 4 brumes<br>Agriculteur : Chanvre, palier 22 | Fibre solide : cordes, licols, et sacs qui ne craquent pas. |
+| **Chanvre d'acier** | 4 | Rare | +1 Portée, tissu | Agriculteur : Chanvre, palier 22, récolte rare | Une corde tressée avec ça a déjà retenu un olifant. Il s'en souvient. |
 | **Cuir d'olifant** | 4 | Commun | +16 Vitalité, cuir | boutique 4 brumes<br>butin : Olifant-tour 88 %, Olifant de guerre 55 % | Épais comme un mur de Hautepierre, et presque aussi gris. |
 | **Cœur de pierre** | 4 | Peu commun | +4 Intelligence | boutique 12 brumes<br>butin : Gargouille de la Grande Porte 48 %, Gargouille 12 % | Il bat une fois par heure. On ne sait pas pour qui. |
 | **Invitation au bal** | 4 | Peu commun | +4 Agilité | boutique 12 brumes<br>butin : Marraine Cendrée 48 %, Cendrillon 12 %<br>« Le bal des Cendrillons » : sur Cendrillon, Marraine Cendrée (50 %) | « Bal du Souverain, minuit. Tenue cendrée exigée. Les citrouilles ne sont pas admises. » |
 | **Ivoire d'olifant** | 4 | Peu commun | +40 Initiative | boutique 12 brumes<br>butin : Olifant-tour 48 %, Olifant de guerre 12 % | Un morceau de défense. On en fait des cors ; l'olifant n'a pas été consulté. |
-| **Malorme ensorcelée** | 4 | Rare | +1 % Résistance Flamme, bois | Bûcheron : Malorme niv. 22, récolte rare | Ses feuilles dorées chuchotent. Ce qu'elles disent n'est pas très gentil. |
-| **Obsidienne** | 4 | Rare | +4 Force, minerai | boutique 35 brumes<br>Mineur : Obsidienne niv. 22 | Verre de volcan. Elle coupe mieux que l'acier et se casse mieux que le verre. |
-| **Obsidienne sanglante** | 4 | Rare | +2 Dommages Acier, minerai | Mineur : Obsidienne niv. 22, récolte rare | Un verre noir veiné de rouge. Il coupe, et il a l'air content de couper. |
-| **Piment des forges** | 4 | Commun | — | boutique 4 brumes<br>Herboriste : Piment niv. 22 | Il pousse près des fours. Les forgerons s'en servent pour se réveiller. |
-| **Piment du Dragon** | 4 | Rare | — | Herboriste : Piment niv. 22, récolte rare | Croqué une fois par un gobelin. On l'a retrouvé de l'autre côté de la rivière. |
+| **Malorme ensorcelée** | 4 | Rare | +1 % Résistance Flamme, bois | Bûcheron : Malorme, palier 22, récolte rare | Ses feuilles dorées chuchotent. Ce qu'elles disent n'est pas très gentil. |
+| **Obsidienne** | 4 | Rare | +4 Force, minerai | boutique 35 brumes<br>Mineur : Obsidienne, palier 22 | Verre de volcan. Elle coupe mieux que l'acier et se casse mieux que le verre. |
+| **Obsidienne sanglante** | 4 | Rare | +2 Dommages Acier, minerai | Mineur : Obsidienne, palier 22, récolte rare | Un verre noir veiné de rouge. Il coupe, et il a l'air content de couper. |
+| **Piment des forges** | 4 | Commun | — | boutique 4 brumes<br>Herboriste : Piment, palier 22 | Il pousse près des fours. Les forgerons s'en servent pour se réveiller. |
+| **Piment du Dragon** | 4 | Rare | — | Herboriste : Piment, palier 22, récolte rare | Croqué une fois par un gobelin. On l'a retrouvé de l'autre côté de la rivière. |
 | **Éclat de gargouille** | 4 | Commun | +4 Perception | boutique 4 brumes<br>butin : Gargouille de la Grande Porte 88 %, Gargouille 55 % | Un morceau de gargouille. Il grimace encore. |
 | **Fragment de cendre** | 5 | Légendaire | +1 PA | boutique 250 brumes<br>butin : Le Souverain Cendré 100 % | Un éclat tiède de la couronne du Souverain Cendré. Il ne refroidit jamais. |
 
 ## Plans de forge
 
-| Nom | Niv. | Rareté | Forge | Obtention | Description |
+| Nom | Palier | Rareté | Forge | Obtention | Description |
 |---|---|---|---|---|---|
+| **Plan : Amulette-croc** | 1 | Rare | amulette « Amulette-croc » : 1 Minerai de cuivre, 3 Carapace de grouilleur, 2 Croc de loup | boutique 35 brumes | Plan de forge : Amulette-croc. Un croc de loup au bout d'une ficelle. Très à la mode chez les bergers. |
 | **Plan : Anneau de cuivre** | 1 | Rare | anneau « Anneau de cuivre » : 1 Minerai de cuivre, 3 Chapeau de morille, 2 Croc de loup | boutique 35 brumes | Plan de forge : Anneau de cuivre. Il verdit le doigt, mais il porte chance. |
 | **Plan : Arc de frêne** | 1 | Rare | arc « Arc de frêne » : 1 Minerai de cuivre, 1 Bois de frêne, 4 Dent de rat | boutique 35 brumes | Plan de forge : Arc de frêne. Taillé dans une branche de frêne par quelqu'un qui avait vu un arc une fois. |
+| **Plan : Bottes de marche** | 1 | Peu commun | bottes « Bottes de marche » : 3 Peau de loup, 3 Dent de rat | récompense de « Aux armes, citoyens (surtout vous) » | Plan de forge : Bottes de marche. Usées par mille chemins, dont une bonne moitié de raccourcis ratés. |
+| **Plan : Bottes de mousse** | 1 | Peu commun | bottes « Bottes de mousse » : 1 Peau de loup, 3 Croc de loup, 2 Glande acide | récompense de « Observer sans intervenir » | Plan de forge : Bottes de mousse. Douces, silencieuses, un peu humides. Les champignons poussent dessus si on ne marche pas assez. |
+| **Plan : Bottes feutrées** | 1 | Peu commun | bottes « Bottes feutrées » : 1 Peau de loup, 3 Dent de rat, 2 Queue de rat | récompense de « Objectifs de productivité » | Plan de forge : Bottes feutrées. Doublées de fourrure de rat. On marche sans bruit, et sans trop se poser de questions. |
 | **Plan : Bâton de novice** | 1 | Rare | baton « Bâton de novice » : 1 Minerai de cuivre, 1 Bois de frêne, 4 Chapeau de morille | boutique 35 brumes | Plan de forge : Bâton de novice. Un bâton. Les apprentis jurent qu'il est magique. Il est surtout en bois. |
+| **Plan : Cape d'écorce** | 1 | Peu commun | cape « Cape d'écorce » : 1 Poil scintillant, 3 Fiche de paie gobeline, 2 Caillou de fronde, 1 Lin | récompense de « Les arbres sont nerveux » | Plan de forge : Cape d'écorce. Elle pousse un peu chaque printemps. Prévoir une taille au-dessus. |
+| **Plan : Cape de vampipistrelle** | 1 | Peu commun | cape « Cape de vampipistrelle » : 1 Poil scintillant, 2 Écorce vivante, 2 Caillou de fronde, 1 Peau de loup, 1 Lin | récompense de « Heures supplémentaires (non payées) » | Plan de forge : Cape de vampipistrelle. Cousue d'ailes. On ne vole pas avec, mais on a l'air de pouvoir. |
+| **Plan : Cape en peau de loup** | 1 | Rare | cape « Cape en peau de loup » : 1 Poil scintillant, 2 Dent de rat, 2 Glande acide, 1 Peau de loup, 1 Lin | boutique 35 brumes | Plan de forge : Cape en peau de loup. Le loup n'en a plus besoin. |
+| **Plan : Casque cabossé** | 1 | Rare | coiffe « Casque cabossé » : 1 Poil scintillant, 3 Fiche de paie gobeline, 2 Aile de vampipistrelle, 1 Lin | boutique 35 brumes<br>récompense de « Inspection surprise » | Plan de forge : Casque cabossé. A appartenu à un garde de Hautepierre. Les bosses aussi. |
 | **Plan : Ceinture de corde** | 1 | Rare | ceinture « Ceinture de corde » : 1 Peau de loup, 5 Glande acide | boutique 35 brumes | Plan de forge : Ceinture de corde. Tient le pantalon. Mission accomplie. |
+| **Plan : Ceinturon riveté** | 1 | Peu commun | ceinture « Ceinturon riveté » : 1 Peau de loup, 3 Glande acide, 2 Carapace de grouilleur | récompense de « Le verger de Mère Pomponne » | Plan de forge : Ceinturon riveté. Une ceinture de cuir clouté. Tient le pantalon et le moral. |
+| **Plan : Chevalière du Cogneur** | 1 | Peu commun | anneau « Chevalière du Cogneur » : 1 Minerai de fer, 3 Spores grincheuses, 2 Aile de vampipistrelle | récompense de « Les ordres du raid » | Plan de forge : Chevalière du Cogneur. Un poing gravé, à l'envers pour qu'il s'imprime à l'endroit sur la joue d'en face. |
+| **Plan : Clé de la grange** | 1 | Commun | objet « Clé de la grange » : 3 Paille ensorcelée, 3 Caillou de fronde, 2 Croc de loup | boutique 4 brumes | Plan de forge : la clé de la Grange du Père Fauchard. Une clé par personne, le Père Fauchard tient à ses courants d'air. |
+| **Plan : Couronne de ramure** | 1 | Peu commun | coiffe « Couronne de ramure » : 1 Poil scintillant, 3 Queue de rat, 2 Bois de cerf enchanté, 1 Lin | récompense de « Coupe rase » | Plan de forge : Couronne de ramure. Tressée dans les bois d'un cerf enchanté. Les elfes trouvent ça déplacé. |
+| **Plan : Dague du Mauvais Œil** | 1 | Rare | dague « Dague du Mauvais Œil » : 1 Minerai de fer, 1 Bois de chêne, 2 Écorce vivante, 2 Caillou de fronde | boutique 35 brumes | Plan de forge : Dague du Mauvais Œil. L'œil sur la garde vous regarde. Il vous juge. Il a raison. |
+| **Plan : Masse cerclée** | 1 | Rare | masse « Masse cerclée » : 1 Minerai de fer, 1 Bois de chêne, 2 Aile de vampipistrelle, 2 Fiche de paie gobeline | boutique 35 brumes | Plan de forge : Masse cerclée. Du chêne, du fer, et l'intention bien arrêtée de cabosser quelque chose. |
 | **Plan : Sceptre de novice** | 1 | Rare | sceptre « Sceptre de novice » : 1 Minerai de cuivre, 1 Bois de frêne, 2 Chapeau de morille, 2 Carapace de grouilleur | boutique 35 brumes | Plan de forge : Sceptre de novice. Un bâton avec un soleil en laiton au bout. Le laiton a la foi, le bâton un peu moins. |
 | **Plan : Épée de fer** | 1 | Rare | epee « Épée de fer » : 1 Minerai de cuivre, 1 Bois de frêne, 4 Carapace de grouilleur | boutique 35 brumes | Plan de forge : Épée de fer. Une épée honnête. Ni légendaire, ni maudite, juste en fer. |
-| **Plan : Amulette-croc** | 2 | Rare | amulette « Amulette-croc » : 1 Minerai de cuivre, 3 Carapace de grouilleur, 2 Croc de loup | boutique 35 brumes | Plan de forge : Amulette-croc. Un croc de loup au bout d'une ficelle. Très à la mode chez les bergers. |
-| **Plan : Bottes de marche** | 2 | Peu commun | bottes « Bottes de marche » : 3 Peau de loup, 3 Dent de rat | récompense de « Aux armes, citoyens (surtout vous) » | Plan de forge : Bottes de marche. Usées par mille chemins, dont une bonne moitié de raccourcis ratés. |
-| **Plan : Bottes de mousse** | 2 | Peu commun | bottes « Bottes de mousse » : 1 Peau de loup, 3 Croc de loup, 2 Glande acide | récompense de « Observer sans intervenir » | Plan de forge : Bottes de mousse. Douces, silencieuses, un peu humides. Les champignons poussent dessus si on ne marche pas assez. |
-| **Plan : Bottes feutrées** | 2 | Peu commun | bottes « Bottes feutrées » : 1 Peau de loup, 3 Dent de rat, 2 Queue de rat | récompense de « Objectifs de productivité » | Plan de forge : Bottes feutrées. Doublées de fourrure de rat. On marche sans bruit, et sans trop se poser de questions. |
-| **Plan : Clé de la grange** | 2 | Commun | objet « Clé de la grange » : 3 Paille ensorcelée, 3 Caillou de fronde, 2 Croc de loup | boutique 4 brumes | Plan de forge : la clé de la Grange du Père Fauchard. Une clé par personne, le Père Fauchard tient à ses courants d'air. |
-| **Plan : Cape en peau de loup** | 3 | Rare | cape « Cape en peau de loup » : 1 Poil scintillant, 2 Dent de rat, 2 Glande acide, 1 Peau de loup, 1 Lin | boutique 35 brumes | Plan de forge : Cape en peau de loup. Le loup n'en a plus besoin. |
-| **Plan : Ceinturon riveté** | 3 | Peu commun | ceinture « Ceinturon riveté » : 1 Peau de loup, 3 Glande acide, 2 Carapace de grouilleur | récompense de « Le verger de Mère Pomponne » | Plan de forge : Ceinturon riveté. Une ceinture de cuir clouté. Tient le pantalon et le moral. |
-| **Plan : Casque cabossé** | 4 | Rare | coiffe « Casque cabossé » : 1 Poil scintillant, 3 Fiche de paie gobeline, 2 Aile de vampipistrelle, 1 Lin | boutique 35 brumes<br>récompense de « Inspection surprise » | Plan de forge : Casque cabossé. A appartenu à un garde de Hautepierre. Les bosses aussi. |
-| **Plan : Couronne de ramure** | 4 | Peu commun | coiffe « Couronne de ramure » : 1 Poil scintillant, 3 Queue de rat, 2 Bois de cerf enchanté, 1 Lin | récompense de « Coupe rase » | Plan de forge : Couronne de ramure. Tressée dans les bois d'un cerf enchanté. Les elfes trouvent ça déplacé. |
-| **Plan : Dague du Mauvais Œil** | 4 | Rare | dague « Dague du Mauvais Œil » : 1 Minerai de fer, 1 Bois de chêne, 2 Écorce vivante, 2 Caillou de fronde | boutique 35 brumes | Plan de forge : Dague du Mauvais Œil. L'œil sur la garde vous regarde. Il vous juge. Il a raison. |
-| **Plan : Masse cerclée** | 4 | Rare | masse « Masse cerclée » : 1 Minerai de fer, 1 Bois de chêne, 2 Aile de vampipistrelle, 2 Fiche de paie gobeline | boutique 35 brumes | Plan de forge : Masse cerclée. Du chêne, du fer, et l'intention bien arrêtée de cabosser quelque chose. |
-| **Plan : Cape d'écorce** | 5 | Peu commun | cape « Cape d'écorce » : 1 Poil scintillant, 3 Fiche de paie gobeline, 2 Caillou de fronde, 1 Lin | récompense de « Les arbres sont nerveux » | Plan de forge : Cape d'écorce. Elle pousse un peu chaque printemps. Prévoir une taille au-dessus. |
-| **Plan : Cape de vampipistrelle** | 5 | Peu commun | cape « Cape de vampipistrelle » : 1 Poil scintillant, 2 Écorce vivante, 2 Caillou de fronde, 1 Peau de loup, 1 Lin | récompense de « Heures supplémentaires (non payées) » | Plan de forge : Cape de vampipistrelle. Cousue d'ailes. On ne vole pas avec, mais on a l'air de pouvoir. |
-| **Plan : Chevalière du Cogneur** | 5 | Peu commun | anneau « Chevalière du Cogneur » : 1 Minerai de fer, 3 Spores grincheuses, 2 Aile de vampipistrelle | récompense de « Les ordres du raid » | Plan de forge : Chevalière du Cogneur. Un poing gravé, à l'envers pour qu'il s'imprime à l'endroit sur la joue d'en face. |
-| **Plan : Chapeau d'épouvantail** | 7 | Peu commun | coiffe « Chapeau d'épouvantail » : 1 Paille ensorcelée, 2 Citrouille grimaçante, 2 Sac de rapine, 1 Queue de rat, 1 Lin | récompense de « La grève des épouvantails » | Plan de forge : Chapeau d'épouvantail. Il ne fait plus peur aux corbeaux. Aux aventuriers non plus, mais il tient chaud. |
-| **Plan : Amulette-sifflet** | 11 | Peu commun | amulette « Amulette-sifflet » : 1 Minerai d'étain, 2 Copeaux de bois, 2 Sifflet de contremaître, 1 Crochet d'araignée | récompense de « Le péage de Zibeline » | Plan de forge : Amulette-sifflet. Un sifflet de contremaître porté en pendentif. Les gobelins sursautent quand vous respirez fort. |
-| **Plan : Cape de soie grise** | 11 | Peu commun | cape « Cape de soie grise » : 1 Fil de brume, 2 Registre des heures, 2 Crochet d'araignée, 1 Sac de rapine, 1 Lin | récompense de « Du fil de brume » | Plan de forge : Cape de soie grise. Tissée par les tisseuses de brume. Elle colle un peu, mais elle protège du froid et des regards. |
-| **Plan : Broche de la Lisière** | 12 | Peu commun | amulette « Broche de la Lisière » : 1 Minerai d'étain, 2 Médaille en chocolat, 2 Sifflet de contremaître, 1 Crochet d'araignée | récompense de « La Mère-Toile » | Plan de forge : Broche de la Lisière. Remise aux observateurs du conseil elfe. On ne l'a remise qu'une fois en trois siècles : à vous. |
-| **Plan : Carte du syndicat** | 12 | Peu commun | amulette « Carte du syndicat » : 1 Minerai d'étain, 2 Sifflet de contremaître, 2 Registre des heures, 1 Crochet d'araignée | récompense de « Le Balourd des Abîmes » | Plan de forge : Carte du syndicat. Carte de délégué provisoire du Syndicat des Travailleurs de Crasse-Roc. Donne droit à une pause par décennie. |
-| **Plan : Écharpe du Héros de Brumerive** | 12 | Peu commun | cape « Écharpe du Héros de Brumerive » : 1 Soie de la Mère-Toile, 2 Sac de rapine, 2 Gnôle de raid, 1 Médaille en chocolat, 1 Lin | récompense de « La palissade de Krasbouk » | Plan de forge : Écharpe du Héros de Brumerive. Brodée « Au héros de Brumerive » par le bourgmestre, qui en a commandé une pour lui aussi. Par précaution. |
-| **Plan : Amulette chantante** | 14 | Peu commun | amulette « Amulette chantante » : 1 Minerai d'étain, 2 Médaille en chocolat, 2 Crochet d'araignée, 1 Carte au trésor douteuse | récompense de « Notes d'observatrice » | Plan de forge : Amulette chantante. Étain chantant et if funèbre : elle fredonne des airs d'enterrement, juste assez faux. |
-| **Plan : Bottes de grand chemin** | 14 | Peu commun | bottes « Bottes de grand chemin » : 1 Aile de vampipistrelle, 2 Sifflet de contremaître, 2 Carte au trésor douteuse, 1 Bourse vide | récompense de « Le tampon officiel » | Plan de forge : Bottes de grand chemin. Elles connaissent toutes les routes, et surtout tous les fossés pour se cacher. |
-| **Plan : Cape de loup cendreux** | 15 | Peu commun | cape « Cape de loup cendreux » : 1 Soie de la Mère-Toile, 2 Sifflet de contremaître, 2 Carte au trésor douteuse, 1 Bourse vide, 1 Lin | récompense de « Le convoi de Brokk » | Plan de forge : Cape de loup cendreux. Elle sent le brûlé et ne sèche jamais vraiment. Le loup non plus, d'ailleurs. |
-| **Plan : Ceinture de troll** | 16 | Peu commun | ceinture « Ceinture de troll » : 1 Aile de vampipistrelle, 3 Carte au trésor douteuse, 2 Cendre tiède | récompense de « Droit de passage » | Plan de forge : Ceinture de troll. Une corde de pont, nouée deux fois. Elle fait trois fois votre tour de taille. |
-| **Plan : Heaume d'argent** | 20 | Peu commun | coiffe « Heaume d'argent » : 3 Plume de corbac, 2 Carte au trésor douteuse, 1 Crochet d'araignée, 1 Lin | récompense de « Messages interceptés » | Plan de forge : Heaume d'argent. Le casque des officiers de Hautepierre. Les miliciens le saluent par réflexe. |
-| **Plan : Ceinture d'écorce calcinée** | 21 | Peu commun | ceinture « Ceinture d'écorce calcinée » : 1 Aile de vampipistrelle, 2 Carte au trésor douteuse, 2 Plume de corbac, 1 Dent de troll | récompense de « Les arbres qui brûlent » | Plan de forge : Ceinture d'écorce calcinée. Elle craque à chaque pas et laisse un peu de cendre partout. Les aubergistes vous détestent. |
-| **Plan : Brassard du délégué** | 23 | Peu commun | amulette « Brassard du délégué » : 1 Obsidienne, 2 Message intercepté, 2 Éclat de gargouille, 1 Crochet d'araignée | récompense de « Le registre des sacrifiés » | Plan de forge : Brassard du délégué. Brassard rouge du Syndicat des Travailleurs de Crasse-Roc, section « préavis contre le Souverain lui-même ». |
-| **Plan : Insigne de la Vieille Garde** | 23 | Peu commun | amulette « Insigne de la Vieille Garde » : 1 Obsidienne, 2 Plume de corbac, 2 Carte au trésor douteuse, 1 Crochet d'araignée | récompense de « La vieille garde » | Plan de forge : Insigne de la Vieille Garde. Remis par un fantôme qui monte la garde depuis trois cents ans. Il ne l'a jamais quitté : il ne savait pas qu'on pouvait. |
-| **Plan : Feuille d'argent de l'ambassade** | 25 | Peu commun | anneau « Feuille d'argent de l'ambassade » : 1 Obsidienne, 2 Cœur de pierre, 2 Invitation au bal, 1 Crochet d'araignée | récompense de « Le bal des Cendrillons » | Plan de forge : Feuille d'argent de l'ambassade. Le sceau de l'ambassade elfe. On ne la remet qu'aux observateurs qui ont fini par intervenir. |
-| **Plan : Cape en cuir d'olifant** | 28 | Peu commun | cape « Cape en cuir d'olifant » : 3 Plume de corbac, 2 Cuir d'olifant, 1 Crochet d'araignée, 1 Chanvre | récompense de « Le Conseil des Peuples Libres » | Plan de forge : Cape en cuir d'olifant. Lourde, raide, increvable. On a l'air d'une tente, mais d'une tente blindée. |
-| **Plan : Éclat de l'Aube** | 30 | Peu commun | anneau « Éclat de l'Aube » : 1 Obsidienne, 1 Cuir d'olifant, 1 Plume de corbac, 1 Cœur de pierre, 1 Éclat de gargouille, 1 Invitation au bal | récompense de « La Brèche » | Plan de forge : Éclat de l'Aube. Un éclat de lumière tombé de la Brèche quand Grondin s'est effondré. Il brille comme une Relique. Ce n'en est pas une. Pas encore. |
+| **Plan : Amulette-sifflet** | 2 | Peu commun | amulette « Amulette-sifflet » : 1 Minerai d'étain, 2 Copeaux de bois, 2 Sifflet de contremaître, 1 Crochet d'araignée | récompense de « Le péage de Zibeline » | Plan de forge : Amulette-sifflet. Un sifflet de contremaître porté en pendentif. Les gobelins sursautent quand vous respirez fort. |
+| **Plan : Broche de la Lisière** | 2 | Peu commun | amulette « Broche de la Lisière » : 1 Minerai d'étain, 2 Médaille en chocolat, 2 Sifflet de contremaître, 1 Crochet d'araignée | récompense de « La Mère-Toile » | Plan de forge : Broche de la Lisière. Remise aux observateurs du conseil elfe. On ne l'a remise qu'une fois en trois siècles : à vous. |
+| **Plan : Cape de soie grise** | 2 | Peu commun | cape « Cape de soie grise » : 1 Fil de brume, 2 Registre des heures, 2 Crochet d'araignée, 1 Sac de rapine, 1 Lin | récompense de « Du fil de brume » | Plan de forge : Cape de soie grise. Tissée par les tisseuses de brume. Elle colle un peu, mais elle protège du froid et des regards. |
+| **Plan : Carte du syndicat** | 2 | Peu commun | amulette « Carte du syndicat » : 1 Minerai d'étain, 2 Sifflet de contremaître, 2 Registre des heures, 1 Crochet d'araignée | récompense de « Le Balourd des Abîmes » | Plan de forge : Carte du syndicat. Carte de délégué provisoire du Syndicat des Travailleurs de Crasse-Roc. Donne droit à une pause par décennie. |
+| **Plan : Chapeau d'épouvantail** | 2 | Peu commun | coiffe « Chapeau d'épouvantail » : 1 Paille ensorcelée, 2 Citrouille grimaçante, 2 Sac de rapine, 1 Queue de rat, 1 Lin | récompense de « La grève des épouvantails » | Plan de forge : Chapeau d'épouvantail. Il ne fait plus peur aux corbeaux. Aux aventuriers non plus, mais il tient chaud. |
+| **Plan : Écharpe du Héros de Brumerive** | 2 | Peu commun | cape « Écharpe du Héros de Brumerive » : 1 Soie de la Mère-Toile, 2 Sac de rapine, 2 Gnôle de raid, 1 Médaille en chocolat, 1 Lin | récompense de « La palissade de Krasbouk » | Plan de forge : Écharpe du Héros de Brumerive. Brodée « Au héros de Brumerive » par le bourgmestre, qui en a commandé une pour lui aussi. Par précaution. |
+| **Plan : Amulette chantante** | 3 | Peu commun | amulette « Amulette chantante » : 1 Minerai d'étain, 2 Médaille en chocolat, 2 Crochet d'araignée, 1 Carte au trésor douteuse | récompense de « Notes d'observatrice » | Plan de forge : Amulette chantante. Étain chantant et if funèbre : elle fredonne des airs d'enterrement, juste assez faux. |
+| **Plan : Bottes de grand chemin** | 3 | Peu commun | bottes « Bottes de grand chemin » : 1 Aile de vampipistrelle, 2 Sifflet de contremaître, 2 Carte au trésor douteuse, 1 Bourse vide | récompense de « Le tampon officiel » | Plan de forge : Bottes de grand chemin. Elles connaissent toutes les routes, et surtout tous les fossés pour se cacher. |
+| **Plan : Cape de loup cendreux** | 3 | Peu commun | cape « Cape de loup cendreux » : 1 Soie de la Mère-Toile, 2 Sifflet de contremaître, 2 Carte au trésor douteuse, 1 Bourse vide, 1 Lin | récompense de « Le convoi de Brokk » | Plan de forge : Cape de loup cendreux. Elle sent le brûlé et ne sèche jamais vraiment. Le loup non plus, d'ailleurs. |
+| **Plan : Ceinture de troll** | 3 | Peu commun | ceinture « Ceinture de troll » : 1 Aile de vampipistrelle, 3 Carte au trésor douteuse, 2 Cendre tiède | récompense de « Droit de passage » | Plan de forge : Ceinture de troll. Une corde de pont, nouée deux fois. Elle fait trois fois votre tour de taille. |
+| **Plan : Heaume d'argent** | 3 | Peu commun | coiffe « Heaume d'argent » : 3 Plume de corbac, 2 Carte au trésor douteuse, 1 Crochet d'araignée, 1 Lin | récompense de « Messages interceptés » | Plan de forge : Heaume d'argent. Le casque des officiers de Hautepierre. Les miliciens le saluent par réflexe. |
+| **Plan : Brassard du délégué** | 4 | Peu commun | amulette « Brassard du délégué » : 1 Obsidienne, 2 Message intercepté, 2 Éclat de gargouille, 1 Crochet d'araignée | récompense de « Le registre des sacrifiés » | Plan de forge : Brassard du délégué. Brassard rouge du Syndicat des Travailleurs de Crasse-Roc, section « préavis contre le Souverain lui-même ». |
+| **Plan : Cape en cuir d'olifant** | 4 | Peu commun | cape « Cape en cuir d'olifant » : 3 Plume de corbac, 2 Cuir d'olifant, 1 Crochet d'araignée, 1 Chanvre | récompense de « Le Conseil des Peuples Libres » | Plan de forge : Cape en cuir d'olifant. Lourde, raide, increvable. On a l'air d'une tente, mais d'une tente blindée. |
+| **Plan : Ceinture d'écorce calcinée** | 4 | Peu commun | ceinture « Ceinture d'écorce calcinée » : 1 Aile de vampipistrelle, 2 Carte au trésor douteuse, 2 Plume de corbac, 1 Dent de troll | récompense de « Les arbres qui brûlent » | Plan de forge : Ceinture d'écorce calcinée. Elle craque à chaque pas et laisse un peu de cendre partout. Les aubergistes vous détestent. |
+| **Plan : Feuille d'argent de l'ambassade** | 4 | Peu commun | anneau « Feuille d'argent de l'ambassade » : 1 Obsidienne, 2 Cœur de pierre, 2 Invitation au bal, 1 Crochet d'araignée | récompense de « Le bal des Cendrillons » | Plan de forge : Feuille d'argent de l'ambassade. Le sceau de l'ambassade elfe. On ne la remet qu'aux observateurs qui ont fini par intervenir. |
+| **Plan : Insigne de la Vieille Garde** | 4 | Peu commun | amulette « Insigne de la Vieille Garde » : 1 Obsidienne, 2 Plume de corbac, 2 Carte au trésor douteuse, 1 Crochet d'araignée | récompense de « La vieille garde » | Plan de forge : Insigne de la Vieille Garde. Remis par un fantôme qui monte la garde depuis trois cents ans. Il ne l'a jamais quitté : il ne savait pas qu'on pouvait. |
+| **Plan : Éclat de l'Aube** | 4 | Peu commun | anneau « Éclat de l'Aube » : 1 Obsidienne, 1 Cuir d'olifant, 1 Plume de corbac, 1 Cœur de pierre, 1 Éclat de gargouille, 1 Invitation au bal | récompense de « La Brèche » | Plan de forge : Éclat de l'Aube. Un éclat de lumière tombé de la Brèche quand Grondin s'est effondré. Il brille comme une Relique. Ce n'en est pas une. Pas encore. |
 
 ## Objets de quête
 
-| Nom | Niv. | Rareté | Forge | Obtention | Description |
+| Nom | Palier | Rareté | Forge | Obtention | Description |
 |---|---|---|---|---|---|
 | **Clé céleste** | 1 | Rare | — | butin : Cupidon 100 % | Saint Pierrot la réclame pour ouvrir la Tour céleste. Cupidon en a toujours une sur lui. |
+| **Panier de pommes** | 1 | Commun | — | « Le verger de Mère Pomponne » : sur Gobelin pillard, Pillard émérite (40 %) | Les pommes de Mère Pomponne, reprises une à une aux pillards. Il en manque une : la plus belle. |
 | **Ragot de limace** | 1 | Commun | — | « Premier ragot » : sur Limace gourmande (50 %) | Ce que disaient les limaces. C'est méchant, et un peu gluant. |
 | **Votre os manquant** | 1 | Commun | — | « Appel du matin » : sur Os errant (50 %) | Un os à vous. Vous le reconnaissez à sa forme, et au fait qu'il vous manque. |
-| **Panier de pommes** | 6 | Commun | — | « Le verger de Mère Pomponne » : sur Gobelin pillard, Pillard émérite (40 %) | Les pommes de Mère Pomponne, reprises une à une aux pillards. Il en manque une : la plus belle. |
-| **Laissez-passer de Hautepierre** | 12 | Rare | — | récompense de « La palissade de Krasbouk » | Signé du bourgmestre Pansu, contresigné par personne. À présenter au bureau des laissez-passer, qui exige un laissez-passer pour y entrer. |
-| **Caisse de minerai** | 14 | Commun | — | « Le convoi de Brokk » : sur Loup cendreux, Détrousseur des grands chemins, Chef de bande (40 %) | Du minerai pour les forges du Souverain. Sur le couvercle : « colliers, modèle gobelin, taille unique ». |
-| **Malle de l'ambassadrice** | 14 | Peu commun | — | « Notes d'observatrice » : sur Détrousseur des grands chemins, Chef de bande (30 %) | Les bagages d'Ilyndra Tel'Hautaine : trois robes, deux siècles de correspondance et un herbier de feuilles qu'elle trouve vulgaires. |
-| **Tampon officiel** | 14 | Peu commun | — | « Le tampon officiel » : sur Détrousseur des grands chemins, Chef de bande (30 %) | Le tampon de l'Intendance. Sans lui, aucun laissez-passer n'est valable. Avec lui, non plus, mais c'est plus joli. |
-| **Liste du Héraut** | 23 | Rare | — | « Le registre des sacrifiés » : sur Gargouille, Gargouille de la Grande Porte (30 %) | La liste du Héraut Cendré. Première ligne : « Gobelins (rubrique consommables) ». |
+| **Laissez-passer de Hautepierre** | 2 | Rare | — | récompense de « La palissade de Krasbouk » | Signé du bourgmestre Pansu, contresigné par personne. À présenter au bureau des laissez-passer, qui exige un laissez-passer pour y entrer. |
+| **Caisse de minerai** | 3 | Commun | — | « Le convoi de Brokk » : sur Loup cendreux, Détrousseur des grands chemins, Chef de bande (40 %) | Du minerai pour les forges du Souverain. Sur le couvercle : « colliers, modèle gobelin, taille unique ». |
+| **Malle de l'ambassadrice** | 3 | Peu commun | — | « Notes d'observatrice » : sur Détrousseur des grands chemins, Chef de bande (30 %) | Les bagages d'Ilyndra Tel'Hautaine : trois robes, deux siècles de correspondance et un herbier de feuilles qu'elle trouve vulgaires. |
+| **Tampon officiel** | 3 | Peu commun | — | « Le tampon officiel » : sur Détrousseur des grands chemins, Chef de bande (30 %) | Le tampon de l'Intendance. Sans lui, aucun laissez-passer n'est valable. Avec lui, non plus, mais c'est plus joli. |
+| **Liste du Héraut** | 4 | Rare | — | « Le registre des sacrifiés » : sur Gargouille, Gargouille de la Grande Porte (30 %) | La liste du Héraut Cendré. Première ligne : « Gobelins (rubrique consommables) ». |
 
 ## Panoplies
 
@@ -524,9 +524,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Laine d'agneau géant 60 % (×1–2), Sabot d'agneau 15 % ; **brumes** 1–4
 - **Où le trouver** : Seuil des Géants (`brumerive_-1_0`, 3 groupes, dont 2 au hasard) · Bergerie trop basse (`brumerive_-1_1`, 2 groupes, dont 1 au hasard) · Corniche aux Moutons (`brumerive_-2_0`, 3 groupes, dont 1 au hasard) · Terrain 1 (`chasse_agneau_geant_1`, 3 groupes) · Terrain 2 (`chasse_agneau_geant_2`, 3 groupes) · Terrain 3 (`chasse_agneau_geant_3`, 3 groupes) · Terrain 4 (`chasse_agneau_geant_4`, 3 groupes) · Repaire de Agneau-Montagne (`chasse_agneau_geant_boss`, 1 groupe)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 20 | 65 | 14 | 4 |
+| PV | Init. | Force |
+|---|---|---|
+| 20 | 65 | 4 |
 
 #### Agneau-Montagne *(élite de la famille Agneau géant)*
 
@@ -538,9 +538,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Laine d'agneau géant 90 % (×2–4), Sabot d'agneau 60 % (×1–2) ; **brumes** 5–12
 - **Où le trouver** : Seuil des Géants (`brumerive_-1_0`, apparition spontanée) · Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Corniche aux Moutons (`brumerive_-2_0`, apparition spontanée) · Terrain 1 (`chasse_agneau_geant_1`, apparition spontanée) · Terrain 2 (`chasse_agneau_geant_2`, apparition spontanée) · Terrain 3 (`chasse_agneau_geant_3`, apparition spontanée) · Terrain 4 (`chasse_agneau_geant_4`, apparition spontanée) · Repaire de Agneau-Montagne (`chasse_agneau_geant_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 42 | 85 | 40 | 10 |
+| PV | Init. | Force |
+|---|---|---|
+| 42 | 85 | 10 |
 
 #### Apprenti mineur *(famille)*
 
@@ -552,9 +552,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Mèche de lampe 55 % (×1–2), Carnet de factures 15 % ; **brumes** 3–8
 - **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, 3 groupes, dont 2 au hasard) · Front de taille (`brumerive_1_-3`, 1 groupe) · Terril aux Taupes (`brumerive_2_-1`, 3 groupes, dont 1 au hasard) · Monte-charges (`brumerive_2_-2`, 2 groupes, dont 2 au hasard) · Terrain 1 (`chasse_apprenti_mineur_1`, 3 groupes) · Terrain 2 (`chasse_apprenti_mineur_2`, 3 groupes) · Terrain 3 (`chasse_apprenti_mineur_3`, 3 groupes) · Terrain 4 (`chasse_apprenti_mineur_4`, 3 groupes) · Repaire de Contrôleur des Poids et Mesures (`chasse_apprenti_mineur_boss`, 1 groupe)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 24 | 80 | 30 | 4 | 8 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 24 | 80 | 4 | 8 |
 
 #### Contrôleur des Poids et Mesures *(élite de la famille Apprenti mineur)*
 
@@ -566,9 +566,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Mèche de lampe 90 % (×2–4), Carnet de factures 60 % (×1–2) ; **brumes** 12–26
 - **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Front de taille (`brumerive_1_-3`, apparition spontanée) · Terril aux Taupes (`brumerive_2_-1`, apparition spontanée) · Monte-charges (`brumerive_2_-2`, apparition spontanée) · Terrain 1 (`chasse_apprenti_mineur_1`, apparition spontanée) · Terrain 2 (`chasse_apprenti_mineur_2`, apparition spontanée) · Terrain 3 (`chasse_apprenti_mineur_3`, apparition spontanée) · Terrain 4 (`chasse_apprenti_mineur_4`, apparition spontanée) · Repaire de Contrôleur des Poids et Mesures (`chasse_apprenti_mineur_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 80 | 110 | 150 | 10 | 22 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 80 | 110 | 10 | 22 |
 
 #### Bélier des cimes *(famille)*
 
@@ -580,9 +580,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Toison crépitante 55 % (×1–2), Corne spiralée 15 % ; **brumes** 3–8
 - **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, 3 groupes, dont 2 au hasard) · Col des Bourrasques (`brumerive_-1_2`, 1 groupe) · Corniche aux Moutons (`brumerive_-2_0`, 3 groupes, dont 1 au hasard) · Falaise du Vent (`brumerive_-2_1`, 2 groupes, dont 2 au hasard) · Terrain 1 (`chasse_belier_des_cimes_1`, 3 groupes) · Terrain 2 (`chasse_belier_des_cimes_2`, 3 groupes) · Terrain 3 (`chasse_belier_des_cimes_3`, 3 groupes) · Terrain 4 (`chasse_belier_des_cimes_4`, 3 groupes) · Repaire de Grand Bélier Corne-de-Brume (`chasse_belier_des_cimes_boss`, 1 groupe)
 
-| PV | Init. | XP | Agi. |
-|---|---|---|---|
-| 30 | 80 | 30 | 8 |
+| PV | Init. | Agi. |
+|---|---|---|
+| 30 | 80 | 8 |
 
 #### Grand Bélier Corne-de-Brume *(élite de la famille Bélier des cimes)*
 
@@ -594,9 +594,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Toison crépitante 90 % (×2–4), Corne spiralée 60 % (×1–2) ; **brumes** 12–26
 - **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Col des Bourrasques (`brumerive_-1_2`, apparition spontanée) · Corniche aux Moutons (`brumerive_-2_0`, apparition spontanée) · Falaise du Vent (`brumerive_-2_1`, apparition spontanée) · Terrain 1 (`chasse_belier_des_cimes_1`, apparition spontanée) · Terrain 2 (`chasse_belier_des_cimes_2`, apparition spontanée) · Terrain 3 (`chasse_belier_des_cimes_3`, apparition spontanée) · Terrain 4 (`chasse_belier_des_cimes_4`, apparition spontanée) · Repaire de Grand Bélier Corne-de-Brume (`chasse_belier_des_cimes_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 85 | 105 | 150 | 8 | 22 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 85 | 105 | 8 | 22 |
 
 #### Gobelin frondeur *(famille)*
 
@@ -608,9 +608,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Caillou de fronde 60 % (×1–3), Fiche de paie gobeline 15 %, Anneau du Courant d'Air 2 %, Ceinture du Courant d'Air 2 %, Bottes du Courant d'Air 2 % ; **brumes** 5–12
 - **Où le trouver** : Champs de l'est (`brumerive_1_0`, 3 groupes, dont 2 au hasard) · Moulin de Tournevent (`brumerive_1_1`, 4 groupes, dont 2 au hasard) · Verger des Pommeaux (`brumerive_2_0`, 2 groupes, dont 1 au hasard) · Camp du raid (`brumerive_2_2`, 1 groupe) · Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 réapparition 45–60 s) · Terrain 1 (`chasse_gobelin_frondeur_1`, 3 groupes) · Terrain 2 (`chasse_gobelin_frondeur_2`, 3 groupes) · Terrain 3 (`chasse_gobelin_frondeur_3`, 3 groupes) · Terrain 4 (`chasse_gobelin_frondeur_4`, 3 groupes) · Repaire de Frondeur vétéran (`chasse_gobelin_frondeur_boss`, 1 groupe)
 
-| PV | Init. | XP |
-|---|---|---|
-| 22 | 90 | 35 |
+| PV | Init. |
+|---|---|
+| 22 | 90 |
 
 #### Frondeur vétéran *(élite de la famille Gobelin frondeur)*
 
@@ -622,9 +622,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Caillou de fronde 90 % (×2–5), Fiche de paie gobeline 50 %, Anneau du Courant d'Air 6 %, Ceinture du Courant d'Air 6 %, Bottes du Courant d'Air 6 % ; **brumes** 15–35
 - **Où le trouver** : Champs de l'est (`brumerive_1_0`, apparition spontanée) · Moulin de Tournevent (`brumerive_1_1`, apparition spontanée) · Verger des Pommeaux (`brumerive_2_0`, apparition spontanée) · Camp du raid (`brumerive_2_2`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée) · Terrain 1 (`chasse_gobelin_frondeur_1`, apparition spontanée) · Terrain 2 (`chasse_gobelin_frondeur_2`, apparition spontanée) · Terrain 3 (`chasse_gobelin_frondeur_3`, apparition spontanée) · Terrain 4 (`chasse_gobelin_frondeur_4`, apparition spontanée) · Repaire de Frondeur vétéran (`chasse_gobelin_frondeur_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 60 | 120 | 140 | 25 | 25 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 60 | 120 | 25 | 25 |
 
 #### Loup des collines *(famille)*
 
@@ -636,9 +636,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Croc de loup 50 % (×1–2), Peau de loup 30 %, Anneau du Mauvais Œil 2 %, Ceinture du Mauvais Œil 2 %, Bottes du Mauvais Œil 2 % ; **brumes** 2–6
 - **Où le trouver** : Place du village (`brumerive_0_0`, 3 groupes, dont 2 au hasard) · Rives de la Brume (`brumerive_0_1`, 3 groupes, dont 2 au hasard) · Champs de l'est (`brumerive_1_0`, 2 groupes, dont 1 au hasard) · Moulin de Tournevent (`brumerive_1_1`, 1 groupe) · Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 après Krasbouk, Chef de Raid (syndiqué)) · Terrain 1 (`chasse_loup_des_collines_1`, 3 groupes) · Terrain 2 (`chasse_loup_des_collines_2`, 3 groupes) · Terrain 3 (`chasse_loup_des_collines_3`, 3 groupes) · Terrain 4 (`chasse_loup_des_collines_4`, 3 groupes) · Repaire de Loup alpha (`chasse_loup_des_collines_boss`, 1 groupe) · Grenier (`grange_grenier`, 1 groupe)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 22 | 105 | 23 | 4 | 4 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 22 | 105 | 4 | 4 |
 
 #### Loup alpha *(élite de la famille Loup des collines)*
 
@@ -650,9 +650,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Croc de loup 90 % (×2–4), Peau de loup 70 % (×1–2), Anneau du Mauvais Œil 6 %, Ceinture du Mauvais Œil 6 %, Bottes du Mauvais Œil 6 % ; **brumes** 10–25
 - **Où le trouver** : Place du village (`brumerive_0_0`, apparition spontanée) · Rives de la Brume (`brumerive_0_1`, apparition spontanée) · Champs de l'est (`brumerive_1_0`, apparition spontanée) · Moulin de Tournevent (`brumerive_1_1`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée) · Terrain 1 (`chasse_loup_des_collines_1`, apparition spontanée) · Terrain 2 (`chasse_loup_des_collines_2`, apparition spontanée) · Terrain 3 (`chasse_loup_des_collines_3`, apparition spontanée) · Terrain 4 (`chasse_loup_des_collines_4`, apparition spontanée) · Repaire de Loup alpha (`chasse_loup_des_collines_boss`, apparition spontanée) · Grenier (`grange_grenier`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 70 | 150 | 110 | 20 | 20 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 70 | 150 | 20 | 20 |
 
 #### Taupe-pioche *(famille)*
 
@@ -664,9 +664,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Griffe de taupe 60 % (×1–2), Velours de taupe 15 % ; **brumes** 1–4
 - **Où le trouver** : Carreau de la mine (`brumerive_1_-1`, 3 groupes, dont 2 au hasard) · Galerie des Péages (`brumerive_1_-2`, 2 groupes, dont 1 au hasard) · Terril aux Taupes (`brumerive_2_-1`, 3 groupes, dont 1 au hasard) · Terrain 1 (`chasse_taupe_pioche_1`, 3 groupes) · Terrain 2 (`chasse_taupe_pioche_2`, 3 groupes) · Terrain 3 (`chasse_taupe_pioche_3`, 3 groupes) · Terrain 4 (`chasse_taupe_pioche_4`, 3 groupes) · Repaire de Taupe contremaîtresse (`chasse_taupe_pioche_boss`, 1 groupe)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 18 | 70 | 14 | 4 |
+| PV | Init. | Force |
+|---|---|---|
+| 18 | 70 | 4 |
 
 #### Taupe contremaîtresse *(élite de la famille Taupe-pioche)*
 
@@ -678,9 +678,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Griffe de taupe 90 % (×2–4), Velours de taupe 60 % (×1–2) ; **brumes** 5–12
 - **Où le trouver** : Carreau de la mine (`brumerive_1_-1`, apparition spontanée) · Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Terril aux Taupes (`brumerive_2_-1`, apparition spontanée) · Terrain 1 (`chasse_taupe_pioche_1`, apparition spontanée) · Terrain 2 (`chasse_taupe_pioche_2`, apparition spontanée) · Terrain 3 (`chasse_taupe_pioche_3`, apparition spontanée) · Terrain 4 (`chasse_taupe_pioche_4`, apparition spontanée) · Repaire de Taupe contremaîtresse (`chasse_taupe_pioche_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 38 | 90 | 40 | 10 |
+| PV | Init. | Force |
+|---|---|---|
+| 38 | 90 | 10 |
 
 #### Esprit des bourrasques *(famille)*
 
@@ -692,9 +692,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Souffle en bouteille 50 % (×1–2), Plume de bourrasque 12 % ; **brumes** 9–20
 - **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, 1 groupe) · Col des Bourrasques (`brumerive_-1_2`, 3 groupes, dont 1 au hasard) · Falaise du Vent (`brumerive_-2_1`, 3 groupes, dont 2 au hasard) · Aire du Doyen (`brumerive_-2_2`, 3 groupes, dont 2 au hasard) · Terrain 1 (`chasse_esprit_des_bourrasques_1`, 3 groupes) · Terrain 2 (`chasse_esprit_des_bourrasques_2`, 3 groupes) · Terrain 3 (`chasse_esprit_des_bourrasques_3`, 3 groupes) · Terrain 4 (`chasse_esprit_des_bourrasques_4`, 3 groupes) · Repaire de Grand Esprit des cimes (`chasse_esprit_des_bourrasques_boss`, 1 groupe)
 
-| PV | Init. | XP | Intel. | Agi. |
-|---|---|---|---|---|
-| 45 | 110 | 110 | 10 | 18 |
+| PV | Init. | Intel. | Agi. |
+|---|---|---|---|
+| 45 | 110 | 10 | 18 |
 
 #### Grand Esprit des cimes *(élite de la famille Esprit des bourrasques)*
 
@@ -706,9 +706,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Souffle en bouteille 90 % (×2–4), Plume de bourrasque 50 % (×1–2) ; **brumes** 20–40
 - **Où le trouver** : Bergerie trop basse (`brumerive_-1_1`, apparition spontanée) · Col des Bourrasques (`brumerive_-1_2`, apparition spontanée) · Falaise du Vent (`brumerive_-2_1`, apparition spontanée) · Aire du Doyen (`brumerive_-2_2`, apparition spontanée) · Terrain 1 (`chasse_esprit_des_bourrasques_1`, apparition spontanée) · Terrain 2 (`chasse_esprit_des_bourrasques_2`, apparition spontanée) · Terrain 3 (`chasse_esprit_des_bourrasques_3`, apparition spontanée) · Terrain 4 (`chasse_esprit_des_bourrasques_4`, apparition spontanée) · Repaire de Grand Esprit des cimes (`chasse_esprit_des_bourrasques_boss`, apparition spontanée)
 
-| PV | Init. | XP | Intel. | Agi. |
-|---|---|---|---|---|
-| 95 | 120 | 230 | 16 | 28 |
+| PV | Init. | Intel. | Agi. |
+|---|---|---|---|
+| 95 | 120 | 16 | 28 |
 
 #### Gobelin briseur *(famille)*
 
@@ -720,9 +720,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Gnôle de raid 55 % (×1–2), Médaille en chocolat 12 %, Plan de casse 8 %, Coiffe de l'Enclume Rancunière 3 %, Cape de l'Enclume Rancunière 3 %, Amulette de l'Enclume Rancunière 3 %, Marteau de l'Enclume Rancunière 2 % ; **brumes** 11–25
 - **Où le trouver** : Camp du raid (`brumerive_2_2`, 4 groupes, dont 2 au hasard) · Gué de Brume-Haute (`brumerive_3_1`, 3 groupes, dont 2 au hasard) · Palissade de Krasbouk (`brumerive_3_2`, 3 groupes, dont 2 au hasard) · Terrain 1 (`chasse_gobelin_briseur_1`, 3 groupes) · Terrain 2 (`chasse_gobelin_briseur_2`, 3 groupes) · Terrain 3 (`chasse_gobelin_briseur_3`, 3 groupes) · Terrain 4 (`chasse_gobelin_briseur_4`, 3 groupes) · Repaire de Défonceur de portes (`chasse_gobelin_briseur_boss`, 1 groupe)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 77 | 95 | 148 | 44 |
+| PV | Init. | Force |
+|---|---|---|
+| 77 | 95 | 44 |
 
 #### Défonceur de portes *(élite de la famille Gobelin briseur)*
 
@@ -734,9 +734,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Gnôle de raid 88 % (×2–4), Médaille en chocolat 48 %, Plan de casse 32 %, Coiffe de l'Enclume Rancunière 13 %, Cape de l'Enclume Rancunière 13 %, Amulette de l'Enclume Rancunière 13 %, Marteau de l'Enclume Rancunière 10 % ; **brumes** 28–62
 - **Où le trouver** : Camp du raid (`brumerive_2_2`, apparition spontanée) · Gué de Brume-Haute (`brumerive_3_1`, apparition spontanée) · Palissade de Krasbouk (`brumerive_3_2`, apparition spontanée) · Terrain 1 (`chasse_gobelin_briseur_1`, apparition spontanée) · Terrain 2 (`chasse_gobelin_briseur_2`, apparition spontanée) · Terrain 3 (`chasse_gobelin_briseur_3`, apparition spontanée) · Terrain 4 (`chasse_gobelin_briseur_4`, apparition spontanée) · Repaire de Défonceur de portes (`chasse_gobelin_briseur_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 187 | 115 | 359 | 66 |
+| PV | Init. | Force |
+|---|---|---|
+| 187 | 115 | 66 |
 
 #### Gobelin pillard *(famille)*
 
@@ -748,9 +748,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Sac de rapine 55 % (×1–2), Ordre de raid 12 %, Coiffe de l'Enfant de Chœur 3 %, Cape de l'Enfant de Chœur 3 %, Amulette de l'Enfant de Chœur 3 %, Anneau du Bedeau Zélé 3 %, Ceinture du Bedeau Zélé 3 %, Bottes du Bedeau Zélé 3 % ; **brumes** 7–16
 - **Où le trouver** : Les Grands Blés (`brumerive_1_2`, 1 groupe, dont 1 au hasard) · Verger des Pommeaux (`brumerive_2_0`, 4 groupes, dont 2 au hasard) · Lande aux épouvantails (`brumerive_2_1`, 1 groupe) · Camp du raid (`brumerive_2_2`, 1 groupe, dont 1 au hasard) · Terrain 1 (`chasse_gobelin_pillard_1`, 3 groupes) · Terrain 2 (`chasse_gobelin_pillard_2`, 3 groupes) · Terrain 3 (`chasse_gobelin_pillard_3`, 3 groupes) · Terrain 4 (`chasse_gobelin_pillard_4`, 3 groupes) · Repaire de Pillard émérite (`chasse_gobelin_pillard_boss`, 1 groupe)
 
-| PV | Init. | XP | Force | Intel. | Agi. |
-|---|---|---|---|---|---|
-| 46 | 105 | 86 | 32 | 16 | 16 |
+| PV | Init. | Force | Intel. | Agi. |
+|---|---|---|---|---|
+| 46 | 105 | 32 | 16 | 16 |
 
 #### Pillard émérite *(élite de la famille Gobelin pillard)*
 
@@ -762,9 +762,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Sac de rapine 88 % (×2–4), Ordre de raid 48 %, Coiffe de l'Enfant de Chœur 13 %, Cape de l'Enfant de Chœur 13 %, Amulette de l'Enfant de Chœur 13 %, Anneau du Bedeau Zélé 13 %, Ceinture du Bedeau Zélé 13 %, Bottes du Bedeau Zélé 13 % ; **brumes** 18–40
 - **Où le trouver** : Les Grands Blés (`brumerive_1_2`, apparition spontanée) · Verger des Pommeaux (`brumerive_2_0`, apparition spontanée) · Lande aux épouvantails (`brumerive_2_1`, apparition spontanée) · Camp du raid (`brumerive_2_2`, apparition spontanée) · Terrain 1 (`chasse_gobelin_pillard_1`, apparition spontanée) · Terrain 2 (`chasse_gobelin_pillard_2`, apparition spontanée) · Terrain 3 (`chasse_gobelin_pillard_3`, apparition spontanée) · Terrain 4 (`chasse_gobelin_pillard_4`, apparition spontanée) · Repaire de Pillard émérite (`chasse_gobelin_pillard_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force | Intel. | Agi. |
-|---|---|---|---|---|---|
-| 118 | 125 | 221 | 54 | 54 | 32 |
+| PV | Init. | Force | Intel. | Agi. |
+|---|---|---|---|---|
+| 118 | 125 | 54 | 54 | 32 |
 
 #### Golem de minerai *(famille)*
 
@@ -776,9 +776,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Pépite animée 50 % (×1–2), Contrat de golem 12 % ; **brumes** 9–20
 - **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, 1 groupe) · Front de taille (`brumerive_1_-3`, 3 groupes, dont 1 au hasard) · Monte-charges (`brumerive_2_-2`, 3 groupes, dont 2 au hasard) · Salle des Comptes (`brumerive_2_-3`, 3 groupes, dont 2 au hasard) · Terrain 1 (`chasse_golem_de_minerai_1`, 3 groupes) · Terrain 2 (`chasse_golem_de_minerai_2`, 3 groupes) · Terrain 3 (`chasse_golem_de_minerai_3`, 3 groupes) · Terrain 4 (`chasse_golem_de_minerai_4`, 3 groupes) · Repaire de Golem de filon d'or (`chasse_golem_de_minerai_boss`, 1 groupe)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 60 | 90 | 110 | 20 | 14 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 60 | 90 | 20 | 14 |
 
 #### Golem de filon d'or *(élite de la famille Golem de minerai)*
 
@@ -790,9 +790,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Pépite animée 90 % (×2–4), Contrat de golem 50 % (×1–2) ; **brumes** 20–40
 - **Où le trouver** : Galerie des Péages (`brumerive_1_-2`, apparition spontanée) · Front de taille (`brumerive_1_-3`, apparition spontanée) · Monte-charges (`brumerive_2_-2`, apparition spontanée) · Salle des Comptes (`brumerive_2_-3`, apparition spontanée) · Terrain 1 (`chasse_golem_de_minerai_1`, apparition spontanée) · Terrain 2 (`chasse_golem_de_minerai_2`, apparition spontanée) · Terrain 3 (`chasse_golem_de_minerai_3`, apparition spontanée) · Terrain 4 (`chasse_golem_de_minerai_4`, apparition spontanée) · Repaire de Golem de filon d'or (`chasse_golem_de_minerai_boss`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 120 | 100 | 230 | 30 | 22 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 120 | 100 | 30 | 22 |
 
 #### Grand Trésorier Orbaril *(boss)*
 
@@ -806,9 +806,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Sceau du Trésorier 100 % ; **brumes** 90–150
 - **Où le trouver** : Salle des Comptes (`brumerive_2_-3`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 300 | 95 | 760 | 20 | 20 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 300 | 95 | 20 | 20 |
 
 #### Krasbouk, Chef de Raid (syndiqué) *(boss)*
 
@@ -822,9 +822,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Louche de Krasbouk 90 % (×2–4) ; **brumes** 80–140
 - **Où le trouver** : Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 300 | 120 | 700 | 30 |
+| PV | Init. | Force |
+|---|---|---|
+| 300 | 120 | 30 |
 
 #### Le Doyen Lentissime *(boss)*
 
@@ -838,9 +838,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Mèche de barbe du Doyen 100 % ; **brumes** 90–150
 - **Où le trouver** : Aire du Doyen (`brumerive_-2_2`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 300 | 60 | 760 | 20 | 20 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 300 | 60 | 20 | 20 |
 
 #### Épouvantail démotivé *(famille)*
 
@@ -852,9 +852,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Paille ensorcelée 60 % (×1–3), Citrouille grimaçante 12 %, Coiffe du Pyromane Repenti 3 %, Cape du Pyromane Repenti 3 %, Amulette du Pyromane Repenti 3 %, Anneau du Chat Noir 3 %, Ceinture du Chat Noir 3 %, Bottes du Chat Noir 3 % ; **brumes** 7–16
 - **Où le trouver** : Les Grands Blés (`brumerive_1_2`, 3 groupes, dont 2 au hasard) · Lande aux épouvantails (`brumerive_2_1`, 4 groupes, dont 2 au hasard) · Terrain 1 (`chasse_epouvantail_demotive_1`, 3 groupes) · Terrain 2 (`chasse_epouvantail_demotive_2`, 3 groupes) · Terrain 3 (`chasse_epouvantail_demotive_3`, 3 groupes) · Terrain 4 (`chasse_epouvantail_demotive_4`, 3 groupes) · Repaire de Grand Épouvantail (`chasse_epouvantail_demotive_boss`, 1 groupe) · Bureau du Père Fauchard (`grange_bureau`, 1 groupe) · Étable (`grange_etable`, 1 groupe) · Grenier (`grange_grenier`, 1 groupe)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 42 | 65 | 74 | 14 | 14 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 42 | 65 | 14 | 14 |
 
 #### Grand Épouvantail *(élite de la famille Épouvantail démotivé)*
 
@@ -866,9 +866,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Paille ensorcelée 90 % (×2–5), Citrouille grimaçante 48 %, Coiffe du Pyromane Repenti 13 %, Cape du Pyromane Repenti 13 %, Amulette du Pyromane Repenti 13 %, Anneau du Chat Noir 13 %, Ceinture du Chat Noir 13 %, Bottes du Chat Noir 13 % ; **brumes** 18–40
 - **Où le trouver** : Les Grands Blés (`brumerive_1_2`, apparition spontanée) · Lande aux épouvantails (`brumerive_2_1`, apparition spontanée) · Terrain 1 (`chasse_epouvantail_demotive_1`, apparition spontanée) · Terrain 2 (`chasse_epouvantail_demotive_2`, apparition spontanée) · Terrain 3 (`chasse_epouvantail_demotive_3`, apparition spontanée) · Terrain 4 (`chasse_epouvantail_demotive_4`, apparition spontanée) · Repaire de Grand Épouvantail (`chasse_epouvantail_demotive_boss`, apparition spontanée) · Bureau du Père Fauchard (`grange_bureau`, apparition spontanée) · Étable (`grange_etable`, apparition spontanée) · Grenier (`grange_grenier`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 118 | 90 | 221 | 32 | 32 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 118 | 90 | 32 | 32 |
 
 #### Loup cendreux *(variante corrompue de Loup des collines)*
 
@@ -880,9 +880,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Croc de loup des cendres 50 % (×1–2), Poil roussi 50 % (×1–2), Croc ardent 3 %, Coiffe du Coup de Vent 4 %, Cape du Coup de Vent 4 %, Amulette du Coup de Vent 4 %, Arc du Coup de Vent 3 % ; **brumes** 12–29
 - **Où le trouver** : Palissade de Krasbouk (`brumerive_3_2`, 1 groupe, dont 1 après Krasbouk, Chef de Raid (syndiqué)) · Route de l'Est (`hautepierre_4_2`, 2 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Force | Intel. | Agi. |
-|---|---|---|---|---|---|
-| 74 | 135 | 167 | 26 | 26 | 24 |
+| PV | Init. | Force | Intel. | Agi. |
+|---|---|---|---|---|
+| 74 | 135 | 26 | 26 | 24 |
 
 ### Crasse-Roc (gobelins)
 
@@ -896,9 +896,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Bandeau de braillard 55 % (×1–2), Cloche de poche 15 % ; **brumes** 3–8
 - **Où le trouver** : Terrain 1 (`chasse_apprenti_braillard_1`, 3 groupes) · Terrain 2 (`chasse_apprenti_braillard_2`, 3 groupes) · Terrain 3 (`chasse_apprenti_braillard_3`, 3 groupes) · Terrain 4 (`chasse_apprenti_braillard_4`, 3 groupes) · Repaire de Grand Gueulard (`chasse_apprenti_braillard_boss`, 1 groupe) · Arène des Gueulards (`crasse_roc_3_1`, 3 groupes, dont 2 au hasard) · Camp des Grognards (`crasse_roc_3_2`, 1 groupe) · Fours à ferraille (`crasse_roc_4_0`, 3 groupes, dont 1 au hasard) · Coulée de scories (`crasse_roc_4_1`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 26 | 80 | 30 | 4 | 8 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 26 | 80 | 4 | 8 |
 
 #### Grand Gueulard *(élite de la famille Apprenti braillard)*
 
@@ -910,9 +910,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Bandeau de braillard 90 % (×2–4), Cloche de poche 60 % (×1–2) ; **brumes** 12–26
 - **Où le trouver** : Terrain 1 (`chasse_apprenti_braillard_1`, apparition spontanée) · Terrain 2 (`chasse_apprenti_braillard_2`, apparition spontanée) · Terrain 3 (`chasse_apprenti_braillard_3`, apparition spontanée) · Terrain 4 (`chasse_apprenti_braillard_4`, apparition spontanée) · Repaire de Grand Gueulard (`chasse_apprenti_braillard_boss`, apparition spontanée) · Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Camp des Grognards (`crasse_roc_3_2`, apparition spontanée) · Fours à ferraille (`crasse_roc_4_0`, apparition spontanée) · Coulée de scories (`crasse_roc_4_1`, apparition spontanée)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 80 | 110 | 150 | 10 | 22 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 80 | 110 | 10 | 22 |
 
 #### Goret de braise *(famille)*
 
@@ -924,9 +924,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Soie de goret 60 % (×1–2), Défense de goret 15 % ; **brumes** 1–4
 - **Où le trouver** : Terrain 1 (`chasse_goret_de_braise_1`, 3 groupes) · Terrain 2 (`chasse_goret_de_braise_2`, 3 groupes) · Terrain 3 (`chasse_goret_de_braise_3`, 3 groupes) · Terrain 4 (`chasse_goret_de_braise_4`, 3 groupes) · Repaire de Goret à trois défenses (`chasse_goret_de_braise_boss`, 1 groupe) · Porte des Hurleurs (`crasse_roc_3_0`, 3 groupes, dont 2 au hasard) · Arène des Gueulards (`crasse_roc_3_1`, 1 groupe) · Fours à ferraille (`crasse_roc_4_0`, 3 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Intel. |
-|---|---|---|---|
-| 16 | 70 | 14 | 4 |
+| PV | Init. | Intel. |
+|---|---|---|
+| 16 | 70 | 4 |
 
 #### Goret à trois défenses *(élite de la famille Goret de braise)*
 
@@ -938,9 +938,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Soie de goret 90 % (×2–4), Défense de goret 60 % (×1–2) ; **brumes** 5–12
 - **Où le trouver** : Terrain 1 (`chasse_goret_de_braise_1`, apparition spontanée) · Terrain 2 (`chasse_goret_de_braise_2`, apparition spontanée) · Terrain 3 (`chasse_goret_de_braise_3`, apparition spontanée) · Terrain 4 (`chasse_goret_de_braise_4`, apparition spontanée) · Repaire de Goret à trois défenses (`chasse_goret_de_braise_boss`, apparition spontanée) · Porte des Hurleurs (`crasse_roc_3_0`, apparition spontanée) · Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Fours à ferraille (`crasse_roc_4_0`, apparition spontanée)
 
-| PV | Init. | XP | Intel. |
-|---|---|---|---|
-| 36 | 90 | 40 | 10 |
+| PV | Init. | Intel. |
+|---|---|---|
+| 36 | 90 | 10 |
 
 #### Grouilleur *(famille)*
 
@@ -952,9 +952,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Carapace de grouilleur 50 % (×1–2), Glande acide 15 %, Anneau du Pressé 2 %, Bottes du Pressé 2 %, Ceinture du Pressé 2 % ; **brumes** 3–8
 - **Où le trouver** : Terrain 1 (`chasse_grouilleur_1`, 3 groupes) · Terrain 2 (`chasse_grouilleur_2`, 3 groupes) · Terrain 3 (`chasse_grouilleur_3`, 3 groupes) · Terrain 4 (`chasse_grouilleur_4`, 3 groupes) · Repaire de Grouilleur ancestral (`chasse_grouilleur_boss`, 1 groupe) · Entrée des galeries (`crasse_roc_0_0`, 2 groupes, dont 2 au hasard) · La Rataillerie (`crasse_roc_0_1`, 2 groupes) · Le Crassier (`crasse_roc_1_0`, 3 groupes, dont 1 au hasard) · Galerie effondrée (`crasse_roc_1_1`, 1 groupe, dont 1 au hasard) · L'Abîme du Balourd (`crasse_roc_1_3`, 1 groupe, dont 1 après Le Balourd des Abîmes)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 26 | 70 | 30 | 6 | 6 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 26 | 70 | 6 | 6 |
 
 #### Grouilleur ancestral *(élite de la famille Grouilleur)*
 
@@ -966,9 +966,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Carapace de grouilleur 90 % (×2–4), Glande acide 50 % (×1–2), Anneau du Pressé 6 %, Bottes du Pressé 6 %, Ceinture du Pressé 6 % ; **brumes** 8–20
 - **Où le trouver** : Terrain 1 (`chasse_grouilleur_1`, apparition spontanée) · Terrain 2 (`chasse_grouilleur_2`, apparition spontanée) · Terrain 3 (`chasse_grouilleur_3`, apparition spontanée) · Terrain 4 (`chasse_grouilleur_4`, apparition spontanée) · Repaire de Grouilleur ancestral (`chasse_grouilleur_boss`, apparition spontanée) · Entrée des galeries (`crasse_roc_0_0`, apparition spontanée) · La Rataillerie (`crasse_roc_0_1`, apparition spontanée) · Le Crassier (`crasse_roc_1_0`, apparition spontanée) · Galerie effondrée (`crasse_roc_1_1`, apparition spontanée) · L'Abîme du Balourd (`crasse_roc_1_3`, apparition spontanée)
 
-| PV | Init. | XP |
-|---|---|---|
-| 65 | 90 | 100 |
+| PV | Init. |
+|---|---|
+| 65 | 90 |
 
 #### Os errant *(famille)*
 
@@ -980,9 +980,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Esquille d'os 60 % (×1–2), Moelle fossile 15 % ; **brumes** 1–4
 - **Où le trouver** : Terrain 1 (`chasse_os_errant_1`, 3 groupes) · Terrain 2 (`chasse_os_errant_2`, 3 groupes) · Terrain 3 (`chasse_os_errant_3`, 3 groupes) · Terrain 4 (`chasse_os_errant_4`, 3 groupes) · Repaire de Fémur du Général (`chasse_os_errant_boss`, 1 groupe) · Grille de l'Ossuaire (`crasse_roc_0_-1`, 3 groupes, dont 2 au hasard) · Champ des Croix (`crasse_roc_1_-1`, 3 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Agi. |
-|---|---|---|---|
-| 14 | 65 | 14 | 4 |
+| PV | Init. | Agi. |
+|---|---|---|
+| 14 | 65 | 4 |
 
 #### Fémur du Général *(élite de la famille Os errant)*
 
@@ -994,9 +994,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Esquille d'os 90 % (×2–4), Moelle fossile 60 % (×1–2) ; **brumes** 5–12
 - **Où le trouver** : Terrain 1 (`chasse_os_errant_1`, apparition spontanée) · Terrain 2 (`chasse_os_errant_2`, apparition spontanée) · Terrain 3 (`chasse_os_errant_3`, apparition spontanée) · Terrain 4 (`chasse_os_errant_4`, apparition spontanée) · Repaire de Fémur du Général (`chasse_os_errant_boss`, apparition spontanée) · Grille de l'Ossuaire (`crasse_roc_0_-1`, apparition spontanée) · Champ des Croix (`crasse_roc_1_-1`, apparition spontanée)
 
-| PV | Init. | XP | Agi. |
-|---|---|---|---|
-| 32 | 85 | 40 | 10 |
+| PV | Init. | Agi. |
+|---|---|---|
+| 32 | 85 | 10 |
 
 #### Pleureuse de l'Ossuaire *(famille)*
 
@@ -1008,9 +1008,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Larme gelée 55 % (×1–2), Voile de deuil 15 % ; **brumes** 3–8
 - **Où le trouver** : Terrain 1 (`chasse_pleureuse_de_l_ossuaire_1`, 3 groupes) · Terrain 2 (`chasse_pleureuse_de_l_ossuaire_2`, 3 groupes) · Terrain 3 (`chasse_pleureuse_de_l_ossuaire_3`, 3 groupes) · Terrain 4 (`chasse_pleureuse_de_l_ossuaire_4`, 3 groupes) · Repaire de Grande Pleureuse (`chasse_pleureuse_de_l_ossuaire_boss`, 1 groupe) · Catacombes de l'Appel (`crasse_roc_0_-2`, 3 groupes, dont 2 au hasard) · Charnier des Gradés (`crasse_roc_0_-3`, 1 groupe) · Champ des Croix (`crasse_roc_1_-1`, 3 groupes, dont 1 au hasard) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, 1 groupe, dont 1 au hasard)
 
-| PV | Init. | XP | Percep. |
-|---|---|---|---|
-| 24 | 80 | 30 | 8 |
+| PV | Init. | Percep. |
+|---|---|---|
+| 24 | 80 | 8 |
 
 #### Grande Pleureuse *(élite de la famille Pleureuse de l'Ossuaire)*
 
@@ -1022,9 +1022,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Larme gelée 90 % (×2–4), Voile de deuil 60 % (×1–2) ; **brumes** 8–18
 - **Où le trouver** : Terrain 1 (`chasse_pleureuse_de_l_ossuaire_1`, apparition spontanée) · Terrain 2 (`chasse_pleureuse_de_l_ossuaire_2`, apparition spontanée) · Terrain 3 (`chasse_pleureuse_de_l_ossuaire_3`, apparition spontanée) · Terrain 4 (`chasse_pleureuse_de_l_ossuaire_4`, apparition spontanée) · Repaire de Grande Pleureuse (`chasse_pleureuse_de_l_ossuaire_boss`, apparition spontanée) · Catacombes de l'Appel (`crasse_roc_0_-2`, apparition spontanée) · Charnier des Gradés (`crasse_roc_0_-3`, apparition spontanée) · Champ des Croix (`crasse_roc_1_-1`, apparition spontanée) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, apparition spontanée)
 
-| PV | Init. | XP | Percep. |
-|---|---|---|---|
-| 50 | 100 | 70 | 16 |
+| PV | Init. | Percep. |
+|---|---|---|
+| 50 | 100 | 16 |
 
 #### Rat des galeries *(famille)*
 
@@ -1036,9 +1036,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Queue de rat 60 % (×1–2), Dent de rat 30 %, Coiffe du Fouineur 2 %, Amulette du Fouineur 2 %, Cape du Fouineur 2 % ; **brumes** 1–4
 - **Où le trouver** : Terrain 1 (`chasse_rat_des_galeries_1`, 3 groupes) · Terrain 2 (`chasse_rat_des_galeries_2`, 3 groupes) · Terrain 3 (`chasse_rat_des_galeries_3`, 3 groupes) · Terrain 4 (`chasse_rat_des_galeries_4`, 3 groupes) · Repaire de Rat-roi (`chasse_rat_des_galeries_boss`, 1 groupe) · Entrée des galeries (`crasse_roc_0_0`, 3 groupes, dont 3 au hasard) · La Rataillerie (`crasse_roc_0_1`, 3 groupes, dont 2 au hasard) · Le Crassier (`crasse_roc_1_0`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP |
-|---|---|---|
-| 14 | 60 | 12 |
+| PV | Init. |
+|---|---|
+| 14 | 60 |
 
 #### Rat-roi *(élite de la famille Rat des galeries)*
 
@@ -1050,9 +1050,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Queue de rat 90 % (×2–4), Dent de rat 70 % (×1–2), Coiffe du Fouineur 6 %, Amulette du Fouineur 6 %, Cape du Fouineur 6 % ; **brumes** 5–15
 - **Où le trouver** : Terrain 1 (`chasse_rat_des_galeries_1`, apparition spontanée) · Terrain 2 (`chasse_rat_des_galeries_2`, apparition spontanée) · Terrain 3 (`chasse_rat_des_galeries_3`, apparition spontanée) · Terrain 4 (`chasse_rat_des_galeries_4`, apparition spontanée) · Repaire de Rat-roi (`chasse_rat_des_galeries_boss`, apparition spontanée) · Entrée des galeries (`crasse_roc_0_0`, apparition spontanée) · La Rataillerie (`crasse_roc_0_1`, apparition spontanée) · Le Crassier (`crasse_roc_1_0`, apparition spontanée)
 
-| PV | Init. | XP |
-|---|---|---|
-| 40 | 90 | 60 |
+| PV | Init. |
+|---|---|
+| 40 | 90 |
 
 #### Vampipistrelle *(famille)*
 
@@ -1064,9 +1064,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Aile de vampipistrelle 55 % (×1–2), Guano luisant 12 %, Anneau du Bonhomme de Neige 3 %, Ceinture du Bonhomme de Neige 3 %, Bottes du Bonhomme de Neige 3 % ; **brumes** 4–9
 - **Où le trouver** : Terrain 1 (`chasse_vampipistrelle_1`, 3 groupes) · Terrain 2 (`chasse_vampipistrelle_2`, 3 groupes) · Terrain 3 (`chasse_vampipistrelle_3`, 3 groupes) · Terrain 4 (`chasse_vampipistrelle_4`, 3 groupes) · Repaire de Vampipistrelle comtesse (`chasse_vampipistrelle_boss`, 1 groupe) · Galerie effondrée (`crasse_roc_1_1`, 3 groupes, dont 2 au hasard) · Forges noires (`crasse_roc_1_2`, 1 groupe) · Puits des Vampipistrelles (`crasse_roc_2_0`, 3 groupes, dont 2 au hasard) · Poste avancé de la Milice (`crasse_roc_2_1`, 1 groupe)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 25 | 125 | 35 | 8 | 8 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 25 | 125 | 8 | 8 |
 
 #### Vampipistrelle comtesse *(élite de la famille Vampipistrelle)*
 
@@ -1078,9 +1078,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Aile de vampipistrelle 88 % (×2–4), Guano luisant 48 %, Anneau du Bonhomme de Neige 13 %, Ceinture du Bonhomme de Neige 13 %, Bottes du Bonhomme de Neige 13 % ; **brumes** 10–22
 - **Où le trouver** : Terrain 1 (`chasse_vampipistrelle_1`, apparition spontanée) · Terrain 2 (`chasse_vampipistrelle_2`, apparition spontanée) · Terrain 3 (`chasse_vampipistrelle_3`, apparition spontanée) · Terrain 4 (`chasse_vampipistrelle_4`, apparition spontanée) · Repaire de Vampipistrelle comtesse (`chasse_vampipistrelle_boss`, apparition spontanée) · Galerie effondrée (`crasse_roc_1_1`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · Puits des Vampipistrelles (`crasse_roc_2_0`, apparition spontanée) · Poste avancé de la Milice (`crasse_roc_2_1`, apparition spontanée)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 74 | 150 | 130 | 26 | 26 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 74 | 150 | 26 | 26 |
 
 #### Contremaître zélé *(famille)*
 
@@ -1092,9 +1092,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Sifflet de contremaître 50 % (×1–2), Registre des heures 12 %, Anneau du Pyromane Repenti 3 %, Ceinture du Pyromane Repenti 3 %, Bottes du Pyromane Repenti 3 %, Coiffe du Pyromane Récidiviste 3 %, Cape du Pyromane Récidiviste 3 %, Amulette du Pyromane Récidiviste 3 %, Sceptre du Pyromane Récidiviste 2 % ; **brumes** 9–22
 - **Où le trouver** : Terrain 1 (`chasse_contremaitre_zele_1`, 3 groupes) · Terrain 2 (`chasse_contremaitre_zele_2`, 3 groupes) · Terrain 3 (`chasse_contremaitre_zele_3`, 3 groupes) · Terrain 4 (`chasse_contremaitre_zele_4`, 3 groupes) · Repaire de Contremaître en chef (`chasse_contremaitre_zele_boss`, 1 groupe) · Route des Charrois (`crasse_roc_0_2`, 3 groupes, dont 2 au hasard) · Forges noires (`crasse_roc_1_2`, 4 groupes, dont 2 au hasard) · L'Abîme du Balourd (`crasse_roc_1_3`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Intel. | Agi. |
-|---|---|---|---|---|---|
-| 49 | 105 | 116 | 20 | 20 | 20 |
+| PV | Init. | Force | Intel. | Agi. |
+|---|---|---|---|---|
+| 49 | 105 | 20 | 20 | 20 |
 
 #### Contremaître en chef *(élite de la famille Contremaître zélé)*
 
@@ -1106,9 +1106,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Sifflet de contremaître 80 % (×2–4), Registre des heures 48 %, Anneau du Pyromane Repenti 13 %, Ceinture du Pyromane Repenti 13 %, Bottes du Pyromane Repenti 13 %, Coiffe du Pyromane Récidiviste 13 %, Cape du Pyromane Récidiviste 13 %, Amulette du Pyromane Récidiviste 13 %, Sceptre du Pyromane Récidiviste 10 % ; **brumes** 22–55
 - **Où le trouver** : Terrain 1 (`chasse_contremaitre_zele_1`, apparition spontanée) · Terrain 2 (`chasse_contremaitre_zele_2`, apparition spontanée) · Terrain 3 (`chasse_contremaitre_zele_3`, apparition spontanée) · Terrain 4 (`chasse_contremaitre_zele_4`, apparition spontanée) · Repaire de Contremaître en chef (`chasse_contremaitre_zele_boss`, apparition spontanée) · Route des Charrois (`crasse_roc_0_2`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · L'Abîme du Balourd (`crasse_roc_1_3`, apparition spontanée)
 
-| PV | Init. | XP | Force | Intel. | Agi. |
-|---|---|---|---|---|---|
-| 130 | 130 | 314 | 38 | 38 | 38 |
+| PV | Init. | Force | Intel. | Agi. |
+|---|---|---|---|---|
+| 130 | 130 | 38 | 38 | 38 |
 
 #### Ferrailleur orc *(famille)*
 
@@ -1120,9 +1120,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Boulon tordu 50 % (×1–2), Tôle noircie 12 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_ferrailleur_orc_1`, 3 groupes) · Terrain 2 (`chasse_ferrailleur_orc_2`, 3 groupes) · Terrain 3 (`chasse_ferrailleur_orc_3`, 3 groupes) · Terrain 4 (`chasse_ferrailleur_orc_4`, 3 groupes) · Repaire de Ferrailleur blindé (`chasse_ferrailleur_orc_boss`, 1 groupe) · Arène des Gueulards (`crasse_roc_3_1`, 1 groupe) · Camp des Grognards (`crasse_roc_3_2`, 3 groupes, dont 1 au hasard) · Coulée de scories (`crasse_roc_4_1`, 3 groupes, dont 2 au hasard) · Tribune du Chef (`crasse_roc_4_2`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 50 | 100 | 110 | 18 | 18 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 50 | 100 | 18 | 18 |
 
 #### Ferrailleur blindé *(élite de la famille Ferrailleur orc)*
 
@@ -1134,9 +1134,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Boulon tordu 90 % (×2–4), Tôle noircie 50 % (×1–2) ; **brumes** 20–40
 - **Où le trouver** : Terrain 1 (`chasse_ferrailleur_orc_1`, apparition spontanée) · Terrain 2 (`chasse_ferrailleur_orc_2`, apparition spontanée) · Terrain 3 (`chasse_ferrailleur_orc_3`, apparition spontanée) · Terrain 4 (`chasse_ferrailleur_orc_4`, apparition spontanée) · Repaire de Ferrailleur blindé (`chasse_ferrailleur_orc_boss`, apparition spontanée) · Arène des Gueulards (`crasse_roc_3_1`, apparition spontanée) · Camp des Grognards (`crasse_roc_3_2`, apparition spontanée) · Coulée de scories (`crasse_roc_4_1`, apparition spontanée) · Tribune du Chef (`crasse_roc_4_2`, apparition spontanée)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 100 | 115 | 230 | 28 | 28 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 100 | 115 | 28 | 28 |
 
 #### Gorgrak la Grande Gueule *(boss)*
 
@@ -1150,9 +1150,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Mâchoire de Gorgrak 100 % ; **brumes** 90–150
 - **Où le trouver** : Tribune du Chef (`crasse_roc_4_2`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 300 | 100 | 760 | 18 | 22 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 300 | 100 | 18 | 22 |
 
 #### Le Balourd des Abîmes *(boss)*
 
@@ -1167,9 +1167,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Corne du Balourd 100 % ; **brumes** 90–150
 - **Où le trouver** : L'Abîme du Balourd (`crasse_roc_1_3`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Intel. |
-|---|---|---|---|
-| 300 | 90 | 760 | 20 |
+| PV | Init. | Intel. |
+|---|---|---|
+| 300 | 90 | 20 |
 
 #### Le Colonel Ossature *(boss)*
 
@@ -1183,9 +1183,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Épaulette du Colonel 100 % ; **brumes** 90–150
 - **Où le trouver** : Crypte du Colonel (`crasse_roc_1_-3`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 300 | 95 | 760 | 20 | 20 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 300 | 95 | 20 | 20 |
 
 #### Milicien de Hautepierre *(famille)*
 
@@ -1197,9 +1197,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Maillon de cotte 50 % (×1–3), Écusson de milice 12 %, Cape du Forgeron Hargneux 3 %, Ceinture du Forgeron Hargneux 3 %, Bottes du Forgeron Hargneux 3 % ; **brumes** 7–16
 - **Où le trouver** : Terrain 1 (`chasse_milicien_de_hautepierre_1`, 3 groupes) · Terrain 2 (`chasse_milicien_de_hautepierre_2`, 3 groupes) · Terrain 3 (`chasse_milicien_de_hautepierre_3`, 3 groupes) · Terrain 4 (`chasse_milicien_de_hautepierre_4`, 3 groupes) · Repaire de Sergent de la milice (`chasse_milicien_de_hautepierre_boss`, 1 groupe) · Forges noires (`crasse_roc_1_2`, 1 groupe, dont 1 au hasard) · Poste avancé de la Milice (`crasse_roc_2_1`, 4 groupes, dont 2 au hasard) · Carrière aux Échos (`crasse_roc_2_2`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 46 | 105 | 86 | 32 |
+| PV | Init. | Force |
+|---|---|---|
+| 46 | 105 | 32 |
 
 #### Sergent de la milice *(élite de la famille Milicien de Hautepierre)*
 
@@ -1211,9 +1211,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Maillon de cotte 80 % (×2–5), Écusson de milice 48 %, Cape du Forgeron Hargneux 13 %, Ceinture du Forgeron Hargneux 13 %, Bottes du Forgeron Hargneux 13 % ; **brumes** 18–40
 - **Où le trouver** : Terrain 1 (`chasse_milicien_de_hautepierre_1`, apparition spontanée) · Terrain 2 (`chasse_milicien_de_hautepierre_2`, apparition spontanée) · Terrain 3 (`chasse_milicien_de_hautepierre_3`, apparition spontanée) · Terrain 4 (`chasse_milicien_de_hautepierre_4`, apparition spontanée) · Repaire de Sergent de la milice (`chasse_milicien_de_hautepierre_boss`, apparition spontanée) · Forges noires (`crasse_roc_1_2`, apparition spontanée) · Poste avancé de la Milice (`crasse_roc_2_1`, apparition spontanée) · Carrière aux Échos (`crasse_roc_2_2`, apparition spontanée)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 118 | 125 | 221 | 54 |
+| PV | Init. | Force |
+|---|---|---|
+| 118 | 125 | 54 |
 
 #### Vétéran de la Première Ombre *(famille)*
 
@@ -1225,9 +1225,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plaque rouillée 50 % (×1–2), Médaille de service 12 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_veteran_de_la_premiere_ombre_1`, 3 groupes) · Terrain 2 (`chasse_veteran_de_la_premiere_ombre_2`, 3 groupes) · Terrain 3 (`chasse_veteran_de_la_premiere_ombre_3`, 3 groupes) · Terrain 4 (`chasse_veteran_de_la_premiere_ombre_4`, 3 groupes) · Repaire de Adjudant Rotule (`chasse_veteran_de_la_premiere_ombre_boss`, 1 groupe) · Catacombes de l'Appel (`crasse_roc_0_-2`, 1 groupe) · Charnier des Gradés (`crasse_roc_0_-3`, 3 groupes, dont 1 au hasard) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, 3 groupes, dont 2 au hasard) · Crypte du Colonel (`crasse_roc_1_-3`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 50 | 100 | 110 | 18 | 18 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 50 | 100 | 18 | 18 |
 
 #### Adjudant Rotule *(élite de la famille Vétéran de la Première Ombre)*
 
@@ -1239,9 +1239,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plaque rouillée 90 % (×2–4), Médaille de service 50 % (×1–2) ; **brumes** 20–40
 - **Où le trouver** : Terrain 1 (`chasse_veteran_de_la_premiere_ombre_1`, apparition spontanée) · Terrain 2 (`chasse_veteran_de_la_premiere_ombre_2`, apparition spontanée) · Terrain 3 (`chasse_veteran_de_la_premiere_ombre_3`, apparition spontanée) · Terrain 4 (`chasse_veteran_de_la_premiere_ombre_4`, apparition spontanée) · Repaire de Adjudant Rotule (`chasse_veteran_de_la_premiere_ombre_boss`, apparition spontanée) · Catacombes de l'Appel (`crasse_roc_0_-2`, apparition spontanée) · Charnier des Gradés (`crasse_roc_0_-3`, apparition spontanée) · Caisse de retraite des Trépassés (`crasse_roc_1_-2`, apparition spontanée) · Crypte du Colonel (`crasse_roc_1_-3`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 100 | 120 | 230 | 28 | 28 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 100 | 120 | 28 | 28 |
 
 #### Grouilleur de braise *(variante corrompue de Grouilleur)*
 
@@ -1253,9 +1253,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Carapace fumante 50 % (×1–2), Braise de grouilleur 50 % (×1–2), Glande incandescente 3 %, Anneau du Pyromane Récidiviste 4 %, Ceinture du Pyromane Récidiviste 4 %, Bottes du Pyromane Récidiviste 4 % ; **brumes** 14–34
 - **Où le trouver** : L'Abîme du Balourd (`crasse_roc_1_3`, 1 groupe, dont 1 après Le Balourd des Abîmes) · Pont des Trolls (`hautepierre_2_3`, 1 groupe, dont 1 au hasard) · Gorges du Troll (`hautepierre_2_4`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 97 | 100 | 235 | 34 | 34 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 97 | 100 | 34 | 34 |
 
 ### Sylvebrume (elfes)
 
@@ -1269,9 +1269,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Écorce vivante 60 % (×1–3), Sève ancienne 10 % ; **brumes** 5–12
 - **Où le trouver** : Terrain 1 (`chasse_arbre_vivant_1`, 3 groupes) · Terrain 2 (`chasse_arbre_vivant_2`, 3 groupes) · Terrain 3 (`chasse_arbre_vivant_3`, 3 groupes) · Terrain 4 (`chasse_arbre_vivant_4`, 3 groupes) · Repaire de Arbre millénaire (`chasse_arbre_vivant_boss`, 1 groupe) · Cœur de la Toile (`sylvebrume_0_2`, 1 groupe, dont 1 après La Mère-Toile) · Futaie ancienne (`sylvebrume_1_0`, 3 groupes, dont 2 au hasard) · Coupe rase (`sylvebrume_1_1`, 1 groupe, dont 1 au hasard) · Bosquet des Cerfs (`sylvebrume_2_0`, 2 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 68 | 45 | 68 | 6 | 6 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 68 | 45 | 6 | 6 |
 
 #### Arbre millénaire *(élite de la famille Arbre vivant)*
 
@@ -1283,9 +1283,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Écorce vivante 90 % (×2–5), Sève ancienne 40 % (×1–2) ; **brumes** 15–35
 - **Où le trouver** : Terrain 1 (`chasse_arbre_vivant_1`, apparition spontanée) · Terrain 2 (`chasse_arbre_vivant_2`, apparition spontanée) · Terrain 3 (`chasse_arbre_vivant_3`, apparition spontanée) · Terrain 4 (`chasse_arbre_vivant_4`, apparition spontanée) · Repaire de Arbre millénaire (`chasse_arbre_vivant_boss`, apparition spontanée) · Cœur de la Toile (`sylvebrume_0_2`, apparition spontanée) · Futaie ancienne (`sylvebrume_1_0`, apparition spontanée) · Coupe rase (`sylvebrume_1_1`, apparition spontanée) · Bosquet des Cerfs (`sylvebrume_2_0`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 150 | 50 | 180 | 25 | 25 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 150 | 50 | 25 | 25 |
 
 #### Cerf enchanté *(famille)*
 
@@ -1297,9 +1297,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Poil scintillant 50 % (×1–2), Bois de cerf enchanté 20 %, Coiffe du Courant d'Air 3 %, Cape du Courant d'Air 3 %, Amulette du Courant d'Air 3 % ; **brumes** 4–10
 - **Où le trouver** : Terrain 1 (`chasse_cerf_enchante_1`, 3 groupes) · Terrain 2 (`chasse_cerf_enchante_2`, 3 groupes) · Terrain 3 (`chasse_cerf_enchante_3`, 3 groupes) · Terrain 4 (`chasse_cerf_enchante_4`, 3 groupes) · Repaire de Grand cerf de la Lisière (`chasse_cerf_enchante_boss`, 1 groupe) · Futaie ancienne (`sylvebrume_1_0`, 3 groupes, dont 2 au hasard) · Bosquet des Cerfs (`sylvebrume_2_0`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 40 | 115 | 51 | 2 | 2 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 40 | 115 | 2 | 2 |
 
 #### Grand cerf de la Lisière *(élite de la famille Cerf enchanté)*
 
@@ -1311,9 +1311,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Poil scintillant 90 % (×2–4), Bois de cerf enchanté 60 % (×1–2), Coiffe du Courant d'Air 8 %, Cape du Courant d'Air 8 %, Amulette du Courant d'Air 8 % ; **brumes** 12–30
 - **Où le trouver** : Terrain 1 (`chasse_cerf_enchante_1`, apparition spontanée) · Terrain 2 (`chasse_cerf_enchante_2`, apparition spontanée) · Terrain 3 (`chasse_cerf_enchante_3`, apparition spontanée) · Terrain 4 (`chasse_cerf_enchante_4`, apparition spontanée) · Repaire de Grand cerf de la Lisière (`chasse_cerf_enchante_boss`, apparition spontanée) · Futaie ancienne (`sylvebrume_1_0`, apparition spontanée) · Bosquet des Cerfs (`sylvebrume_2_0`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 90 | 150 | 150 | 20 | 20 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 90 | 150 | 20 | 20 |
 
 #### Limace gourmande *(famille)*
 
@@ -1325,9 +1325,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Bave de limace 60 % (×1–2), Mucus épais 15 % ; **brumes** 1–4
 - **Où le trouver** : Terrain 1 (`chasse_limace_gourmande_1`, 3 groupes) · Terrain 2 (`chasse_limace_gourmande_2`, 3 groupes) · Terrain 3 (`chasse_limace_gourmande_3`, 3 groupes) · Terrain 4 (`chasse_limace_gourmande_4`, 3 groupes) · Repaire de Limace reine (`chasse_limace_gourmande_boss`, 1 groupe) · Rond des Rumeurs (`sylvebrume_3_0`, 3 groupes, dont 2 au hasard) · Souche-Relais (`sylvebrume_3_1`, 2 groupes, dont 1 au hasard) · Sous-bois des Spores (`sylvebrume_4_0`, 3 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Percep. |
-|---|---|---|---|
-| 16 | 60 | 14 | 4 |
+| PV | Init. | Percep. |
+|---|---|---|
+| 16 | 60 | 4 |
 
 #### Limace reine *(élite de la famille Limace gourmande)*
 
@@ -1339,9 +1339,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Bave de limace 90 % (×2–4), Mucus épais 60 % (×1–2) ; **brumes** 5–12
 - **Où le trouver** : Terrain 1 (`chasse_limace_gourmande_1`, apparition spontanée) · Terrain 2 (`chasse_limace_gourmande_2`, apparition spontanée) · Terrain 3 (`chasse_limace_gourmande_3`, apparition spontanée) · Terrain 4 (`chasse_limace_gourmande_4`, apparition spontanée) · Repaire de Limace reine (`chasse_limace_gourmande_boss`, apparition spontanée) · Rond des Rumeurs (`sylvebrume_3_0`, apparition spontanée) · Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Sous-bois des Spores (`sylvebrume_4_0`, apparition spontanée)
 
-| PV | Init. | XP | Percep. |
-|---|---|---|---|
-| 34 | 80 | 40 | 10 |
+| PV | Init. | Percep. |
+|---|---|---|
+| 34 | 80 | 10 |
 
 #### Morille grincheuse *(famille)*
 
@@ -1353,9 +1353,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Chapeau de morille 60 % (×1–2), Spores grincheuses 12 %, Coiffe du Mauvais Œil 2 %, Cape du Mauvais Œil 2 %, Amulette du Mauvais Œil 2 % ; **brumes** 3–5
 - **Où le trouver** : Terrain 1 (`chasse_morille_grincheuse_1`, 3 groupes) · Terrain 2 (`chasse_morille_grincheuse_2`, 3 groupes) · Terrain 3 (`chasse_morille_grincheuse_3`, 3 groupes) · Terrain 4 (`chasse_morille_grincheuse_4`, 3 groupes) · Repaire de Vieille Morille rancunière (`chasse_morille_grincheuse_boss`, 1 groupe) · Clairière de la Lisière (`sylvebrume_0_0`, 3 groupes, dont 2 au hasard) · Sous-bois moussu (`sylvebrume_0_1`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP |
-|---|---|---|
-| 14 | 40 | 8 |
+| PV | Init. |
+|---|---|
+| 14 | 40 |
 
 #### Vieille Morille rancunière *(élite de la famille Morille grincheuse)*
 
@@ -1367,9 +1367,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Chapeau de morille 90 % (×2–4), Spores grincheuses 48 %, Coiffe du Mauvais Œil 12 %, Cape du Mauvais Œil 12 %, Amulette du Mauvais Œil 12 % ; **brumes** 8–12
 - **Où le trouver** : Terrain 1 (`chasse_morille_grincheuse_1`, apparition spontanée) · Terrain 2 (`chasse_morille_grincheuse_2`, apparition spontanée) · Terrain 3 (`chasse_morille_grincheuse_3`, apparition spontanée) · Terrain 4 (`chasse_morille_grincheuse_4`, apparition spontanée) · Repaire de Vieille Morille rancunière (`chasse_morille_grincheuse_boss`, apparition spontanée) · Clairière de la Lisière (`sylvebrume_0_0`, apparition spontanée) · Sous-bois moussu (`sylvebrume_0_1`, apparition spontanée)
 
-| PV | Init. | XP | Percep. |
-|---|---|---|---|
-| 54 | 70 | 80 | 30 |
+| PV | Init. | Percep. |
+|---|---|---|
+| 54 | 70 | 30 |
 
 #### Vesse-de-loup bavarde *(famille)*
 
@@ -1381,9 +1381,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Spores bavardes 55 % (×1–2), Chapeau de vesse 15 % ; **brumes** 3–8
 - **Où le trouver** : Terrain 1 (`chasse_vesse_de_loup_bavarde_1`, 3 groupes) · Terrain 2 (`chasse_vesse_de_loup_bavarde_2`, 3 groupes) · Terrain 3 (`chasse_vesse_de_loup_bavarde_3`, 3 groupes) · Terrain 4 (`chasse_vesse_de_loup_bavarde_4`, 3 groupes) · Repaire de Pied-de-Mouton ancestral (`chasse_vesse_de_loup_bavarde_boss`, 1 groupe) · Souche-Relais (`sylvebrume_3_1`, 3 groupes, dont 2 au hasard) · Cave à champignons (`sylvebrume_3_2`, 1 groupe) · Sous-bois des Spores (`sylvebrume_4_0`, 3 groupes, dont 1 au hasard) · Humus profond (`sylvebrume_4_1`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Intel. | Percep. |
-|---|---|---|---|---|
-| 24 | 75 | 30 | 4 | 6 |
+| PV | Init. | Intel. | Percep. |
+|---|---|---|---|
+| 24 | 75 | 4 | 6 |
 
 #### Pied-de-Mouton ancestral *(élite de la famille Vesse-de-loup bavarde)*
 
@@ -1395,9 +1395,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Spores bavardes 90 % (×2–4), Chapeau de vesse 60 % (×1–2) ; **brumes** 12–26
 - **Où le trouver** : Terrain 1 (`chasse_vesse_de_loup_bavarde_1`, apparition spontanée) · Terrain 2 (`chasse_vesse_de_loup_bavarde_2`, apparition spontanée) · Terrain 3 (`chasse_vesse_de_loup_bavarde_3`, apparition spontanée) · Terrain 4 (`chasse_vesse_de_loup_bavarde_4`, apparition spontanée) · Repaire de Pied-de-Mouton ancestral (`chasse_vesse_de_loup_bavarde_boss`, apparition spontanée) · Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Cave à champignons (`sylvebrume_3_2`, apparition spontanée) · Sous-bois des Spores (`sylvebrume_4_0`, apparition spontanée) · Humus profond (`sylvebrume_4_1`, apparition spontanée)
 
-| PV | Init. | XP | Intel. | Percep. |
-|---|---|---|---|---|
-| 80 | 100 | 150 | 10 | 20 |
+| PV | Init. | Intel. | Percep. |
+|---|---|---|---|
+| 80 | 100 | 10 | 20 |
 
 #### Élémentaire mal éclos *(famille)*
 
@@ -1409,9 +1409,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Fragment indécis 55 % (×1–2), Larme de source 15 % ; **brumes** 3–8
 - **Où le trouver** : Terrain 1 (`chasse_elementaire_mal_eclos_1`, 3 groupes) · Terrain 2 (`chasse_elementaire_mal_eclos_2`, 3 groupes) · Terrain 3 (`chasse_elementaire_mal_eclos_3`, 3 groupes) · Terrain 4 (`chasse_elementaire_mal_eclos_4`, 3 groupes) · Repaire de Grand Mal-Éclos (`chasse_elementaire_mal_eclos_boss`, 1 groupe) · Brasier source (`sylvebrume_0_-2`, 3 groupes, dont 2 au hasard) · Glacier source (`sylvebrume_0_-3`, 1 groupe) · Forge source (`sylvebrume_1_-1`, 3 groupes, dont 1 au hasard) · Orage source (`sylvebrume_1_-2`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Intel. | Percep. |
-|---|---|---|---|---|
-| 26 | 80 | 30 | 6 | 6 |
+| PV | Init. | Intel. | Percep. |
+|---|---|---|---|
+| 26 | 80 | 6 | 6 |
 
 #### Grand Mal-Éclos *(élite de la famille Élémentaire mal éclos)*
 
@@ -1423,9 +1423,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Fragment indécis 90 % (×2–4), Larme de source 60 % (×1–2) ; **brumes** 12–26
 - **Où le trouver** : Terrain 1 (`chasse_elementaire_mal_eclos_1`, apparition spontanée) · Terrain 2 (`chasse_elementaire_mal_eclos_2`, apparition spontanée) · Terrain 3 (`chasse_elementaire_mal_eclos_3`, apparition spontanée) · Terrain 4 (`chasse_elementaire_mal_eclos_4`, apparition spontanée) · Repaire de Grand Mal-Éclos (`chasse_elementaire_mal_eclos_boss`, apparition spontanée) · Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Glacier source (`sylvebrume_0_-3`, apparition spontanée) · Forge source (`sylvebrume_1_-1`, apparition spontanée) · Orage source (`sylvebrume_1_-2`, apparition spontanée)
 
-| PV | Init. | XP | Intel. | Percep. |
-|---|---|---|---|---|
-| 85 | 105 | 150 | 18 | 18 |
+| PV | Init. | Intel. | Percep. |
+|---|---|---|---|
+| 85 | 105 | 18 | 18 |
 
 #### Étincelle folle *(famille)*
 
@@ -1437,9 +1437,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Étincelle captive 60 % (×1–2), Braise vive 15 % ; **brumes** 1–4
 - **Où le trouver** : Terrain 1 (`chasse_etincelle_folle_1`, 3 groupes) · Terrain 2 (`chasse_etincelle_folle_2`, 3 groupes) · Terrain 3 (`chasse_etincelle_folle_3`, 3 groupes) · Terrain 4 (`chasse_etincelle_folle_4`, 3 groupes) · Repaire de Grande Étincelle (`chasse_etincelle_folle_boss`, 1 groupe) · Bassin des Éclosions (`sylvebrume_0_-1`, 3 groupes, dont 2 au hasard) · Brasier source (`sylvebrume_0_-2`, 2 groupes, dont 1 au hasard) · Forge source (`sylvebrume_1_-1`, 3 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Intel. | Agi. |
-|---|---|---|---|---|
-| 14 | 90 | 14 | 3 | 3 |
+| PV | Init. | Intel. | Agi. |
+|---|---|---|---|
+| 14 | 90 | 3 | 3 |
 
 #### Grande Étincelle *(élite de la famille Étincelle folle)*
 
@@ -1451,9 +1451,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Étincelle captive 90 % (×2–4), Braise vive 60 % (×1–2) ; **brumes** 5–12
 - **Où le trouver** : Terrain 1 (`chasse_etincelle_folle_1`, apparition spontanée) · Terrain 2 (`chasse_etincelle_folle_2`, apparition spontanée) · Terrain 3 (`chasse_etincelle_folle_3`, apparition spontanée) · Terrain 4 (`chasse_etincelle_folle_4`, apparition spontanée) · Repaire de Grande Étincelle (`chasse_etincelle_folle_boss`, apparition spontanée) · Bassin des Éclosions (`sylvebrume_0_-1`, apparition spontanée) · Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Forge source (`sylvebrume_1_-1`, apparition spontanée)
 
-| PV | Init. | XP | Intel. | Agi. |
-|---|---|---|---|---|
-| 30 | 110 | 40 | 8 | 8 |
+| PV | Init. | Intel. | Agi. |
+|---|---|---|---|
+| 30 | 110 | 8 | 8 |
 
 #### Bûcheron de Brumerive *(famille)*
 
@@ -1465,9 +1465,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Copeaux de bois 55 % (×1–3), Bon de coupe 12 %, Anneau de l'Enfant de Chœur 3 %, Ceinture de l'Enfant de Chœur 3 %, Bottes de l'Enfant de Chœur 3 %, Coiffe du Bedeau Zélé 3 %, Cape du Bedeau Zélé 3 %, Amulette du Bedeau Zélé 3 %, Masse du Bedeau Zélé 2 % ; **brumes** 8–19
 - **Où le trouver** : Terrain 1 (`chasse_bucheron_de_brumerive_1`, 3 groupes) · Terrain 2 (`chasse_bucheron_de_brumerive_2`, 3 groupes) · Terrain 3 (`chasse_bucheron_de_brumerive_3`, 3 groupes) · Terrain 4 (`chasse_bucheron_de_brumerive_4`, 3 groupes) · Repaire de Abatteur en chef (`chasse_bucheron_de_brumerive_boss`, 1 groupe) · Coupe rase (`sylvebrume_1_1`, 3 groupes, dont 2 au hasard) · Toiles grises (`sylvebrume_1_2`, 1 groupe) · Scierie de Brumerive (`sylvebrume_2_1`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 59 | 95 | 102 | 32 |
+| PV | Init. | Force |
+|---|---|---|
+| 59 | 95 | 32 |
 
 #### Abatteur en chef *(élite de la famille Bûcheron de Brumerive)*
 
@@ -1479,9 +1479,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Copeaux de bois 88 % (×2–5), Bon de coupe 48 %, Anneau de l'Enfant de Chœur 13 %, Ceinture de l'Enfant de Chœur 13 %, Bottes de l'Enfant de Chœur 13 %, Coiffe du Bedeau Zélé 13 %, Cape du Bedeau Zélé 13 %, Amulette du Bedeau Zélé 13 %, Masse du Bedeau Zélé 10 % ; **brumes** 20–48
 - **Où le trouver** : Terrain 1 (`chasse_bucheron_de_brumerive_1`, apparition spontanée) · Terrain 2 (`chasse_bucheron_de_brumerive_2`, apparition spontanée) · Terrain 3 (`chasse_bucheron_de_brumerive_3`, apparition spontanée) · Terrain 4 (`chasse_bucheron_de_brumerive_4`, apparition spontanée) · Repaire de Abatteur en chef (`chasse_bucheron_de_brumerive_boss`, apparition spontanée) · Coupe rase (`sylvebrume_1_1`, apparition spontanée) · Toiles grises (`sylvebrume_1_2`, apparition spontanée) · Scierie de Brumerive (`sylvebrume_2_1`, apparition spontanée)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 153 | 115 | 266 | 54 |
+| PV | Init. | Force |
+|---|---|---|
+| 153 | 115 | 54 |
 
 #### Gardien de source *(famille)*
 
@@ -1493,9 +1493,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Galet de source 50 % (×1–2), Noyau de gardien 12 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_gardien_de_source_1`, 3 groupes) · Terrain 2 (`chasse_gardien_de_source_2`, 3 groupes) · Terrain 3 (`chasse_gardien_de_source_3`, 3 groupes) · Terrain 4 (`chasse_gardien_de_source_4`, 3 groupes) · Repaire de Gardien du Puits (`chasse_gardien_de_source_boss`, 1 groupe) · Brasier source (`sylvebrume_0_-2`, 1 groupe) · Glacier source (`sylvebrume_0_-3`, 3 groupes, dont 1 au hasard) · Orage source (`sylvebrume_1_-2`, 3 groupes, dont 2 au hasard) · Puits des Origines (`sylvebrume_1_-3`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 55 | 95 | 110 | 18 | 14 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 55 | 95 | 18 | 14 |
 
 #### Gardien du Puits *(élite de la famille Gardien de source)*
 
@@ -1507,9 +1507,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Galet de source 90 % (×2–4), Noyau de gardien 50 % (×1–2) ; **brumes** 20–40
 - **Où le trouver** : Terrain 1 (`chasse_gardien_de_source_1`, apparition spontanée) · Terrain 2 (`chasse_gardien_de_source_2`, apparition spontanée) · Terrain 3 (`chasse_gardien_de_source_3`, apparition spontanée) · Terrain 4 (`chasse_gardien_de_source_4`, apparition spontanée) · Repaire de Gardien du Puits (`chasse_gardien_de_source_boss`, apparition spontanée) · Brasier source (`sylvebrume_0_-2`, apparition spontanée) · Glacier source (`sylvebrume_0_-3`, apparition spontanée) · Orage source (`sylvebrume_1_-2`, apparition spontanée) · Puits des Origines (`sylvebrume_1_-3`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 115 | 110 | 230 | 28 | 22 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 115 | 110 | 28 | 22 |
 
 #### L'Indécis *(boss)*
 
@@ -1523,9 +1523,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Cœur de l'Indécis 100 % ; **brumes** 90–150
 - **Où le trouver** : Puits des Origines (`sylvebrume_1_-3`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 300 | 100 | 760 | 20 | 20 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 300 | 100 | 20 | 20 |
 
 #### La Mère-Toile *(boss)*
 
@@ -1540,9 +1540,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Soie de la Mère-Toile 100 % ; **brumes** 80–140
 - **Où le trouver** : Cœur de la Toile (`sylvebrume_0_2`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 300 | 130 | 720 | 25 | 25 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 300 | 130 | 25 | 25 |
 
 #### La Rumeur *(boss)*
 
@@ -1556,9 +1556,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Écho de la Rumeur 100 % ; **brumes** 90–150
 - **Où le trouver** : Cœur du Réseau (`sylvebrume_4_2`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 300 | 105 | 760 | 18 | 22 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 300 | 105 | 18 | 22 |
 
 #### Mycélium errant *(famille)*
 
@@ -1570,9 +1570,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Filament blanc 50 % (×1–2), Motte d'humus 12 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_mycelium_errant_1`, 3 groupes) · Terrain 2 (`chasse_mycelium_errant_2`, 3 groupes) · Terrain 3 (`chasse_mycelium_errant_3`, 3 groupes) · Terrain 4 (`chasse_mycelium_errant_4`, 3 groupes) · Repaire de Grand Réseau errant (`chasse_mycelium_errant_boss`, 1 groupe) · Souche-Relais (`sylvebrume_3_1`, 1 groupe) · Cave à champignons (`sylvebrume_3_2`, 3 groupes, dont 1 au hasard) · Humus profond (`sylvebrume_4_1`, 3 groupes, dont 2 au hasard) · Cœur du Réseau (`sylvebrume_4_2`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 55 | 95 | 110 | 18 | 14 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 55 | 95 | 18 | 14 |
 
 #### Grand Réseau errant *(élite de la famille Mycélium errant)*
 
@@ -1584,9 +1584,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Filament blanc 90 % (×2–4), Motte d'humus 50 % (×1–2) ; **brumes** 20–40
 - **Où le trouver** : Terrain 1 (`chasse_mycelium_errant_1`, apparition spontanée) · Terrain 2 (`chasse_mycelium_errant_2`, apparition spontanée) · Terrain 3 (`chasse_mycelium_errant_3`, apparition spontanée) · Terrain 4 (`chasse_mycelium_errant_4`, apparition spontanée) · Repaire de Grand Réseau errant (`chasse_mycelium_errant_boss`, apparition spontanée) · Souche-Relais (`sylvebrume_3_1`, apparition spontanée) · Cave à champignons (`sylvebrume_3_2`, apparition spontanée) · Humus profond (`sylvebrume_4_1`, apparition spontanée) · Cœur du Réseau (`sylvebrume_4_2`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 110 | 110 | 230 | 28 | 22 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 110 | 110 | 28 | 22 |
 
 #### Tisseuse de brume *(famille)*
 
@@ -1598,9 +1598,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Fil de brume 55 % (×1–3), Crochet d'araignée 12 %, Coiffe du Bonhomme de Neige 3 %, Cape du Bonhomme de Neige 3 %, Amulette du Bonhomme de Neige 3 %, Coiffe du Yéti Frileux 3 %, Cape du Yéti Frileux 3 %, Amulette du Yéti Frileux 3 %, Bâton du Yéti Frileux 2 % ; **brumes** 9–21
 - **Où le trouver** : Terrain 1 (`chasse_tisseuse_de_brume_1`, 3 groupes) · Terrain 2 (`chasse_tisseuse_de_brume_2`, 3 groupes) · Terrain 3 (`chasse_tisseuse_de_brume_3`, 3 groupes) · Terrain 4 (`chasse_tisseuse_de_brume_4`, 3 groupes) · Repaire de Grande Tisseuse (`chasse_tisseuse_de_brume_boss`, 1 groupe) · Cœur de la Toile (`sylvebrume_0_2`, 3 groupes, dont 2 au hasard) · Toiles grises (`sylvebrume_1_2`, 4 groupes, dont 2 au hasard) · Orée du Sud (`sylvebrume_2_2`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 54 | 115 | 110 | 40 | 40 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 54 | 115 | 40 | 40 |
 
 #### Grande Tisseuse *(élite de la famille Tisseuse de brume)*
 
@@ -1612,9 +1612,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Fil de brume 88 % (×2–5), Crochet d'araignée 48 %, Coiffe du Bonhomme de Neige 13 %, Cape du Bonhomme de Neige 13 %, Amulette du Bonhomme de Neige 13 %, Coiffe du Yéti Frileux 13 %, Cape du Yéti Frileux 13 %, Amulette du Yéti Frileux 13 %, Bâton du Yéti Frileux 10 % ; **brumes** 22–52
 - **Où le trouver** : Terrain 1 (`chasse_tisseuse_de_brume_1`, apparition spontanée) · Terrain 2 (`chasse_tisseuse_de_brume_2`, apparition spontanée) · Terrain 3 (`chasse_tisseuse_de_brume_3`, apparition spontanée) · Terrain 4 (`chasse_tisseuse_de_brume_4`, apparition spontanée) · Repaire de Grande Tisseuse (`chasse_tisseuse_de_brume_boss`, apparition spontanée) · Cœur de la Toile (`sylvebrume_0_2`, apparition spontanée) · Toiles grises (`sylvebrume_1_2`, apparition spontanée) · Orée du Sud (`sylvebrume_2_2`, apparition spontanée)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 144 | 140 | 299 | 66 | 66 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 144 | 140 | 66 | 66 |
 
 #### Arbre calciné *(variante corrompue de Arbre vivant)*
 
@@ -1626,9 +1626,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Écorce calcinée 50 % (×1–2), Sève brûlante 50 % (×1–2), Nœud de braise 3 %, Anneau du Yéti Frileux 4 %, Ceinture du Yéti Frileux 4 %, Bottes du Yéti Frileux 4 % ; **brumes** 21–47
 - **Où le trouver** : Bois-Corbeau (`hautepierre_1_0`, 1 groupe) · Colline Pelée (`hautepierre_3_0`, 2 groupes, dont 2 au hasard) · Cœur de la Toile (`sylvebrume_0_2`, 1 groupe, dont 1 après La Mère-Toile)
 
-| PV | Init. | XP | Force | Intel. | Percep. |
-|---|---|---|---|---|---|
-| 148 | 45 | 322 | 38 | 38 | 38 |
+| PV | Init. | Force | Intel. | Percep. |
+|---|---|---|---|---|
+| 148 | 45 | 38 | 38 | 38 |
 
 ### Hautepierre
 
@@ -1642,9 +1642,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume de corbac 55 % (×1–3), Message intercepté 12 %, Anneau du Coup de Vent 3 %, Ceinture du Coup de Vent 3 %, Bottes du Coup de Vent 3 % ; **brumes** 15–34
 - **Où le trouver** : Terrain 1 (`chasse_corbac_espion_1`, 3 groupes) · Terrain 2 (`chasse_corbac_espion_2`, 3 groupes) · Terrain 3 (`chasse_corbac_espion_3`, 3 groupes) · Terrain 4 (`chasse_corbac_espion_4`, 3 groupes) · Repaire de Corbac chef espion (`chasse_corbac_espion_boss`, 1 groupe) · Bois-Corbeau (`hautepierre_1_0`, 4 groupes, dont 2 au hasard) · Vigie aux Corbacs (`hautepierre_1_1`, 3 groupes, dont 2 au hasard) · Colline Pelée (`hautepierre_3_0`, 2 groupes, dont 1 au hasard) · Ruines de la Vieille Garde (`hautepierre_3_1`, 1 groupe, dont 1 au hasard)
 
-| PV | Init. | XP | Agi. |
-|---|---|---|---|
-| 79 | 150 | 218 | 72 |
+| PV | Init. | Agi. |
+|---|---|---|
+| 79 | 150 | 72 |
 
 #### Corbac chef espion *(élite de la famille Corbac espion)*
 
@@ -1656,9 +1656,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume de corbac 88 % (×2–5), Message intercepté 48 %, Anneau du Coup de Vent 13 %, Ceinture du Coup de Vent 13 %, Bottes du Coup de Vent 13 %, Anneau de la Tornade Mal Lunée 8 %, Ceinture de la Tornade Mal Lunée 8 %, Bottes de la Tornade Mal Lunée 8 % ; **brumes** 38–85
 - **Où le trouver** : Terrain 1 (`chasse_corbac_espion_1`, apparition spontanée) · Terrain 2 (`chasse_corbac_espion_2`, apparition spontanée) · Terrain 3 (`chasse_corbac_espion_3`, apparition spontanée) · Terrain 4 (`chasse_corbac_espion_4`, apparition spontanée) · Repaire de Corbac chef espion (`chasse_corbac_espion_boss`, apparition spontanée) · Bois-Corbeau (`hautepierre_1_0`, apparition spontanée) · Vigie aux Corbacs (`hautepierre_1_1`, apparition spontanée) · Colline Pelée (`hautepierre_3_0`, apparition spontanée) · Ruines de la Vieille Garde (`hautepierre_3_1`, apparition spontanée)
 
-| PV | Init. | XP | Agi. |
-|---|---|---|---|
-| 206 | 180 | 554 | 102 |
+| PV | Init. | Agi. |
+|---|---|---|
+| 206 | 180 | 102 |
 
 #### Détrousseur des grands chemins *(famille)*
 
@@ -1670,9 +1670,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Bourse vide 55 % (×1–2), Carte au trésor douteuse 12 %, Coiffe du Chat Noir 3 %, Cape du Chat Noir 3 %, Amulette du Chat Noir 3 %, Dague du Chat Noir 2 % ; **brumes** 11–26
 - **Où le trouver** : Terrain 1 (`chasse_detrousseur_1`, 3 groupes) · Terrain 2 (`chasse_detrousseur_2`, 3 groupes) · Terrain 3 (`chasse_detrousseur_3`, 3 groupes) · Terrain 4 (`chasse_detrousseur_4`, 3 groupes) · Repaire de Chef de bande (`chasse_detrousseur_boss`, 1 groupe) · Route de l'Ouest (`hautepierre_0_2`, 3 groupes, dont 2 au hasard) · Rives du Fleuve Gris (`hautepierre_1_3`, 1 groupe, dont 1 au hasard) · Route du Nord (`hautepierre_2_0`, 3 groupes, dont 2 au hasard) · Route de l'Est (`hautepierre_4_2`, 3 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 67 | 135 | 151 | 26 | 26 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 67 | 135 | 26 | 26 |
 
 #### Chef de bande *(élite de la famille Détrousseur des grands chemins)*
 
@@ -1684,9 +1684,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Bourse vide 88 % (×2–4), Carte au trésor douteuse 48 %, Coiffe du Chat Noir 13 %, Cape du Chat Noir 13 %, Amulette du Chat Noir 13 %, Dague du Chat Noir 10 %, Coiffe du Porte-Malheur 8 %, Cape du Porte-Malheur 8 %, Amulette du Porte-Malheur 8 %, Dague du Porte-Malheur 6 % ; **brumes** 28–65
 - **Où le trouver** : Terrain 1 (`chasse_detrousseur_1`, apparition spontanée) · Terrain 2 (`chasse_detrousseur_2`, apparition spontanée) · Terrain 3 (`chasse_detrousseur_3`, apparition spontanée) · Terrain 4 (`chasse_detrousseur_4`, apparition spontanée) · Repaire de Chef de bande (`chasse_detrousseur_boss`, apparition spontanée) · Route de l'Ouest (`hautepierre_0_2`, apparition spontanée) · Rives du Fleuve Gris (`hautepierre_1_3`, apparition spontanée) · Route du Nord (`hautepierre_2_0`, apparition spontanée) · Route de l'Est (`hautepierre_4_2`, apparition spontanée)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 174 | 160 | 383 | 44 | 44 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 174 | 160 | 44 | 44 |
 
 #### Troll des ponts *(famille)*
 
@@ -1698,9 +1698,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Dent de troll 55 % (×1–2), Recette de troll 12 %, Anneau de l'Enclume Rancunière 3 %, Ceinture de l'Enclume Rancunière 3 %, Bottes de l'Enclume Rancunière 3 % ; **brumes** 17–40
 - **Où le trouver** : Terrain 1 (`chasse_troll_des_ponts_1`, 3 groupes) · Terrain 2 (`chasse_troll_des_ponts_2`, 3 groupes) · Terrain 3 (`chasse_troll_des_ponts_3`, 3 groupes) · Terrain 4 (`chasse_troll_des_ponts_4`, 3 groupes) · Repaire de Troll gastronome (`chasse_troll_des_ponts_boss`, 1 groupe) · Vigie aux Corbacs (`hautepierre_1_1`, 1 groupe, dont 1 au hasard) · Rives du Fleuve Gris (`hautepierre_1_3`, 3 groupes, dont 2 au hasard) · Pont des Trolls (`hautepierre_2_3`, 4 groupes, dont 2 au hasard) · Gorges du Troll (`hautepierre_2_4`, 2 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 147 | 60 | 277 | 68 | 68 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 147 | 60 | 68 | 68 |
 
 #### Troll gastronome *(élite de la famille Troll des ponts)*
 
@@ -1712,9 +1712,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Dent de troll 88 % (×2–4), Recette de troll 48 %, Anneau de l'Enclume Rancunière 13 %, Ceinture de l'Enclume Rancunière 13 %, Bottes de l'Enclume Rancunière 13 %, Anneau de l'Hiver Qui Vient 8 %, Ceinture de l'Hiver Qui Vient 8 %, Bottes de l'Hiver Qui Vient 8 % ; **brumes** 42–100
 - **Où le trouver** : Terrain 1 (`chasse_troll_des_ponts_1`, apparition spontanée) · Terrain 2 (`chasse_troll_des_ponts_2`, apparition spontanée) · Terrain 3 (`chasse_troll_des_ponts_3`, apparition spontanée) · Terrain 4 (`chasse_troll_des_ponts_4`, apparition spontanée) · Repaire de Troll gastronome (`chasse_troll_des_ponts_boss`, apparition spontanée) · Vigie aux Corbacs (`hautepierre_1_1`, apparition spontanée) · Rives du Fleuve Gris (`hautepierre_1_3`, apparition spontanée) · Pont des Trolls (`hautepierre_2_3`, apparition spontanée) · Gorges du Troll (`hautepierre_2_4`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 350 | 80 | 622 | 90 | 90 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 350 | 80 | 90 | 90 |
 
 #### Cendrillon *(famille)*
 
@@ -1726,9 +1726,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Cendre tiède 55 % (×1–3), Invitation au bal 12 %, Coiffe du Dragon Retraité 2 %, Cape du Dragon Retraité 2 %, Amulette du Dragon Retraité 2 %, Sceptre du Dragon Retraité 2 % ; **brumes** 21–48
 - **Où le trouver** : Terrain 1 (`chasse_cendrillon_1`, 3 groupes) · Terrain 2 (`chasse_cendrillon_2`, 3 groupes) · Terrain 3 (`chasse_cendrillon_3`, 3 groupes) · Terrain 4 (`chasse_cendrillon_4`, 3 groupes) · Repaire de Marraine Cendrée (`chasse_cendrillon_boss`, 1 groupe) · Camp des Cendrillons (`hautepierre_3_3`, 4 groupes, dont 2 au hasard) · Champs du Pèle-Ennemi (`hautepierre_3_4`, 2 groupes, dont 2 au hasard) · Plaine Cendrée (`hautepierre_4_3`, 3 groupes, dont 2 au hasard) · La Brèche (`hautepierre_4_4`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Intel. |
-|---|---|---|---|
-| 119 | 115 | 383 | 100 |
+| PV | Init. | Intel. |
+|---|---|---|
+| 119 | 115 | 100 |
 
 #### Marraine Cendrée *(élite de la famille Cendrillon)*
 
@@ -1740,9 +1740,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Cendre tiède 88 % (×2–5), Invitation au bal 48 %, Coiffe du Dragon Retraité 10 %, Cape du Dragon Retraité 10 %, Amulette du Dragon Retraité 10 %, Sceptre du Dragon Retraité 8 % ; **brumes** 52–120
 - **Où le trouver** : Terrain 1 (`chasse_cendrillon_1`, apparition spontanée) · Terrain 2 (`chasse_cendrillon_2`, apparition spontanée) · Terrain 3 (`chasse_cendrillon_3`, apparition spontanée) · Terrain 4 (`chasse_cendrillon_4`, apparition spontanée) · Repaire de Marraine Cendrée (`chasse_cendrillon_boss`, apparition spontanée) · Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Champs du Pèle-Ennemi (`hautepierre_3_4`, apparition spontanée) · Plaine Cendrée (`hautepierre_4_3`, apparition spontanée) · La Brèche (`hautepierre_4_4`, apparition spontanée)
 
-| PV | Init. | XP | Intel. |
-|---|---|---|---|
-| 284 | 140 | 856 | 126 |
+| PV | Init. | Intel. |
+|---|---|---|
+| 284 | 140 | 126 |
 
 #### Gargouille *(famille)*
 
@@ -1754,9 +1754,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Éclat de gargouille 55 % (×1–3), Cœur de pierre 12 %, Coiffe de l'Hiver Qui Vient 2 %, Cape de l'Hiver Qui Vient 2 %, Amulette de l'Hiver Qui Vient 2 %, Bâton de l'Hiver Qui Vient 2 %, Anneau du Porte-Malheur 2 %, Ceinture du Porte-Malheur 2 %, Bottes du Porte-Malheur 2 % ; **brumes** 22–49
 - **Où le trouver** : Terrain 1 (`chasse_gargouille_1`, 3 groupes) · Terrain 2 (`chasse_gargouille_2`, 3 groupes) · Terrain 3 (`chasse_gargouille_3`, 3 groupes) · Terrain 4 (`chasse_gargouille_4`, 3 groupes) · Repaire de Gargouille de la Grande Porte (`chasse_gargouille_boss`, 1 groupe) · Ruines de la Vieille Garde (`hautepierre_3_1`, 3 groupes, dont 2 au hasard) · Camp des Cendrillons (`hautepierre_3_3`, 1 groupe, dont 1 au hasard) · Cimetière des Gargouilles (`hautepierre_4_1`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 150 | 75 | 365 | 44 | 44 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 150 | 75 | 44 | 44 |
 
 #### Gargouille de la Grande Porte *(élite de la famille Gargouille)*
 
@@ -1768,9 +1768,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Éclat de gargouille 88 % (×2–5), Cœur de pierre 48 %, Coiffe de l'Hiver Qui Vient 10 %, Cape de l'Hiver Qui Vient 10 %, Amulette de l'Hiver Qui Vient 10 %, Bâton de l'Hiver Qui Vient 8 %, Anneau du Porte-Malheur 10 %, Ceinture du Porte-Malheur 10 %, Bottes du Porte-Malheur 10 % ; **brumes** 55–122
 - **Où le trouver** : Terrain 1 (`chasse_gargouille_1`, apparition spontanée) · Terrain 2 (`chasse_gargouille_2`, apparition spontanée) · Terrain 3 (`chasse_gargouille_3`, apparition spontanée) · Terrain 4 (`chasse_gargouille_4`, apparition spontanée) · Repaire de Gargouille de la Grande Porte (`chasse_gargouille_boss`, apparition spontanée) · Ruines de la Vieille Garde (`hautepierre_3_1`, apparition spontanée) · Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Cimetière des Gargouilles (`hautepierre_4_1`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 361 | 100 | 834 | 62 | 62 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 361 | 100 | 62 | 62 |
 
 #### Grondin, Bélier de la Brèche *(boss)*
 
@@ -1785,9 +1785,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Éclat de cendre 100 % (×1–2), Coiffe du Seigneur des Enclumes 8 %, Cape du Seigneur des Enclumes 8 %, Amulette du Seigneur des Enclumes 8 %, Marteau du Seigneur des Enclumes 6 %, Anneau de l'Inquisiteur Bienveillant 8 %, Ceinture de l'Inquisiteur Bienveillant 8 %, Bottes de l'Inquisiteur Bienveillant 8 % ; **brumes** 300–500
 - **Où le trouver** : La Brèche (`hautepierre_4_4`, 1 groupe, dont 1 réapparition 45–60 s)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 600 | 80 | 3600 | 40 |
+| PV | Init. | Force |
+|---|---|---|
+| 600 | 80 | 40 |
 
 #### Olifant de guerre *(famille)*
 
@@ -1799,9 +1799,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Cuir d'olifant 55 % (×1–2), Ivoire d'olifant 12 %, Anneau du Seigneur des Enclumes 2 %, Ceinture du Seigneur des Enclumes 2 %, Bottes du Seigneur des Enclumes 2 %, Coiffe de la Tornade Mal Lunée 2 %, Cape de la Tornade Mal Lunée 2 %, Amulette de la Tornade Mal Lunée 2 %, Arc de la Tornade Mal Lunée 2 % ; **brumes** 29–68
 - **Où le trouver** : Terrain 1 (`chasse_olifant_de_guerre_1`, 3 groupes) · Terrain 2 (`chasse_olifant_de_guerre_2`, 3 groupes) · Terrain 3 (`chasse_olifant_de_guerre_3`, 3 groupes) · Terrain 4 (`chasse_olifant_de_guerre_4`, 3 groupes) · Repaire de Olifant-tour (`chasse_olifant_de_guerre_boss`, 1 groupe) · Camp des Cendrillons (`hautepierre_3_3`, 1 groupe) · Champs du Pèle-Ennemi (`hautepierre_3_4`, 4 groupes, dont 2 au hasard) · La Brèche (`hautepierre_4_4`, 3 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 268 | 70 | 588 | 116 |
+| PV | Init. | Force |
+|---|---|---|
+| 268 | 70 | 116 |
 
 #### Olifant-tour *(élite de la famille Olifant de guerre)*
 
@@ -1813,9 +1813,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Cuir d'olifant 88 % (×2–4), Ivoire d'olifant 48 %, Anneau du Seigneur des Enclumes 10 %, Ceinture du Seigneur des Enclumes 10 %, Bottes du Seigneur des Enclumes 10 %, Coiffe de la Tornade Mal Lunée 10 %, Cape de la Tornade Mal Lunée 10 %, Amulette de la Tornade Mal Lunée 10 %, Arc de la Tornade Mal Lunée 8 % ; **brumes** 72–170
 - **Où le trouver** : Terrain 1 (`chasse_olifant_de_guerre_1`, apparition spontanée) · Terrain 2 (`chasse_olifant_de_guerre_2`, apparition spontanée) · Terrain 3 (`chasse_olifant_de_guerre_3`, apparition spontanée) · Terrain 4 (`chasse_olifant_de_guerre_4`, apparition spontanée) · Repaire de Olifant-tour (`chasse_olifant_de_guerre_boss`, apparition spontanée) · Camp des Cendrillons (`hautepierre_3_3`, apparition spontanée) · Champs du Pèle-Ennemi (`hautepierre_3_4`, apparition spontanée) · La Brèche (`hautepierre_4_4`, apparition spontanée)
 
-| PV | Init. | XP | Force |
-|---|---|---|---|
-| 605 | 90 | 1228 | 138 |
+| PV | Init. | Force |
+|---|---|---|
+| 605 | 90 | 138 |
 
 ### La Cendre
 
@@ -1829,9 +1829,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Fragment de cendre 100 %, Anneau du Dragon Retraité 8 %, Ceinture du Dragon Retraité 8 %, Bottes du Dragon Retraité 8 %, Coiffe de l'Inquisiteur Bienveillant 8 %, Cape de l'Inquisiteur Bienveillant 8 %, Amulette de l'Inquisiteur Bienveillant 8 %, Masse de l'Inquisiteur Bienveillant 6 % ; **brumes** 500–800
 - **Où le trouver** : Trône de Cendre (élite) (`cendre_0_0`, 1 groupe, dont 1 réapparition 300 s)
 
-| PV | Init. | XP |
-|---|---|---|
-| 900 | 300 | 3000 |
+| PV | Init. |
+|---|---|
+| 900 | 300 |
 
 ### Ailleurs
 
@@ -1845,9 +1845,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume de colombe 50 %, Bec de colombe 10 %, Squelette de colombe 0 % ; **brumes** 5–12
 - **Où le trouver** : Premier étage (`tour_celeste_1`, 1 groupe, dont 1 réapparition 5–10 s) · Deuxième étage (`tour_celeste_2`, 1 groupe, dont 1 réapparition 5–10 s) · Troisième étage (`tour_celeste_3`, 1 groupe, dont 1 réapparition 5–10 s) · Sommet, salle de l'Archange (`tour_celeste_5`, 1 groupe, dont 1 réapparition 5–10 s)
 
-| PV | Init. | XP |
-|---|---|---|
-| 30 | 140 | 70 |
+| PV | Init. |
+|---|---|
+| 30 | 140 |
 
 #### Cupidon *(famille)*
 
@@ -1859,9 +1859,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Clé céleste 100 % ; **brumes** 2–6
 - **Où le trouver** : Parvis des nuées (`celeste_0_0`, 1 groupe, dont 1 réapparition 20–30 s)
 
-| PV | Init. | XP |
-|---|---|---|
-| 25 | 90 | 30 |
+| PV | Init. |
+|---|---|
+| 25 | 90 |
 
 #### Ampa brun *(famille)*
 
@@ -1873,9 +1873,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa brun 55 % (×1–2), Bec d'ampa brun 10 %, Cœur d'ampa brun 0 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_ampa_brun_1`, 3 groupes) · Terrain 2 (`chasse_ampa_brun_2`, 3 groupes) · Terrain 3 (`chasse_ampa_brun_3`, 3 groupes) · Terrain 4 (`chasse_ampa_brun_4`, 3 groupes) · Repaire de Grand ampa brun (`chasse_ampa_brun_boss`, 1 groupe) · Gué des Ampas (`grandesplaines_-1_1`, 2 groupes, dont 2 au hasard) · Pâturages du Vent (`grandesplaines_-2_0`, 3 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 1 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 2 au hasard) · Relais des Coursiers (`grandesplaines_0_1`, 3 groupes, dont 2 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Intel. | Agi. |
-|---|---|---|---|---|
-| 45 | 110 | 110 | 14 | 14 |
+| PV | Init. | Intel. | Agi. |
+|---|---|---|---|
+| 45 | 110 | 14 | 14 |
 
 #### Grand ampa brun *(élite de la famille Ampa brun)*
 
@@ -1887,9 +1887,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa brun 90 % (×2–4), Bec d'ampa brun 30 %, Cœur d'ampa brun 1 % ; **brumes** 18–40
 - **Où le trouver** : Terrain 1 (`chasse_ampa_brun_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_brun_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_brun_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_brun_4`, apparition spontanée) · Repaire de Grand ampa brun (`chasse_ampa_brun_boss`, apparition spontanée) · Gué des Ampas (`grandesplaines_-1_1`, apparition spontanée) · Pâturages du Vent (`grandesplaines_-2_0`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Relais des Coursiers (`grandesplaines_0_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
 
-| PV | Init. | XP | Intel. | Agi. |
-|---|---|---|---|---|
-| 99 | 125 | 242 | 21 | 21 |
+| PV | Init. | Intel. | Agi. |
+|---|---|---|---|
+| 99 | 125 | 21 | 21 |
 
 #### Ampa cramoisi *(famille)*
 
@@ -1901,9 +1901,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa cramoisi 55 % (×1–2), Bec d'ampa cramoisi 10 %, Cœur d'ampa cramoisi 0 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_ampa_cramoisi_1`, 3 groupes) · Terrain 2 (`chasse_ampa_cramoisi_2`, 3 groupes) · Terrain 3 (`chasse_ampa_cramoisi_3`, 3 groupes) · Terrain 4 (`chasse_ampa_cramoisi_4`, 3 groupes) · Repaire de Grand ampa cramoisi (`chasse_ampa_cramoisi_boss`, 1 groupe) · Bout des Plaines (`grandesplaines_-1_3`, 3 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Falaise Cristalline (`grandesplaines_-2_3`, 3 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 3 groupes, dont 2 au hasard) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 3 groupes, dont 2 au hasard) · Collines Rousses (`grandesplaines_-4_2`, 2 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 45 | 110 | 110 | 14 | 14 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 45 | 110 | 14 | 14 |
 
 #### Grand ampa cramoisi *(élite de la famille Ampa cramoisi)*
 
@@ -1915,9 +1915,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa cramoisi 90 % (×2–4), Bec d'ampa cramoisi 30 %, Cœur d'ampa cramoisi 1 % ; **brumes** 18–40
 - **Où le trouver** : Terrain 1 (`chasse_ampa_cramoisi_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_cramoisi_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_cramoisi_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_cramoisi_4`, apparition spontanée) · Repaire de Grand ampa cramoisi (`chasse_ampa_cramoisi_boss`, apparition spontanée) · Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée) · Collines Rousses (`grandesplaines_-4_2`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 99 | 125 | 242 | 21 | 21 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 99 | 125 | 21 | 21 |
 
 #### Ampa empire *(famille)*
 
@@ -1929,9 +1929,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa empire 55 % (×1–2), Bec d'ampa empire 10 %, Cœur d'ampa empire 0 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_ampa_empire_1`, 3 groupes) · Terrain 2 (`chasse_ampa_empire_2`, 3 groupes) · Terrain 3 (`chasse_ampa_empire_3`, 3 groupes) · Terrain 4 (`chasse_ampa_empire_4`, 3 groupes) · Repaire de Grand ampa empire (`chasse_ampa_empire_boss`, 1 groupe) · Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 1 au hasard) · Bout des Plaines (`grandesplaines_-1_3`, 3 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 3 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 3 groupes, dont 2 au hasard) · Mare aux Hérons (`grandesplaines_-4_0`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 45 | 110 | 110 | 14 | 14 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 45 | 110 | 14 | 14 |
 
 #### Grand ampa empire *(élite de la famille Ampa empire)*
 
@@ -1943,9 +1943,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa empire 90 % (×2–4), Bec d'ampa empire 30 %, Cœur d'ampa empire 1 % ; **brumes** 18–40
 - **Où le trouver** : Terrain 1 (`chasse_ampa_empire_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_empire_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_empire_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_empire_4`, apparition spontanée) · Repaire de Grand ampa empire (`chasse_ampa_empire_boss`, apparition spontanée) · Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Mare aux Hérons (`grandesplaines_-4_0`, apparition spontanée)
 
-| PV | Init. | XP | Percep. | Agi. |
-|---|---|---|---|---|
-| 99 | 125 | 242 | 21 | 21 |
+| PV | Init. | Percep. | Agi. |
+|---|---|---|---|
+| 99 | 125 | 21 | 21 |
 
 #### Ampa ocre *(famille)*
 
@@ -1957,9 +1957,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa ocre 55 % (×1–2), Bec d'ampa ocre 10 %, Cœur d'ampa ocre 0 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_ampa_ocre_1`, 3 groupes) · Terrain 2 (`chasse_ampa_ocre_2`, 3 groupes) · Terrain 3 (`chasse_ampa_ocre_3`, 3 groupes) · Terrain 4 (`chasse_ampa_ocre_4`, 3 groupes) · Repaire de Grand ampa ocre (`chasse_ampa_ocre_boss`, 1 groupe) · Gué des Ampas (`grandesplaines_-1_1`, 2 groupes, dont 1 au hasard) · Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 2 au hasard) · Pâturages du Vent (`grandesplaines_-2_0`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Haras abandonné (`grandesplaines_-3_0`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 1 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 45 | 110 | 110 | 14 | 14 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 45 | 110 | 14 | 14 |
 
 #### Grand ampa ocre *(élite de la famille Ampa ocre)*
 
@@ -1971,9 +1971,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa ocre 90 % (×2–4), Bec d'ampa ocre 30 %, Cœur d'ampa ocre 1 % ; **brumes** 18–40
 - **Où le trouver** : Terrain 1 (`chasse_ampa_ocre_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_ocre_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_ocre_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_ocre_4`, apparition spontanée) · Repaire de Grand ampa ocre (`chasse_ampa_ocre_boss`, apparition spontanée) · Gué des Ampas (`grandesplaines_-1_1`, apparition spontanée) · Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Pâturages du Vent (`grandesplaines_-2_0`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Haras abandonné (`grandesplaines_-3_0`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
 
-| PV | Init. | XP | Force | Intel. |
-|---|---|---|---|---|
-| 99 | 125 | 242 | 21 | 21 |
+| PV | Init. | Force | Intel. |
+|---|---|---|---|
+| 99 | 125 | 21 | 21 |
 
 #### Ampa roux *(famille)*
 
@@ -1985,9 +1985,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa roux 55 % (×1–2), Bec d'ampa roux 10 %, Cœur d'ampa roux 0 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_ampa_roux_1`, 3 groupes) · Terrain 2 (`chasse_ampa_roux_2`, 3 groupes) · Terrain 3 (`chasse_ampa_roux_3`, 3 groupes) · Terrain 4 (`chasse_ampa_roux_4`, 3 groupes) · Repaire de Grand ampa roux (`chasse_ampa_roux_boss`, 1 groupe) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Champ des Plumes (`grandesplaines_-3_1`, 2 groupes, dont 2 au hasard) · Pierres Dressées (`grandesplaines_-3_2`, 2 groupes, dont 2 au hasard) · Mare aux Hérons (`grandesplaines_-4_0`, 3 groupes, dont 2 au hasard) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 3 groupes, dont 2 au hasard) · Collines Rousses (`grandesplaines_-4_2`, 2 groupes, dont 2 au hasard)
 
-| PV | Init. | XP | Intel. | Percep. |
-|---|---|---|---|---|
-| 45 | 110 | 110 | 14 | 14 |
+| PV | Init. | Intel. | Percep. |
+|---|---|---|---|
+| 45 | 110 | 14 | 14 |
 
 #### Grand ampa roux *(élite de la famille Ampa roux)*
 
@@ -1999,9 +1999,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa roux 90 % (×2–4), Bec d'ampa roux 30 %, Cœur d'ampa roux 1 % ; **brumes** 18–40
 - **Où le trouver** : Terrain 1 (`chasse_ampa_roux_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_roux_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_roux_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_roux_4`, apparition spontanée) · Repaire de Grand ampa roux (`chasse_ampa_roux_boss`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Champ des Plumes (`grandesplaines_-3_1`, apparition spontanée) · Pierres Dressées (`grandesplaines_-3_2`, apparition spontanée) · Mare aux Hérons (`grandesplaines_-4_0`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée) · Collines Rousses (`grandesplaines_-4_2`, apparition spontanée)
 
-| PV | Init. | XP | Intel. | Percep. |
-|---|---|---|---|---|
-| 99 | 125 | 242 | 21 | 21 |
+| PV | Init. | Intel. | Percep. |
+|---|---|---|---|
+| 99 | 125 | 21 | 21 |
 
 #### Ampa stratos *(famille)*
 
@@ -2013,9 +2013,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa stratos 55 % (×1–2), Bec d'ampa stratos 10 %, Cœur d'ampa stratos 0 % ; **brumes** 9–20
 - **Où le trouver** : Terrain 1 (`chasse_ampa_stratos_1`, 3 groupes) · Terrain 2 (`chasse_ampa_stratos_2`, 3 groupes) · Terrain 3 (`chasse_ampa_stratos_3`, 3 groupes) · Terrain 4 (`chasse_ampa_stratos_4`, 3 groupes) · Repaire de Grand ampa stratos (`chasse_ampa_stratos_boss`, 1 groupe) · Lac Miroir (`grandesplaines_-1_2`, 2 groupes, dont 2 au hasard) · Hautes Herbes (`grandesplaines_-2_1`, 2 groupes, dont 2 au hasard) · Nid des Ampas (`grandesplaines_-2_2`, 2 groupes, dont 2 au hasard) · Falaise Cristalline (`grandesplaines_-2_3`, 3 groupes, dont 2 au hasard) · Haras abandonné (`grandesplaines_-3_0`, 3 groupes, dont 2 au hasard) · Relais des Coursiers (`grandesplaines_0_1`, 2 groupes, dont 2 au hasard) · Piste des Caravanes (`grandesplaines_0_2`, 2 groupes, dont 1 au hasard)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 45 | 110 | 110 | 14 | 14 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 45 | 110 | 14 | 14 |
 
 #### Grand ampa stratos *(élite de la famille Ampa stratos)*
 
@@ -2027,9 +2027,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa stratos 90 % (×2–4), Bec d'ampa stratos 30 %, Cœur d'ampa stratos 1 % ; **brumes** 18–40
 - **Où le trouver** : Terrain 1 (`chasse_ampa_stratos_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_stratos_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_stratos_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_stratos_4`, apparition spontanée) · Repaire de Grand ampa stratos (`chasse_ampa_stratos_boss`, apparition spontanée) · Lac Miroir (`grandesplaines_-1_2`, apparition spontanée) · Hautes Herbes (`grandesplaines_-2_1`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée) · Haras abandonné (`grandesplaines_-3_0`, apparition spontanée) · Relais des Coursiers (`grandesplaines_0_1`, apparition spontanée) · Piste des Caravanes (`grandesplaines_0_2`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 99 | 125 | 242 | 21 | 21 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 99 | 125 | 21 | 21 |
 
 #### Ange *(famille)*
 
@@ -2041,9 +2041,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ange 35 %, Glaive brisé d'ange 12 %, Sacré cœur 0 % ; **brumes** 8–18
 - **Où le trouver** : Premier étage (`tour_celeste_1`, 1 groupe, dont 1 réapparition 5–10 s) · Deuxième étage (`tour_celeste_2`, 1 groupe, dont 1 réapparition 5–10 s) · Quatrième étage (`tour_celeste_4`, 1 groupe, dont 1 réapparition 5–10 s) · Sommet, salle de l'Archange (`tour_celeste_5`, 1 groupe, dont 1 réapparition 5–10 s)
 
-| PV | Init. | XP |
-|---|---|---|
-| 50 | 100 | 110 |
+| PV | Init. |
+|---|---|
+| 50 | 100 |
 
 #### Père Fauchard, Épouvantail en chef *(boss)*
 
@@ -2057,9 +2057,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Chapeau du Père Fauchard 60 %, Lame de la faux du Père Fauchard 15 %, Cœur de paille 1 % ; **brumes** 60–110
 - **Où le trouver** : Bureau du Père Fauchard (`grange_bureau`, 1 groupe)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 360 | 110 | 900 | 30 | 20 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 360 | 110 | 30 | 20 |
 
 #### Épouvantail en arrêt maladie *(famille)*
 
@@ -2071,9 +2071,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Paille d'arrêt maladie 50 %, Certificat médical de paille 10 % ; **brumes** 8–18
 - **Où le trouver** : Bureau du Père Fauchard (`grange_bureau`, 1 groupe) · Étable (`grange_etable`, 2 groupes) · Grenier (`grange_grenier`, 2 groupes)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 48 | 70 | 90 | 12 | 16 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 48 | 70 | 12 | 16 |
 
 #### Ampa cristal *(famille)*
 
@@ -2085,9 +2085,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa cristal 25 % (×1–2), Bec d'ampa cristal 10 %, Cœur d'ampa cristal 0 % ; **brumes** 15–30
 - **Où le trouver** : Terrain 1 (`chasse_ampa_cristal_1`, 3 groupes) · Terrain 2 (`chasse_ampa_cristal_2`, 3 groupes) · Terrain 3 (`chasse_ampa_cristal_3`, 3 groupes) · Terrain 4 (`chasse_ampa_cristal_4`, 3 groupes) · Repaire de Grand ampa cristal (`chasse_ampa_cristal_boss`, 1 groupe) · Bout des Plaines (`grandesplaines_-1_3`, 1 groupe, dont 1 réapparition 300–480 s) · Falaise Cristalline (`grandesplaines_-2_3`, 1 groupe, dont 1 réapparition 300–480 s)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 70 | 110 | 200 | 22 | 22 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 70 | 110 | 22 | 22 |
 
 #### Grand ampa cristal *(élite de la famille Ampa cristal)*
 
@@ -2099,9 +2099,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa cristal 60 % (×2–4), Bec d'ampa cristal 30 %, Cœur d'ampa cristal 1 % ; **brumes** 30–60
 - **Où le trouver** : Terrain 1 (`chasse_ampa_cristal_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_cristal_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_cristal_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_cristal_4`, apparition spontanée) · Repaire de Grand ampa cristal (`chasse_ampa_cristal_boss`, apparition spontanée) · Bout des Plaines (`grandesplaines_-1_3`, apparition spontanée) · Falaise Cristalline (`grandesplaines_-2_3`, apparition spontanée)
 
-| PV | Init. | XP | Force | Percep. |
-|---|---|---|---|---|
-| 154 | 125 | 440 | 33 | 33 |
+| PV | Init. | Force | Percep. |
+|---|---|---|---|
+| 154 | 125 | 33 | 33 |
 
 #### Ampa onyx *(famille)*
 
@@ -2113,9 +2113,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa onyx 25 % (×1–2), Bec d'ampa onyx 10 %, Cœur d'ampa onyx 0 % ; **brumes** 15–30
 - **Où le trouver** : Terrain 1 (`chasse_ampa_onyx_1`, 3 groupes) · Terrain 2 (`chasse_ampa_onyx_2`, 3 groupes) · Terrain 3 (`chasse_ampa_onyx_3`, 3 groupes) · Terrain 4 (`chasse_ampa_onyx_4`, 3 groupes) · Repaire de Grand ampa onyx (`chasse_ampa_onyx_boss`, 1 groupe) · Nid des Ampas (`grandesplaines_-2_2`, 1 groupe, dont 1 réapparition 300–480 s) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, 1 groupe, dont 1 réapparition 300–480 s)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 70 | 110 | 200 | 22 | 22 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 70 | 110 | 22 | 22 |
 
 #### Grand ampa onyx *(élite de la famille Ampa onyx)*
 
@@ -2127,9 +2127,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Plume d'ampa onyx 60 % (×2–4), Bec d'ampa onyx 30 %, Cœur d'ampa onyx 1 % ; **brumes** 30–60
 - **Où le trouver** : Terrain 1 (`chasse_ampa_onyx_1`, apparition spontanée) · Terrain 2 (`chasse_ampa_onyx_2`, apparition spontanée) · Terrain 3 (`chasse_ampa_onyx_3`, apparition spontanée) · Terrain 4 (`chasse_ampa_onyx_4`, apparition spontanée) · Repaire de Grand ampa onyx (`chasse_ampa_onyx_boss`, apparition spontanée) · Nid des Ampas (`grandesplaines_-2_2`, apparition spontanée) · Plateau des Aigles-Chevaux (`grandesplaines_-4_1`, apparition spontanée)
 
-| PV | Init. | XP | Force | Agi. |
-|---|---|---|---|---|
-| 154 | 125 | 440 | 33 | 33 |
+| PV | Init. | Force | Agi. |
+|---|---|---|---|
+| 154 | 125 | 33 | 33 |
 
 #### Archange Raphaël *(boss)*
 
@@ -2141,9 +2141,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Tunique déchirée de Raphaël 55 %, Aile de Raphaël 10 %, Sacré cœur de Raphaël 0 % ; **brumes** 40–80
 - **Où le trouver** : Sommet, salle de l'Archange (`tour_celeste_5`, 1 groupe, dont 1 réapparition 5–10 s)
 
-| PV | Init. | XP |
-|---|---|---|
-| 120 | 110 | 400 |
+| PV | Init. |
+|---|---|
+| 120 | 110 |
 
 #### Lion de Juda *(famille)*
 
@@ -2155,9 +2155,9 @@ sur une carte de leur famille (une à la fois, butin augmenté avec l'anciennet�
 - **Butin** : Poil de crinière léonin 25 %, Croc de lion féroce 5 %, Cortex féral 0 % ; **brumes** 15–35
 - **Où le trouver** : Deuxième étage (`tour_celeste_2`, 1 groupe, dont 1 réapparition 5–10 s) · Troisième étage (`tour_celeste_3`, 1 groupe, dont 1 réapparition 5–10 s) · Quatrième étage (`tour_celeste_4`, 1 groupe, dont 1 réapparition 5–10 s) · Sommet, salle de l'Archange (`tour_celeste_5`, 1 groupe, dont 1 réapparition 5–10 s)
 
-| PV | Init. | XP |
-|---|---|---|
-| 150 | 70 | 200 |
+| PV | Init. |
+|---|---|
+| 150 | 70 |
 
 ## Sorts des Voies
 

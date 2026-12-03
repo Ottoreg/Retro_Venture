@@ -60,10 +60,10 @@ nous faire vos retours. Le jeu n'affiche volontairement presque aucune aide à l
 2. **Parlez au personnage marqué d'un « ! »** près de votre point d'arrivée : Alric (humains), Grumm
    (gobelins) ou Elwyn (elfes). Son **tutoriel** vous apprend à vous équiper (touche **I**), à
    combattre, à récolter et à forger.
-3. **Suivez la quête principale de votre camp** (acte I, jusqu'au mini-boss de la zone, vers le
-   niveau 12), puis partez pour **Hautepierre** (acte II, niveaux 13 à 25) par la porte au bout de
+3. **Suivez la quête principale de votre camp** (acte I, jusqu'au mini-boss de la zone, monstres
+   des paliers 1 et 2), puis partez pour **Hautepierre** (acte II, paliers 3 et 4) par la porte au bout de
    votre zone ou par la **Pierre de Passage**. L'histoire de l'alpha se termine à la Brèche, contre
-   Grondin (niveau 30).
+   Grondin (palier 4).
 4. En chemin, **5 quêtes secondaires par zone**, ouvertes à tous les camps : allez voir les zones
    des autres peuples.
 5. La quête suivie s'affiche en haut à droite ; le journal s'ouvre avec **Q**.
@@ -202,7 +202,7 @@ temps : chaque camp a sa propre histoire.
 | Entrer / sortir d'un bâtiment | Clic sur la porte : celles où l'on peut entrer sont marquées au sol d'un losange doré (double chevron) |
 | Changer de carte | Clic sur une case du bord marquée d'un halo blanc (la flèche jaune indique la direction) |
 | Voyager vers une autre zone | Clic sur la **Pierre de Passage** (pierre levée aux runes bleues, sur un halo bleu au sol), puis choisir la destination (voir plus bas) |
-| Voir ce qu'on survole | Passer la souris sur un monstre, un PNJ, une ressource : une bulle s'affiche (pour un groupe : chaque monstre avec son niveau, puis sa **menace** pour vous : négligeable, faible, à votre mesure ou redoutable, et le multiplicateur de vos gains) |
+| Voir ce qu'on survole | Passer la souris sur un monstre, un PNJ, une ressource : une bulle s'affiche (pour un groupe : chaque monstre avec son palier, puis sa **menace** pour vous : négligeable, faible, à votre mesure ou redoutable, et le multiplicateur de vos gains) |
 
 ### Fenêtres et raccourcis
 
@@ -266,7 +266,7 @@ une carte de la minicarte** vous y téléporte (hors combat). Le mode dure jusqu
   disent ce qu'il y a sur chaque carte : losange bleu, Pierre de Passage ; A forgeron, M marchand,
   C coffre, B mini-boss, ! quête à prendre ou à rendre. **Clic droit** sur une carte : un drapeau
   (Maj + clic droit : vos coéquipiers le voient aussi) ; sous la minicarte, une flèche vous indique
-  sa direction et sa distance. Survolez une case pour son nom (et, si vous l'avez visitée, le niveau de ses monstres et leur menace pour vous). En haut, le nom de la zone et les
+  sa direction et sa distance. Survolez une case pour son nom (et, si vous l'avez visitée, les paliers de ses monstres et leur menace pour vous). En haut, le nom de la zone et les
   coordonnées de la carte ; dans une maison, elle montre la carte devant la porte. Un **clic** dessus
   ouvre la carte du monde (hors combat).
 - **Carte du monde** (touche **M**, bouton en forme de carte du bandeau, ou clic sur la minicarte) :
@@ -320,7 +320,7 @@ une carte de la minicarte** vous y téléporte (hors combat). Le mode dure jusqu
      cases de placement restent affichées. Le choix est retenu d'un combat à l'autre.
    - **ordre de jeu** dans la bande droite : une ligne par combattant, son portrait (bleu : votre
      camp, rouge : l'adversaire ; doré : celui qui joue), son nom et ses PV ;
-   - survoler un combattant : son niveau, ses PV, PA, PM et ses résistances s'affichent à la place
+   - survoler un combattant : son palier (monstre), ses PV, PA, PM et ses résistances s'affichent à la place
      de la barre de sorts ; pour un ennemi, les cases où il peut aller s'affichent en vert (rien quand un sort est choisi : seulement sa portée).
    - survoler une glyphe ou un de vos pièges : le sort, qui l'a lancé, et les tours restants d'une
      glyphe (les pièges ennemis sont invisibles).
@@ -391,13 +391,13 @@ le **lit** de votre maison les rend tous d'un coup.
 ## Ce qu'il y a dans cette version
 
 - **4 zones, 52 cartes** :
-  - **Brumerive** (humains, 10 cartes, niveaux 1 à 12), **Crasse-Roc** (gobelins, 10 cartes) et
+  - **Brumerive** (humains, 10 cartes, paliers 1 et 2), **Crasse-Roc** (gobelins, 10 cartes) et
     **Sylvebrume** (elfes, 9 cartes), chacune avec son village (maison avec coffre et lit,
-    marchand, forgeron), quatre paliers de monstres (1–3, 4–6, 7–9, 10–12) et un **mini-boss** au
+    marchand, forgeron), des monstres des paliers 1 et 2 et un **mini-boss** au
     bout : **Krasbouk** (chef de raid syndiqué), le **Balourd des Abîmes** (sur son île de lave),
     la **Mère-Toile** (au cœur de la Toile). Chacun change de comportement en perdant ses PV
     (phases) et revient 1 minute après sa défaite.
-  - **Hautepierre** (19 cartes, niveaux 13 à 30) : la ville humaine (Pierre de Passage sur la
+  - **Hautepierre** (19 cartes, paliers 3 et 4) : la ville humaine (Pierre de Passage sur la
     Grand-Place, marchande, forgeron, Citadelle), reliée aux trois zones de départ par une porte, et
     ses environs : détrousseurs, trolls des ponts, corbacs espions, gargouilles, Cendrillons,
     olifants de guerre, et à la Brèche le **boss Grondin**.
@@ -430,8 +430,8 @@ le **lit** de votre maison les rend tous d'un coup.
 - **Combat** : coups critiques, bonus et malus, poisons, poussées, glyphes (cases à la couleur de leur élément) et
   pièges invisibles, monstres qui gardent leurs distances ou soignent leurs alliés, **mode
   tactique** (T).
-- **Équipement** : les panoplies, vendues par les marchands (six élémentaires de 6 pièces au niveau 3,
-  six de 7 pièces arme comprise aux niveaux 15 et 30, avec des PA, des PM et de la portée, deux de
+- **Équipement** : les panoplies, vendues par les marchands (six élémentaires de 6 pièces au palier 1,
+  six de 7 pièces arme comprise aux paliers 3 et 4, avec des PA, des PM et de la portée, deux de
   3 pièces à mélanger : plus on porte de pièces, plus le bonus grandit). **Tout le reste se forge.**
 - **Forge** : une **enclume** dans votre maison (les forgerons vous le disent, et vous l'expliquent
   si vous acceptez). Choisissez le type d'objet, cliquez ou glissez les ressources du sac
@@ -483,7 +483,7 @@ le **lit** de votre maison les rend tous d'un coup.
 ## Problèmes connus
 
 - **Équilibrage provisoire** : nos simulations disent que certains mini-boss sont durs pour
-  certaines Voies au niveau 12 (surtout la Mère-Toile, et Krasbouk ou le Balourd pour le Rôdeur).
+  certaines Voies au palier 2 (surtout la Mère-Toile, et Krasbouk ou le Balourd pour le Rôdeur).
   Si un mini-boss vous résiste, **allez chercher de l'équipement** (quêtes secondaires, autres zones,
   Hautepierre) puis revenez : c'est exactement le genre de retour qu'on attend.
 - Certains combats contre des monstres qui fuient (Cendrillons) peuvent être longs.

@@ -29,7 +29,7 @@ signal trade_result(event: Dictionary)
 signal anvil_opened(event: Dictionary)
 ## Résultat d'une forge : EVT_CRAFTED, ou EVT_REFUSED.
 signal craft_result(event: Dictionary)
-## Message court pour le joueur (récolte impossible, niveau de métier…).
+## Message court pour le joueur (récolte impossible, ressource épuisée…).
 signal notice(text: String)
 ## Coffre ouvert ou modifié : événement EVT_CHEST.
 signal chest_changed(event: Dictionary)
@@ -685,7 +685,7 @@ func _exploration_commands(cell: Vector2i, from: Vector2i) -> Array[Dictionary]:
 
 
 ## Récolte : marcher jusqu'à une case qui touche la ressource (ou rester sur place), puis récolter.
-## Si la récolte est impossible (niveau de métier, ressource épuisée…), un message l'explique.
+## Si la récolte est impossible (ressource épuisée…), un message l'explique.
 func _harvest_commands(cell: Vector2i, from: Vector2i) -> Array[Dictionary]:
 	var refusal := world.harvest_refusal(cell)
 	if not refusal.is_empty():
@@ -924,7 +924,7 @@ func _describe(cell: Vector2i) -> String:
 		if not node.is_empty():
 			var job: Dictionary = world.data.jobs.get(node["metier"], {})
 			var state: String = "déjà récolté, repousse bientôt" if world.is_depleted(cell) else "cliquer pour récolter"
-			return "%s — %s niv. %d (%s)" % [node["nom"], job.get("nom", "?"), int(node.get("niveau", 1)), state]
+			return "%s — %s, palier %d (%s)" % [node["nom"], job.get("nom", "?"), int(node.get("niveau", 1)), state]
 	if not _map.is_inside(cell):
 		return ""
 	var ground := ground_description(cell) if mode == Mode.COMBAT else ""
@@ -2027,7 +2027,7 @@ func _load_exploration_actors() -> void:
 		_add_player_actor(other)
 
 
-## Un autre joueur de la carte (multijoueur) : { id, nom, race, voie, niveau, case, assis }.
+## Un autre joueur de la carte (multijoueur) : { id, nom, race, voie, palier, case, assis }.
 func _add_player_actor(other: Dictionary) -> void:
 	var data := _new_actor(Vector2(other["case"]), other["voie"], 0, other["nom"], 1, 1)
 	data["race"] = other["race"]

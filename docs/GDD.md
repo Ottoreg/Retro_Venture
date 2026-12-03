@@ -1553,9 +1553,15 @@ compétences de métier, récolte ouverte, gains selon la difficulté du palier 
 de la validation) ; maîtres des Voies (Dame Prudence à Brumerive, Grizzla à Crasse-Roc, Aerendil à Sylvebrume,
 Maître Polyvalent à Hautepierre) qui expliquent réputation, maîtrise, caractéristiques et changement de classe
 (au palier Compagnon, `Character.NEW_CLASS_REPUTATION`) ; les forgerons, maîtres de métier, expliquent la
-réputation de métier et l'infusion. Les métiers restent tous ouverts (confirmé par l'auteur le 10/11/2026). Le lot 6
-(interface et documents) se fait au fil des lots : fiche, fenêtre des sorts et des métiers montrent déjà
-réputation et maîtrise.
+réputation de métier et l'infusion. Les métiers restent tous ouverts (confirmé par l'auteur le 10/11/2026). 
+
+**Lot 6 fait (03/12/2026, sur `main`)** : interface et documents sans niveaux. Fiche, fenêtre des sorts,
+des métiers, carte du monde et infobulles montraient déjà paliers, réputation et maîtrise ; restaient la bulle
+des ressources sur la carte (« palier » au lieu de « niv. ») et le palier de forge lu dans la fenêtre des
+métiers (`Forge.tier`, plus le niveau équivalent). Le catalogue donne le palier des objets (comme `Item.tier`),
+sans colonne Conditions ni XP des monstres ; guide des testeurs et `game/data/README.md` parlent en paliers.
+Le champ `xp` des monstres ne sert plus (réputation d'un monstre vaincu = 10 × palier, § 4.5) ; le `niveau`
+des quêtes reste, non affiché, pour l'ordre du journal et la réputation donnée.
 
 #### Ancien système (avant le 29/10/2026)
 

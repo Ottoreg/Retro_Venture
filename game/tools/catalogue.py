@@ -213,8 +213,9 @@ def bonus_objet(o):
                      for k, v in o.get("bonus", {}).items())
 
 
-def conditions_objet(o):
-    return ", ".join("%s ≥ %s" % (STATS.get(k, k), v) for k, v in o.get("conditions", {}).items())
+def palier_objet(o):
+    """Comme Item.tier : le `niveau` des ressources et objets forgés est un palier, les autres sont convertis."""
+    return o["niveau"] if o["type"] == "ressource" or o["id"].startswith("forge_") else 1 + sum(o["niveau"] > n for n in (6, 12, 20, 30))
 
 
 def nom_monstre(m):
@@ -225,7 +226,7 @@ def nom_monstre(m):
 ZONES = [("brumerive", "Brumerive (humains)"), ("crasse_roc", "Crasse-Roc (gobelins)"),
          ("sylvebrume", "Sylvebrume (elfes)"), ("hautepierre", "Hautepierre"),
          ("cendre", "La Cendre"), ("", "Ailleurs")]
-STATS_MONSTRE = [("pv", "PV"), ("initiative", "Init."), ("xp", "XP"), ("force", "Force"),
+STATS_MONSTRE = [("pv", "PV"), ("initiative", "Init."), ("force", "Force"),
                  ("intelligence", "Intel."), ("perception", "Percep."), ("agilite", "Agi.")]
 
 
@@ -240,7 +241,6 @@ def stats_monstre(m):
     """Comme GameData.create_monster : les caractéristiques fixes du fichier."""
     c = m["caracteristiques"]
     stats = {k: int(c.get(k, 0)) for k in ("pv", "pa", "pm", "initiative", "force", "intelligence", "perception", "agilite")}
-    stats["xp"] = int(m.get("xp", 0))
     stats["resistances"] = dict(m.get("resistances", {}))
     return stats
 
@@ -412,7 +412,7 @@ def section_monstres(monstres, objets, sorts, cartes):
         endroits = [texte for _, texte in lieux[m["id"]]]
         lignes.append("- **Où le trouver** : " + (" · ".join(endroits) if endroits else "nulle part sur les cartes"))
         lignes.append("")
-        colonnes = [(k, nom) for k, nom in STATS_MONSTRE if k in ("pv", "initiative", "xp") or base[k]]
+        colonnes = [(k, nom) for k, nom in STATS_MONSTRE if k in ("pv", "initiative") or base[k]]
         lignes += ["| " + " | ".join(nom for _, nom in colonnes) + " |", "|" + "---|" * len(colonnes),
                    "| " + " | ".join(str(base[k]) for k, _ in colonnes) + " |"]
         lignes.append("")
@@ -445,9 +445,9 @@ def main():
             obtention[i].append("butin : " + texte)
     for metier in metiers.values():
         for r in metier.get("ressources", []):
-            obtention[r["objet"]].append("%s : %s niv. %d" % (metier["nom"], r["nom"], r["niveau"]))
+            obtention[r["objet"]].append("%s : %s, palier %d" % (metier["nom"], r["nom"], r["niveau"]))
             if r.get("rare"):
-                obtention[r["rare"]].append("%s : %s niv. %d, récolte rare" % (metier["nom"], r["nom"], r["niveau"]))
+                obtention[r["rare"]].append("%s : %s, palier %d, récolte rare" % (metier["nom"], r["nom"], r["niveau"]))
     for q in quetes.values():
         for r in q.get("recompenses", {}).get("objets", []):
             obtention[r["objet"]].append("récompense de « %s »" % q["nom"])
@@ -489,14 +489,14 @@ def main():
 
     for type_objet, titre in TYPES:
         liste = sorted((o for o in objets.values() if o["type"] == type_objet),
-                       key=lambda o: (o["niveau"], o["nom"]))
+                       key=lambda o: (palier_objet(o), o["nom"]))
         lignes += ["## " + titre, ""]
         equipement = type_objet not in ("ressource", "recette", "quete")
         if equipement:
-            entete = "| Nom | Niv. | Rareté | Bonus | Conditions | %sObtention | Description |" % (
+            entete = "| Nom | Palier | Rareté | Bonus | %sObtention | Description |" % (
                 "Attaque | " if type_objet == "arme" else "")
         else:
-            entete = "| Nom | Niv. | Rareté | Forge | Obtention | Description |"
+            entete = "| Nom | Palier | Rareté | Forge | Obtention | Description |"
         lignes += [entete, "|" + "---|" * (entete.count("|") - 1)]
         for o in liste:
             sources = list(obtention.get(o["id"], [])) + (["forgé à l'enclume (modèle de la forge)"] if o["id"].startswith("forge_") else [])
@@ -506,9 +506,9 @@ def main():
             nom = "**%s**" % o["nom"]
             if o["id"] in panoplie_de:
                 nom += " *(%s)*" % panoplie_de[o["id"]]["nom"]
-            colonnes = [nom, o["niveau"], RARETES.get(o["rarete"], o["rarete"])] + ([] if equipement else [forge_objet(o, objets) or "—"])
+            colonnes = [nom, palier_objet(o), RARETES.get(o["rarete"], o["rarete"])] + ([] if equipement else [forge_objet(o, objets) or "—"])
             if equipement:
-                colonnes += [bonus_objet(o) or "—", conditions_objet(o) or "—"]
+                colonnes.append(bonus_objet(o) or "—")
                 if type_objet == "arme":
                     a = o["attaque"]
                     colonnes.append("%s : %s" % (caracteristiques_sort(a), effets(a["effets"])))

@@ -45,14 +45,14 @@ var _positions: Dictionary = {}
 ## Groupes de monstres de la carte : id → { id, case, monstres, age (élite)… }, avec `vu` :
 ## l'instant (horloge de la copie) où on a reçu leur âge.
 var _groups: Dictionary = {}
-## Autres joueurs de la carte : id → { id, nom, race, voie, niveau, case, assis }.
+## Autres joueurs de la carte : id → { id, nom, race, voie, palier, case, assis }.
 var _players: Dictionary = {}
 ## Ressources épuisées de la carte : case → true.
 var _depleted: Dictionary = {}
 ## Combats des autres joueurs de la carte (leurs épées) : id du groupe combattu → { groupe, case,
 ## joueurs, placement }.
 var _fights: Dictionary = {}
-## Groupe de joueurs : { chef, membres: [{ id, nom, niveau, race, voie, absent }] } (voir `World._party_view`).
+## Groupe de joueurs : { chef, membres: [{ id, nom, palier, race, voie, absent }] } (voir `World._party_view`).
 var party: Dictionary = {"chef": "", "membres": []}
 ## Radio-mycélium : groupes de monstres des cartes voisines (id → nombre, voir `World.radio_view`).
 var radio: Dictionary = {}
@@ -295,7 +295,7 @@ func player_named(player_name: String) -> Dictionary:
 	return {}
 
 
-## Membre du groupe (id) : { id, nom, niveau, race, voie, absent, carte, repere }, ou {}.
+## Membre du groupe (id) : { id, nom, palier, race, voie, absent, carte, repere }, ou {}.
 func party_member(other_id: String) -> Dictionary:
 	for member: Dictionary in party.get("membres", []):
 		if member["id"] == other_id:

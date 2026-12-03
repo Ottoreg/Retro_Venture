@@ -1676,7 +1676,6 @@ func bands() -> Array[Control]:
 	return [_left_band, _right_band]
 
 
-## Hors combat, dans la bande droite : nom, niveau et Voie, expérience, brumes.
 ## Membres du groupe de joueurs (le chef d'une étoile) ; caché sans groupe.
 func _refresh_party() -> void:
 	if map_view == null or map_view.world == null:

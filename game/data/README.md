@@ -438,12 +438,11 @@ Chronomancien (Voie Impie) :
 {
   "id": "loup_des_collines",
   "nom": "Loup des collines",
-  "niveau": 3,
+  "palier": 1,
   "caracteristiques": {"pv": 26, "pa": 6, "pm": 4, "initiative": 110},
   "resistances": {"acier": 0, "flamme": -10},
   "sorts": ["loup_morsure"],
-  "ia": "basique",
-  "xp": 30
+  "ia": "basique"
 }
 ```
 
@@ -466,7 +465,7 @@ l'ennemi le plus proche s'il a un sort de `teleportation`, puis se rapproche ave
 sur chaque cible utile et lance le meilleur tant qu'il vaut quelque chose.
 
 Un monstre **élite** a `"elite": true` et sa `famille` (l'id du monstre normal dont il est la version
-forte, par exemple `"famille": "loup_des_collines"` pour le Loup alpha). Il est plus haut niveau,
+forte, par exemple `"famille": "loup_des_collines"` pour le Loup alpha). Il est au moins du palier de sa famille,
 a au moins deux fois plus de PV, un sort d'attaque en plus, et lâche plus souvent les objets rares
 de sa famille. Il est dessiné plus grand, avec un halo doré, et « (élite) » suit son nom au survol.
 Chaque famille de monstres a son élite, sauf les boss et les monstres de donjon (`"donjon": true`,
@@ -479,9 +478,10 @@ seule en vie par espèce, avec un rang d'ancienneté qui augmente leur butin).
 ### Palier
 
 Chaque monstre a un `palier` de 1 à 5 (1 par défaut), comme la forge, et des `caracteristiques`,
-`resistances` et `xp` fixes : plus de niveau depuis le 11/11/2026 (`niveau`, `niveaux` et `par_niveau`
+`resistances` fixes : plus de niveau depuis le 11/11/2026 (`niveau`, `niveaux` et `par_niveau`
 sont refusés). Le palier mesure sa menace (facteur de difficulté, bulle, carte du monde). Une élite est
-au moins du palier de sa famille.
+au moins du palier de sa famille. Le champ `xp` ne sert plus : la réputation d'un monstre vaincu vient de son palier
+(`Progression.KILL_REPUTATION_PER_TIER`, au facteur de difficulté).
 
 ```json
 "palier": 1,
@@ -991,13 +991,13 @@ Conception : `docs/design/chantier6_quetes.md` ; production : `docs/design/chant
 | Clé | Rôle |
 |---|---|
 | `categorie` | `tutoriel`, `principale` (avec `acte`), `secondaire` |
-| `niveau` | Niveau de la quête (affiché, et base de l'XP) |
+| `niveau` | Ancien niveau de la quête, non affiché : ordre du journal et base de la réputation donnée (`Quest.reward_reputation`) |
 | `pnj` | Le PNJ qui la propose (« ! » au-dessus de lui) |
 | `conditions` | `camp`, `race` (une variante de la race la remplit aussi), `voie`, `quetes_terminees` (toutes), `une_quete_terminee` (une au moins) |
 | `donne` | Objets remis à l'acceptation |
 | `etapes` | Liste d'étapes ; les objectifs d'une étape se font dans n'importe quel ordre |
 | `dialogues` | Par PNJ : `proposition` et `en_cours` (donneur), `objectif` (son objectif rempli, la quête continue ; à défaut `fin`), `fin` (quête terminée en lui parlant) |
-| `recompenses` | `xp_cr` (combats de référence : l'XP d'un combat contre 2 monstres du niveau de la quête, donnée en **réputation** de la classe active), `ecus`, `objets` |
+| `recompenses` | `xp_cr` (combats de référence : la valeur d'un combat contre 2 monstres de l'ancien niveau de la quête, donnée en **réputation** de la classe active), `ecus`, `objets` |
 
 Objectifs (champ `texte` optionnel pour remplacer le texte affiché) :
 
@@ -1014,5 +1014,5 @@ Objectifs (champ `texte` optionnel pour remplacer le texte affiché) :
 
 `butin` : pendant l'étape, l'objet tombe de ces monstres à ce taux (en plus de leur butin, sans
 prospection ni limite), jusqu'au nombre demandé. Dans les zones de départ, `recolter` ne demande que
-des ressources de niveau 1 de métier. Les tests vérifient que chaque quête est faisable (PNJ, cartes,
+des ressources de palier 1. Les tests vérifient que chaque quête est faisable (PNJ, cartes,
 monstres de la zone du donneur, chaîne de conditions).

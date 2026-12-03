@@ -244,7 +244,7 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
   scripts `produire_lot*.py`) ; un maître des Voies dans chaque village de départ et à Hautepierre (réputation,
   maîtrise, caractéristiques, changement de classe) ; forgerons, maîtres de métier, qui expliquent aussi la
   réputation de métier et l'infusion ; métiers tous ouverts (choix par défaut, à confirmer par l'auteur)
-- [ ] **Lot 6. Interface et documents** : fiche, grimoire (maîtrises), métiers, artisanat,
+- [x] **Lot 6. Interface et documents** (03/12/2026, GDD § 4.5) : fiche, grimoire (maîtrises), métiers, artisanat,
   infobulles, carte du monde ; catalogue, guide des testeurs, `game/data/README.md`
 - [ ] **À trancher** : presque aucun objet prédéfini, tout l'équipement créé par les joueurs à partir de
   ressources à statistiques, meilleurs jets pour les maîtres (piste du 01/11/2026, GDD § 10.4)

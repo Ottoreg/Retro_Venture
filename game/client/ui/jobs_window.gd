@@ -119,7 +119,7 @@ func refresh() -> void:
 		_list_title.text = "Élevage : apprivoisement et enclos bientôt (licols chez les marchands, ampas dans les Grandes Plaines)"
 	else:
 		_list_title.text = "Forge (à l'enclume de votre maison)"
-		_add_line("Caractéristiques des ressources lues : %s" % ("jusqu'au palier %d" % Progression.equivalent_level(reputation_value)
+		_add_line("Caractéristiques des ressources lues : %s" % ("jusqu'au palier %d" % Forge.tier(character)
 			if Forge.reveals(character, 1) else "aucune (forgez une première fois)"), "commun", "forge_epee")
 
 

@@ -32,7 +32,7 @@ a été ajouté depuis, avant de retravailler le fond des mécaniques, des class
   Paladin (auras qui le suivent, balises reliées par des arcs électriques) et Myrmidon (tank : provocation, Blindage,
   Gelures, arbres et rochers démolis, eau gelée) ; Chronomancien complet (horloge, pulsions temporelles, retours dans
   le passé, envoi dans le futur) ; races : Humains, Elfes, Gobelins, Orcs, Squelettes, Géants, Nains, Arkhés (4 variantes élémentaires) et Mycéliens (amanite et girolle), choisies dans un carrousel à la création, chacune avec 3 passifs (2e et 3e débloqués aux paliers Compagnon et Maître d'une classe, un seul actif).
-- **Progression sans niveaux** : réputation (qui débloque) et points de maîtrise à répartir, par classe et par
+- **Progression sans niveaux** (refonte terminée le 03/12/2026) : réputation (qui débloque) et points de maîtrise à répartir, par classe et par
   métier ; caractéristiques gagnées par la pratique et plafonnées ; une classe active, changée hors combat.
 - **Sauvegarde solo** automatique, exportable et importable en image PNG chiffrée (menu principal).
 - **Mode héros (solo)** : jusqu'à 4 personnages joués ensemble, un seul visible, toute l'équipe en combat.
