@@ -21,7 +21,6 @@
     "gardien_jaillissement"
   ],
   "ia": "basique",
-  "xp": 110,
   "butin": [
     {
       "objet": "galet_de_source",

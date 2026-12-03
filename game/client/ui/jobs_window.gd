@@ -115,8 +115,8 @@ func refresh() -> void:
 				item.get("nom", node["objet"]), amount[0], amount[1], regrowth[0], regrowth[1], "" if not opened else " · instance : %s" % (
 				"débloquée" if node["marqueur"] in unlocked else "%d pt" % Plots.unlock_cost(int(node.get("niveau", 1))))],
 				str(item.get("rarete", "commun")), node["objet"])
-	elif job_id != Forge.JOB:  # Éleveur : apprivoisement et enclos à venir (lots 3 et 4 de l'élevage).
-		_list_title.text = "Élevage : apprivoisement et enclos bientôt (licols chez les marchands, ampas dans les Grandes Plaines)"
+	elif job_id != Forge.JOB:  # Éleveur.
+		_list_title.text = "Élevage : apprivoisez en combat avec un licol (Maître Plumard), dressez à l'enclos de Gaspard (Courses d'Ampas), montez depuis l'inventaire"
 	else:
 		_list_title.text = "Forge (à l'enclume de votre maison)"
 		_add_line("Caractéristiques des ressources lues : %s" % ("jusqu'au palier %d" % Forge.tier(character)

@@ -341,7 +341,7 @@ static func validate_monster(data: Dictionary, known_spells: Dictionary, known_i
 	var errors := _validate_common(data, known_spells)
 	if not Spell._is_int_at_least(data.get("palier", 1), 1) or int(data.get("palier", 1)) > Forge.MAX_TIER:
 		errors.append("« palier » doit être un entier de 1 à %d" % Forge.MAX_TIER)
-	for old: String in ["niveau", "niveaux", "par_niveau"]:
+	for old: String in ["niveau", "niveaux", "par_niveau", "xp"]:
 		if data.has(old):
 			errors.append("« %s » n'existe plus : un monstre a un « palier » et des caractéristiques fixes" % old)
 	var stats: Variant = data.get("caracteristiques")
@@ -387,8 +387,6 @@ static func validate_monster(data: Dictionary, known_spells: Dictionary, known_i
 	if typeof(coins) != TYPE_ARRAY or coins.size() != 2 or not Spell._is_int_at_least(coins[0], 0) \
 			or not Spell._is_int_at_least(coins[1], 0) or int(coins[0]) > int(coins[1]):
 		errors.append("« ecus » doit être [min, max]")
-	if not Spell._is_int_at_least(data.get("xp", 0), 0):
-		errors.append("« xp » doit être un entier positif ou nul")
 	if str(data.get("ia", CombatAI.BASIC)) not in CombatAI.BEHAVIOURS:
 		errors.append("« ia » doit valoir %s" % str(CombatAI.BEHAVIOURS))
 	var resistances: Variant = data.get("resistances", {})
@@ -553,7 +551,6 @@ func create_monster(monster_id: String, fighter_id: String) -> Fighter:
 	var fighter := _create_fighter(data, fighter_id, str(data["nom"]), Fighter.TEAM_MONSTERS)
 	fighter.tier = monster_tier(monster_id)
 	fighter.ai = str(data.get("ia", "basique"))
-	fighter.xp = int(data.get("xp", 0))
 	for stat_name: String in MONSTER_STATS:
 		fighter.stats[stat_name] = int(data["caracteristiques"].get(stat_name, 0))
 	for stat_name: String in Fighter.COMBAT_STATS:

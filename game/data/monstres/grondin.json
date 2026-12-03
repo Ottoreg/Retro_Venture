@@ -24,7 +24,6 @@
     "grondin_elan"
   ],
   "ia": "basique",
-  "xp": 3600,
   "phases": [
     {
       "pv": 75,

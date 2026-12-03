@@ -62,20 +62,20 @@ ecrire("objets", {"id": "plan_cle_de_la_grange", "nom": "Plan : Clé de la grang
                               "ressources": {"paille_ensorcelee": 3, "caillou_de_fronde": 3, "croc_de_loup": 2}}})
 
 
-def monstre(id, nom, description, pv, pa, pm, initiative, carac, sorts, xp, ecus, mot, **autres):
+def monstre(id, nom, description, pv, pa, pm, initiative, carac, sorts, ecus, mot, **autres):
     ecrire("monstres", {"id": id, "nom": nom, "description": description, **autres, "palier": 2,
                         "caracteristiques": {"pv": pv, "pa": pa, "pm": pm, "initiative": initiative, **carac},
                         "resistances": {"acier": 10, "tempete": 15, "givre": 5, "flamme": -30}, "sorts": sorts, "ia": "basique",
-                        "xp": xp, "butin": [{"objet": r[0], "taux": r[3]} for r in RESSOURCES[id]], "ecus": ecus, "mot": mot})
+                        "butin": [{"objet": r[0], "taux": r[3]} for r in RESSOURCES[id]], "ecus": ecus, "mot": mot})
 
 
 monstre("epouvantail_en_arret_maladie", "Épouvantail en arrêt maladie",
         "Il ne fait plus peur à personne depuis trois saisons. Il a un certificat. Il éternue sur ceux qui le contestent.",
-        48, 6, 3, 70, {"force": 12, "agilite": 16}, ["malade_eternuement", "epouvantail_fourche"], 90, [8, 18], "du Malade",
+        48, 6, 3, 70, {"force": 12, "agilite": 16}, ["malade_eternuement", "epouvantail_fourche"], [8, 18], "du Malade",
         donjon=True)  # Exclusif au donjon : pas d'élite (GDD § 12).
 monstre("pere_fauchard", "Père Fauchard, Épouvantail en chef",
         "Il garde la grange depuis quarante ans. Personne ne lui a dit que la ferme avait changé de propriétaire.",
-        360, 7, 3, 110, {"force": 30, "agilite": 20}, ["fauchard_faux", "fauchard_bourrasque"], 900, [60, 110], "du Père Fauchard",
+        360, 7, 3, 110, {"force": 30, "agilite": 20}, ["fauchard_faux", "fauchard_bourrasque"], [60, 110], "du Père Fauchard",
         boss=True, phases=[
             {"pv": 60, "message": "« On ne touche pas à ma récolte ! » Le Père Fauchard redresse sa faux.",
              "effets": [{"type": "bonus", "carac": "pm", "min": 1, "max": 1, "duree": 3},

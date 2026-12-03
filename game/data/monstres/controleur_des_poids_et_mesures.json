@@ -23,7 +23,6 @@
     "mineur_coup_de_pioche"
   ],
   "ia": "soutien",
-  "xp": 150,
   "butin": [
     {
       "objet": "meche_de_lampe",

@@ -25,8 +25,6 @@ var resistances: Dictionary = {}
 var spells: Array[Spell] = []
 ## Comportement d'IA ; vide pour un combattant contrôlé par un joueur.
 var ai: String = ""
-## XP rapportée par ce combattant quand il est vaincu.
-var xp: int = 0
 ## Race (personnages joueurs), pour l'affichage.
 var race: String = ""
 ## Caractéristiques : vitalite, force, intelligence, perception, agilite.

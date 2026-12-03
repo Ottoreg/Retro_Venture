@@ -1560,7 +1560,8 @@ des métiers, carte du monde et infobulles montraient déjà paliers, réputatio
 des ressources sur la carte (« palier » au lieu de « niv. ») et le palier de forge lu dans la fenêtre des
 métiers (`Forge.tier`, plus le niveau équivalent). Le catalogue donne le palier des objets (comme `Item.tier`),
 sans colonne Conditions ni XP des monstres ; guide des testeurs et `game/data/README.md` parlent en paliers.
-Le champ `xp` des monstres ne sert plus (réputation d'un monstre vaincu = 10 × palier, § 4.5) ; le `niveau`
+Le champ `xp` des monstres est supprimé et refusé (réputation d'un monstre vaincu = 10 × palier, § 4.5 ; plus de `xp`
+dans l'événement de fin de combat) ; le `niveau`
 des quêtes reste, non affiché, pour l'ordre du journal et la réputation donnée.
 
 #### Ancien système (avant le 29/10/2026)

@@ -36,10 +36,10 @@ def ressource(id, nom, rarete, palier, carac, famille, zone, desc):
     return {"id": id, "nom": nom, "type": "ressource", "rarete": rarete, "niveau": palier, "description": desc,
             "caracteristique": carac, "famille": famille, "zone": zone}
 
-def monstre(id, nom, desc, palier, pv, pa, pm, init, carac, res, sorts, xp, ecus, butin, ia="basique", **k):
+def monstre(id, nom, desc, palier, pv, pa, pm, init, carac, res, sorts, ecus, butin, ia="basique", **k):
     return {"id": id, "nom": nom, "description": desc, "palier": palier,
             "caracteristiques": {"pv": pv, "pa": pa, "pm": pm, "initiative": init} | carac,
-            "resistances": res, "sorts": sorts, "ia": ia, "xp": xp, "butin": butin, "ecus": ecus} | k
+            "resistances": res, "sorts": sorts, "ia": ia, "butin": butin, "ecus": ecus} | k
 def drop(objet, taux, q=None): return {"objet": objet, "taux": taux} | ({"quantite": q} if q else {})
 def pnj(m, id, nom, repliques, art, **k): return {"marqueur": m, "id": id, "nom": nom, "repliques": repliques, "art": art} | k
 def objectif_vaincre(m, n): return {"type": "vaincre", "monstre": m, "nombre": n}

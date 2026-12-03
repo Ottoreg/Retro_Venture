@@ -19,7 +19,6 @@
     "gobelin_fronde"
   ],
   "ia": "distance",
-  "xp": 35,
   "butin": [
     {
       "objet": "caillou_de_fronde",

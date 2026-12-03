@@ -191,7 +191,6 @@ func test_victoire() -> void:
 	var end := Fixtures.of_type(events, Protocol.EVT_COMBAT_ENDED)
 	assert_eq(end.size(), 1)
 	assert_eq(end[0]["vainqueur"], Fighter.TEAM_PLAYERS)
-	assert_eq(end[0]["xp"], 10)
 	assert_eq(end[0]["tours"], 2, "deux tours de combat")
 	var roster: Array = end[0]["combattants"]
 	assert_eq(roster.size(), 2, "le joueur et le mannequin dans le tableau de fin")
@@ -209,7 +208,6 @@ func test_defaite() -> void:
 	var end := Fixtures.of_type(events, Protocol.EVT_COMBAT_ENDED)
 	assert_eq(end.size(), 1)
 	assert_eq(end[0]["vainqueur"], Fighter.TEAM_MONSTERS)
-	assert_eq(end[0]["xp"], 0)
 	assert_false(_player(combat).is_alive())
 
 

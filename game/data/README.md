@@ -480,7 +480,7 @@ seule en vie par espèce, avec un rang d'ancienneté qui augmente leur butin).
 Chaque monstre a un `palier` de 1 à 5 (1 par défaut), comme la forge, et des `caracteristiques`,
 `resistances` fixes : plus de niveau depuis le 11/11/2026 (`niveau`, `niveaux` et `par_niveau`
 sont refusés). Le palier mesure sa menace (facteur de difficulté, bulle, carte du monde). Une élite est
-au moins du palier de sa famille. Le champ `xp` ne sert plus : la réputation d'un monstre vaincu vient de son palier
+au moins du palier de sa famille. Plus de champ `xp` (refusé depuis le 03/12/2026) : la réputation d'un monstre vaincu vient de son palier
 (`Progression.KILL_REPUTATION_PER_TIER`, au facteur de difficulté).
 
 ```json

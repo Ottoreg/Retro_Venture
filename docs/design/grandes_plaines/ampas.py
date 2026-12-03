@@ -56,7 +56,7 @@ RARES = ("onyx", "cristal")
 monstres, ressources, art, images = [], [], {}, {"ampa": {"fichier": "monstre/ampa.svgt", "ancre": [30, 60]}}
 for c, (nom, plumes, ombre, tete, elements, carac, desc) in AMPAS.items():
     rare = c in RARES
-    palier, pv, force_carac, xp, ecus = (3, 70, 22, 200, [15, 30]) if rare else (2, 45, 14, 110, [9, 20])
+    palier, pv, force_carac, ecus = (3, 70, 22, [15, 30]) if rare else (2, 45, 14, [9, 20])
     sorts = elements if rare else [SORT[e] for e in elements]
     caracs = {CARAC[e]: force_carac for e in (["acier", "tempete"] if c == "onyx" else ["acier", "givre"] if rare else elements)}
     res = {e: (20 if e in elements else -10) for e in CARAC} if not rare else {e: 15 for e in CARAC}
@@ -80,11 +80,11 @@ for c, (nom, plumes, ombre, tete, elements, carac, desc) in AMPAS.items():
     images[f"objet_{bec}"] = {"fichier": "objets/bec_d_ampa.svgt", "ancre": [22, 22], "couleurs": {"plume": plumes}}
     images[f"objet_{coeur}"] = {"fichier": "objets/coeur_d_ampa.svgt", "ancre": [22, 22], "couleurs": {"plume": plumes}}
     taux = (0.25, 0.6) if rare else (0.55, 0.9)
-    monstres.append(monstre(f"ampa_{c}", f"Ampa {nom}", desc, palier, pv, 6, 5, 110, caracs, res, sorts, xp, ecus,
+    monstres.append(monstre(f"ampa_{c}", f"Ampa {nom}", desc, palier, pv, 6, 5, 110, caracs, res, sorts, ecus,
                             [drop(plume, taux[0], [1, 2]), drop(bec, 0.1), drop(coeur, 0.005)], mot=f"d'Ampa {nom}",
                             monture={"espece": "ampa", "robe": c}))  # lot 3 : apprivoisable
     monstres.append(monstre(f"grand_ampa_{c}", f"Grand ampa {nom}", "Le meneur de la harde. Il court devant, il frappe devant, il mange devant.",
-                            palier, round(pv * 2.2), 7, 5, 125, {k: round(v * 1.5) for k, v in caracs.items()}, res, sorts, round(xp * 2.2),
+                            palier, round(pv * 2.2), 7, 5, 125, {k: round(v * 1.5) for k, v in caracs.items()}, res, sorts,
                             [e * 2 for e in ecus], [drop(plume, taux[1], [2, 4]), drop(bec, 0.3), drop(coeur, 0.01)], elite=True, famille=f"ampa_{c}"))
     planche(plumes, ombre, f"art/sprites/ampa_{c}.png")  # pixel art de l'auteur (24/11/2026), recolorié par robe
     art[f"ampa_{c}"] = {"image": "ampa", "planche": f"sprites/ampa_{c}.png", "echelle": 1.3, "couleurs": couleurs}

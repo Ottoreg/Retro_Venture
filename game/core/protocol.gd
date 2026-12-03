@@ -348,12 +348,12 @@ const EVT_INVENTORY := "inventaire"
 ## combattants: Array[{ id, nom, type, palier, equipe, vivant }] (pour l'écran de fin) } ; après le passage du monde, aussi
 ## `butin`: Array[{ objet, nom, rarete, quantite }], `ecus`: int, `niveaux`: Array[int],
 ## `surcharge`: bool (le sac déborde : faire de la place avant le prochain combat) ; à plusieurs,
-## `gains`: { id du joueur: { xp, ecus, butin, niveaux } } (le tableau de fin de chacun) ; après une
+## `gains`: { id du joueur: { reputation, ecus, butin, paliers, caracteristiques } } (le tableau de fin de chacun) ; après une
 ## défaite, `reveil`: { passage: String (id de la pierre, "" sans point de résurrection), nom: String
 ## (nom de la pierre, ou de la carte), carte: String } (où le personnage se réveille).
 const EVT_COMBAT_ENDED := "combat_fin"
 ## Un autre joueur arrive sur la carte (multijoueur ; jamais en solo). { type, carte: String,
-## joueur: { id, nom, race, voie, niveau, case: Vector2i, assis } } (voir `World.player_view`).
+## joueur: { id, nom, race, voie, palier, case: Vector2i, assis } } (voir `World.player_view`).
 const EVT_PLAYER_JOINED := "joueur_arrive"
 ## Un autre joueur quitte la carte (multijoueur ; jamais en solo). { type, carte: String, entite: String },
 ## et par où, s'il marche vers une autre carte : `case`: Vector2i et `sortie`: String (direction) ou

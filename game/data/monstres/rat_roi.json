@@ -22,7 +22,6 @@
     "rat_roi_morsure_royale"
   ],
   "ia": "basique",
-  "xp": 60,
   "butin": [
     {
       "objet": "queue_de_rat",

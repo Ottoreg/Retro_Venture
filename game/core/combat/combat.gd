@@ -2726,17 +2726,12 @@ func _check_end(events: Array[Dictionary]) -> void:
 func _finish(team: int, events: Array[Dictionary]) -> void:
 	state = State.FINISHED
 	winner_team = team
-	# XP des ennemis vaincus, même en cas de défaite : ceux qui sont tombés comptent.
-	var xp := 0
-	for fighter in fighters:
-		if fighter.team != Fighter.TEAM_PLAYERS and not fighter.is_alive():
-			xp += fighter.xp
 	# Tableau de l'écran de fin : chaque combattant, son camp et s'il est encore debout.
 	var roster: Array[Dictionary] = []
 	for fighter in fighters.filter(func(f: Fighter) -> bool: return f.master.is_empty()):
 		roster.append({"id": fighter.id, "nom": fighter.display_name, "type": fighter.kind, "palier": fighter.tier,
 			"equipe": fighter.team, "vivant": fighter.is_alive()})
-	events.append({"type": Protocol.EVT_COMBAT_ENDED, "vainqueur": team, "xp": xp, "tours": maxi(round_number, 1),
+	events.append({"type": Protocol.EVT_COMBAT_ENDED, "vainqueur": team, "tours": maxi(round_number, 1),
 		"combattants": roster})
 
 

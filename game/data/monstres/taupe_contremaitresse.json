@@ -20,7 +20,6 @@
     "mineur_coup_de_pioche"
   ],
   "ia": "basique",
-  "xp": 40,
   "butin": [
     {
       "objet": "griffe_de_taupe",

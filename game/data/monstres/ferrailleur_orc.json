@@ -22,7 +22,6 @@
     "ferrailleur_boulon_chauffe"
   ],
   "ia": "basique",
-  "xp": 110,
   "butin": [
     {
       "objet": "boulon_tordu",

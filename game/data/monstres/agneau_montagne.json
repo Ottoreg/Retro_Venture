@@ -20,7 +20,6 @@
     "belier_coup_de_corne"
   ],
   "ia": "basique",
-  "xp": 40,
   "butin": [
     {
       "objet": "laine_d_agneau_geant",

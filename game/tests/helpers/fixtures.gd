@@ -152,7 +152,7 @@ static func monster(id: String, hp: int, pa: int, pm: int, initiative: int, spel
 	return {
 		"id": id, "nom": id.capitalize(),
 		"caracteristiques": {"pv": hp, "pa": pa, "pm": pm, "initiative": initiative},
-		"resistances": resistances, "sorts": spell_ids, "ia": "basique", "xp": 10,
+		"resistances": resistances, "sorts": spell_ids, "ia": "basique",
 		# Butin garanti (taux 1), sauf le trésor (1 %, garanti seulement avec beaucoup de prospection).
 		"butin": [
 			{"objet": "dent", "taux": 1.0, "quantite": [2, 2]},

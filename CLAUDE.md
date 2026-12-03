@@ -220,7 +220,7 @@ l'ancienne tranche, `Fighter.tier`, `GameData.monster_tier` / `map_tier_range`, 
 contre `Progression.player_tier` (palier de réputation, Inconnu = 1) ; protocole v16. Ressources aussi en paliers (11/11/2026) : leur `niveau` vaut 1 à 5 (même table), `Forge.value` = palier × poids,
 `Forge.reveals` et la réputation de forge comparent au palier de forgeron, arme forgée × (1 + 0,4 × (palier − 1)).
 **Lot 6 de la refonte** (03/12/2026) : interface et documents sans niveaux (bulle des ressources, palier de forge des métiers,
-catalogue en paliers sans Conditions ni XP, guide et README des données) : **refonte terminée**.
+catalogue en paliers sans Conditions ni XP, guide et README des données ; champ `xp` des monstres supprimé et refusé) : **refonte terminée**.
 **Lot 5 de la refonte** (10/11/2026, sur `dev`) : `niveau_min` des quêtes supprimé ; maîtres des Voies (PNJ à
 `explication`, un par village de départ et à Hautepierre, dessins `art/manifestes/maitres.json`).
 

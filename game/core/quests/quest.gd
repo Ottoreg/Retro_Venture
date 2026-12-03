@@ -32,7 +32,7 @@ static func reference_xp(level: int) -> int:
 
 
 ## Réputation de la récompense d'une quête : combats de référence × XP de ce combat au niveau de la
-## quête (l'XP d'un monstre vaut sa réputation, GDD § 8.1).
+## quête (ancienne échelle d'XP, gardée pour la réputation des quêtes).
 static func reward_reputation(quest: Dictionary) -> int:
 	var units := float(quest.get("recompenses", {}).get("xp_cr", 0))
 	return roundi(units * reference_xp(int(quest.get("niveau", 1))))
