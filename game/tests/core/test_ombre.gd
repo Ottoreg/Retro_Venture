@@ -197,6 +197,11 @@ func test_masque_en_ligne() -> void:
 	var outside: Dictionary = combat.masked_snapshot(Fighter.TEAM_MONSTERS, false)["combattants"][0]
 	assert_eq(outside["case"], player.last_seen, "vue de dehors : sa dernière ombre projetée seulement")
 	assert_eq(combat.masked_snapshot(Fighter.TEAM_PLAYERS, true)["combattants"][1]["case"], dummy.cell, "vue des ombres : les lueurs du dehors")
+	var entered := player.cell
+	player.pm = 3
+	combat.execute(Fixtures.cmd(Protocol.CMD_MOVE, {"cible": player.cell + RIGHT}))
+	assert_ne(player.cell, entered)
+	assert_eq(player.last_seen, entered, "un déplacement dans les ombres ne se voit pas du dehors")
 	var move := {"type": Protocol.EVT_MOVED, "entite": player.id, "depuis": player.cell, "chemin": [player.cell + RIGHT]}
 	assert_true(combat.masked_event(move, Fighter.TEAM_MONSTERS, false).is_empty(), "déplacement dans les ombres caché au dehors")
 	assert_eq(combat.masked_event(move, Fighter.TEAM_PLAYERS, true), move)

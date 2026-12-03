@@ -760,7 +760,7 @@ func _cast(fighter: Fighter, command: Dictionary) -> Array[Dictionary]:
 		"critique": critical,
 		"ombres": fighter.shadow,
 	}]
-	_seen(fighter)  # Dans les ombres, son ombre est projetée dehors, sur sa case.
+	_seen(fighter, true)  # Dans les ombres, son ombre est projetée dehors, sur sa case.
 	if fighter.shadow:
 		events[0]["case"] = fighter.cell
 	var paid := fighter.hp_cost(spell)
@@ -2208,9 +2208,10 @@ func _end_of_turn(fighter: Fighter, events: Array[Dictionary]) -> void:
 
 # --- Ombre : images rémanentes et Monde des ombres (GDD § 4.3) -----------------------------------
 
-## Le combattant est vu par l'adversaire (ni invisible, ou dans les ombres où son ombre se projette) : l'IA s'en souvient.
-func _seen(fighter: Fighter) -> void:
-	if not fighter.is_invisible():
+## Le combattant est vu par l'adversaire (ni invisible, ni dans les ombres sauf quand son ombre s'y projette : `projected`,
+## à un sort ou à l'entrée) : l'IA s'en souvient, et en ligne c'est la case que voient ceux de l'autre dimension.
+func _seen(fighter: Fighter, projected := false) -> void:
+	if not fighter.is_invisible() and (projected or not fighter.shadow):
 		fighter.last_seen = fighter.cell
 
 
@@ -2309,6 +2310,7 @@ func _cross(fighter: Fighter, events: Array[Dictionary]) -> void:
 
 ## Entrée (séjour de `SHADOW_TURNS` tours) ou sortie (retour impossible, coup en traître) des ombres.
 func _on_cross(fighter: Fighter, swapped: bool, events: Array[Dictionary]) -> void:
+	_seen(fighter, true)  # Vu entrer ou sortir.
 	fighter.states.assign(fighter.states.filter(func(state: Dictionary) -> bool:
 		return state.get("etat") not in [Spell.STATE_SHADOW, Spell.STATE_NO_RETURN, Spell.STATE_DRAWN]))
 	events.append({"type": Protocol.EVT_DIMENSION, "entite": fighter.id, "ombres": fighter.shadow, "case": fighter.cell, "echange": swapped})
