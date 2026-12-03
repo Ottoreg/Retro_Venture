@@ -206,7 +206,7 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
   métiers inchangés, un par 500) ; réputation d'un monstre vaincu = 10 × palier × facteur
   (`Progression.kill_reputation`, `KILL_REPUTATION_PER_TIER`).
 - [x] Vitesses mesurées avec `tools/simulation.gd` (12/11/2026, GDD § 4.5) : Légende en ~49 h.
-- [ ] À réfléchir : réputation reposée. Plus tard : total pour tout maxer, rythme après Légende, points en trop.
+- [ ] À réfléchir : réputation reposée. Plus tard : total pour tout maxer, points en trop.
 
 - [x] **Lot 1. Personnage** : réputations, maîtrises et caractéristiques par activité dans
   `Character` (fin de `level`, `xp`, `XP_RATE`, points à répartir, PV par niveau) ; Chance renommée
@@ -737,7 +737,7 @@ Décision (25/10/2026) : un personnage = une seule classe, pas d'apprentissage d
 classes (option écartée et compromis gardés en piste, GDD § 5.2).
 - [x] Gabarit commun des classes (15/11/2026, GDD § 4.3) : 2 Voies de 10 sorts jouables ensemble, passif
   à 5 rangs à Apprenti, Arcaniste 12 + 8 utilitaires ; 2es Voies Guerrier Impie, Théologue Flamme, Rôdeur Flamme
-- [ ] Coder le rythme des points décidé le 15/11/2026 : 30 par palier (150 à Légende), puis 1 par 800 (GDD § 4.5)
+- [x] Coder le rythme des points décidé le 15/11/2026 (fait le 03/12/2026) : 30 par palier (150 à Légende), puis 1 par 800 (GDD § 4.5)
 - [x] Guerrier complet (23/11/2026, GDD § 4.3) : 20 sorts, passif Rancune, Voie Impie « Prix du sang » ; valeurs provisoires
 - [ ] Concevoir les classes dans l'ordre : Guerrier (fait), Rôdeur (fait), Théologue, Chronomancien, Arcaniste, Myrmidon,
   Paladin, Ombre, Démoniste (fiches de travail : `docs/design/classes/`) ; 145 sorts et 9 passifs à concevoir

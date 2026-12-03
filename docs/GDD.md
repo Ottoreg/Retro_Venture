@@ -1438,7 +1438,8 @@ avec 1 point par 500 de réputation et la réputation des monstres vaincus tiré
 (×23 entre un palier 1 et un palier 4), Apprenti en ~10 combats, Compagnon en ~50, Légende en ~200
 (~7 h, 200 points) : trop lent au tout début, beaucoup trop rapide ensuite. Décisions :
 
-- **Points par palier, rapides au début** : 20 points dans chaque palier, **100 points à Légende**.
+- **Points par palier, rapides au début** : 20 points dans chaque palier, **100 points à Légende**
+  (12/11/2026 ; 30 par palier depuis le 03/12/2026, voir plus bas).
 
   | Palier atteint | Réputation | Réputation par point | Points cumulés |
   |---|---|---|---|
@@ -1462,12 +1463,12 @@ avec 1 point par 500 de réputation et la réputation des monstres vaincus tiré
   anciens paliers).
 - **À réfléchir : réputation reposée** (×2 sur les premiers gains de la journée), qui inciterait aussi
   à se connecter chaque jour.
-- **Décidé le 15/11/2026 (gabarit des classes, § 4.3), pas encore codé** : une classe complète vaut
+- **Décidé le 15/11/2026 (gabarit des classes, § 4.3), codé le 03/12/2026** : une classe complète vaut
   **315 points** (20 sorts et le passif au rang 5). **30 points par palier**, **150 à Légende** (une Voie
   complète, ou deux à moitié), puis **1 point par 800** de réputation : la classe complète demande
   ~193 000 de réputation, **~140 h** à ~1 400 par heure (Légende ~49 h, puis ~90 h). Réputation par point :
-  33, 133, 267, 533 puis 1 067 selon le palier. À coder : `Character.CLASS_POINTS_PER_TIER` (20 → 30) et le
-  rythme après Légende. Les métiers gardent 1 point par 500.
+  33, 133, 267, 533 puis 1 067 selon le palier. Codé : `Character.CLASS_POINTS_PER_TIER` (30) et
+  `CLASS_REPUTATION_PER_POINT_AFTER_LEGEND` (800). Les métiers gardent 1 point par 500.
 
 | Sort du Guerrier | Base | Rang 3 | Rang 5 |
 |---|---|---|---|
@@ -1493,7 +1494,7 @@ difficulté venant de la rareté des ressources.
 **Lot 1 fait, sur `main` (décision de l'auteur)** : plus de niveau, d'XP ni de points à répartir ;
 `Character.classes` (réputation, points de maîtrise et rangs des sorts par classe), `earned`
 (caractéristiques gagnées, plafonds 100 et 300 pour la Vitalité), paliers et points de maîtrise
-(un par 500 de réputation à l'époque ; 20 par palier depuis le 12/11/2026, `Character.earned_points`) ; commandes `changer_voie`
+(un par 500 de réputation à l'époque ; 20 par palier du 12/11/2026, 30 depuis le 03/12/2026, `Character.earned_points`) ; commandes `changer_voie`
 (hors combat ; elle donnait aussi l'équipement de départ de la nouvelle classe, supprimé au lot 3)
 et `maitriser` (rang de
 maîtrise d'un sort, sans effet en combat avant le lot 2) ; protocole v8. Chance renommée Perception

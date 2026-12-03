@@ -324,7 +324,7 @@ Dernière session (retours de la passe de l'auteur) :
   de la fuite et des retraits provisoires ; aucun monstre ni aucune ressource ne les porte encore.
 - **Gabarit des classes** (15/11/2026, GDD § 4.3) : 2 Voies de 10 sorts jouables ensemble (Arcaniste : 12 + 8 utilitaires),
   passif de classe à 5 rangs à Apprenti, 2es Voies Guerrier Impie, Théologue Flamme, Rôdeur Flamme ; rythme de 30 points
-  par palier décidé, pas encore codé ; fiches par classe dans `docs/design/classes/`.
+  par palier, puis 1 par 800 après Légende, codé le 03/12/2026 (`Character.CLASS_POINTS_PER_TIER`) ; fiches par classe dans `docs/design/classes/`.
 - Idées notées sans les faire : pistes des classes à venir et suite de la refonte de l'Arcaniste
   (GDD § 4.3) ; autres idées d'identité des classes (TODO, « Identité des classes ») ; Cape en peau d'ananas (forte résistance Flamme ; demande des
   bonus de résistance sur l'équipement, GDD § 9.2) ; PNJ qui appellent le joueur par son pseudo

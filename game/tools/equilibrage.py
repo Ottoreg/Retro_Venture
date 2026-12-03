@@ -53,17 +53,16 @@ PALIERS_REPUTATION = constante("character/character.gd", "REPUTATION_TIERS")
 REPUTATION_PAR_POINT = constante("character/character.gd", "REPUTATION_PER_MASTERY_POINT")
 RANG_MAX = constante("character/character.gd", "SPELL_MAX_RANK")
 POINTS_PAR_PALIER = constante("character/character.gd", "CLASS_POINTS_PER_TIER")
+REPUTATION_APRES_LEGENDE = constante("character/character.gd", "CLASS_REPUTATION_PER_POINT_AFTER_LEGEND")
 
 
 def points_gagnes(reputation, metier):
-    """`Character.earned_points` : un point par tranche pour un métier, 20 par palier pour une classe."""
+    """`Character.earned_points` : un point par tranche pour un métier, 30 par palier pour une classe, puis un par 800."""
     if metier:
         return reputation // REPUTATION_PAR_POINT
-    points, pas = 0, 1
-    for (bas, _), (haut, _) in zip(PALIERS_REPUTATION, PALIERS_REPUTATION[1:]):
-        pas = (haut - bas) // POINTS_PAR_PALIER
-        points += min(max(0, reputation - bas), pas * POINTS_PAR_PALIER) // pas
-    return points + max(0, reputation - PALIERS_REPUTATION[-1][0]) // pas
+    points = sum(min(max(0, reputation - bas) // ((haut - bas) // POINTS_PAR_PALIER), POINTS_PAR_PALIER)
+                 for (bas, _), (haut, _) in zip(PALIERS_REPUTATION, PALIERS_REPUTATION[1:]))
+    return points + max(0, reputation - PALIERS_REPUTATION[-1][0]) // REPUTATION_APRES_LEGENDE
 
 
 def seuils_niveaux():
@@ -99,8 +98,8 @@ def section_reputation(quoi):
     lignes = ["## Réputation et maîtrise", "",
               "Même modèle pour chaque %s (`core/character/character.gd`) : la réputation est un total cumulé" % quoi,
               "qui débloque et donne des **points de maîtrise** à répartir : " + (
-                  "**%d** par palier (`CLASS_POINTS_PER_TIER`), puis au rythme du dernier palier, sans plafond."
-                  % POINTS_PAR_PALIER if quoi == "classe" else "un par tranche de **%d** de réputation." % REPUTATION_PAR_POINT),
+                  "**%d** par palier (`CLASS_POINTS_PER_TIER`), puis un par **%d** après Légende, sans plafond."
+                  % (POINTS_PAR_PALIER, REPUTATION_APRES_LEGENDE) if quoi == "classe" else "un par tranche de **%d** de réputation." % REPUTATION_PAR_POINT),
               "Monter au rang *n* coûte *n* points : rang %d = **%d points** par sort ou compétence." % (RANG_MAX, cout_total), ""]
     lignes += table(["Palier", "Réputation", "Points de maîtrise gagnés", "Niveau équivalent"],
                     [[n, r, points_gagnes(r, quoi != "classe"), niveau_equivalent(r)] for r, n in PALIERS_REPUTATION])

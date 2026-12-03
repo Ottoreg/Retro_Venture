@@ -52,7 +52,7 @@ func test_reputation_apres_victoire() -> void:
 	var tiers := Fixtures.of_type(more, Protocol.EVT_REPUTATION_TIER)
 	assert_eq(tiers.size(), 1, "1 000 de réputation : palier Apprenti")
 	assert_eq(tiers[0]["nom"], "Apprenti")
-	assert_eq(tiers[0]["points"], 20, "points de maîtrise à placer")
+	assert_eq(tiers[0]["points"], Character.CLASS_POINTS_PER_TIER, "points de maîtrise à placer")
 	assert_eq(Fixtures.of_type(more, Protocol.EVT_CHARACTER)[0]["personnage"]["palier_nom"], "Apprenti")
 
 

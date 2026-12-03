@@ -24,8 +24,10 @@ const REPUTATION_TIERS := [[0, "Inconnu"], [1000, "Apprenti"], [5000, "Compagnon
 const NEW_CLASS_REPUTATION := 5000
 ## Métiers : un point de maîtrise à répartir par tranche de cette réputation.
 const REPUTATION_PER_MASTERY_POINT := 500
-## Classes : ce nombre de points dans chaque palier (100 à Légende, GDD § 4.5), puis au rythme du dernier palier.
-const CLASS_POINTS_PER_TIER := 20
+## Classes : ce nombre de points dans chaque palier (150 à Légende, GDD § 4.5), puis un par
+## `CLASS_REPUTATION_PER_POINT_AFTER_LEGEND`.
+const CLASS_POINTS_PER_TIER := 30
+const CLASS_REPUTATION_PER_POINT_AFTER_LEGEND := 800
 ## Rang de maîtrise maximal d'un sort ; monter au rang n coûte n points.
 const SPELL_MAX_RANK := 5
 ## Places de la barre de sorts qu'un joueur peut ranger (`arrange_spells`).
@@ -216,18 +218,17 @@ func add_reputation(amount: int) -> Array[int]:
 
 
 ## Points de maîtrise gagnés en tout pour une réputation : métier, un par `REPUTATION_PER_MASTERY_POINT` ;
-## classe, `CLASS_POINTS_PER_TIER` par palier (50, 200, 500, 1 250 puis 3 000 de réputation le point).
+## classe, `CLASS_POINTS_PER_TIER` par palier (33, 133, 266, 533 puis 1 066 de réputation le point), puis un par 800.
 @warning_ignore("integer_division")
 static func earned_points(reputation_value: int, job := false) -> int:
 	if job:
 		return reputation_value / REPUTATION_PER_MASTERY_POINT
 	var points := 0
-	var step := 1
 	for i in range(1, REPUTATION_TIERS.size()):
 		var low: int = REPUTATION_TIERS[i - 1][0]
-		step = (int(REPUTATION_TIERS[i][0]) - low) / CLASS_POINTS_PER_TIER
-		points += clampi(reputation_value - low, 0, step * CLASS_POINTS_PER_TIER) / step
-	return points + maxi(0, reputation_value - int(REPUTATION_TIERS[-1][0])) / step
+		var step: int = (int(REPUTATION_TIERS[i][0]) - low) / CLASS_POINTS_PER_TIER
+		points += mini(maxi(0, reputation_value - low) / step, CLASS_POINTS_PER_TIER)
+	return points + maxi(0, reputation_value - int(REPUTATION_TIERS[-1][0])) / CLASS_REPUTATION_PER_POINT_AFTER_LEGEND
 
 
 static func _add_reputation_to(entry: Dictionary, amount: int, job := false) -> Array[int]:

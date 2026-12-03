@@ -28,17 +28,17 @@ d'équipement de départ : une race donne un passif et un sort.
 ## Réputation et maîtrise
 
 Même modèle pour chaque classe (`core/character/character.gd`) : la réputation est un total cumulé
-qui débloque et donne des **points de maîtrise** à répartir : **20** par palier (`CLASS_POINTS_PER_TIER`), puis au rythme du dernier palier, sans plafond.
+qui débloque et donne des **points de maîtrise** à répartir : **30** par palier (`CLASS_POINTS_PER_TIER`), puis un par **800** après Légende, sans plafond.
 Monter au rang *n* coûte *n* points : rang 5 = **15 points** par sort ou compétence.
 
 | Palier | Réputation | Points de maîtrise gagnés | Niveau équivalent |
 |---|---|---|---|
 | Inconnu | 0 | 0 | 1 |
-| Apprenti | 1000 | 20 | 7 |
-| Compagnon | 5000 | 40 | 12 |
-| Vétéran | 13000 | 60 | 18 |
-| Maître | 29000 | 80 | 23 |
-| Légende | 61000 | 100 | 30 |
+| Apprenti | 1000 | 30 | 7 |
+| Compagnon | 5000 | 60 | 12 |
+| Vétéran | 13000 | 90 | 18 |
+| Maître | 29000 | 120 | 23 |
+| Légende | 61000 | 150 | 30 |
 
 **Niveau équivalent** (`Progression.equivalent_level`, jamais affiché) : la force tirée de la
 réputation, l'ancienne courbe d'XP divisée par 3,5 (passer de *n* à *n*+1 coûte (60·*n* + 20·*n*²) / 3,5).
