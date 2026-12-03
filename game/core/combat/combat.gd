@@ -309,14 +309,14 @@ func enemies_of(fighter: Fighter) -> Array[Fighter]:
 
 
 ## Où chercher les ennemis que `fighter` ne voit pas (IA) : leur dernière case vue (invisibles, ou dans l'autre
-## dimension), et, depuis les ombres, les lueurs de tous ceux qui sont dehors.
+## dimension), et, depuis les ombres, les lueurs de ceux qui sont dehors (sauf les invisibles).
 func hunt_cells(fighter: Fighter) -> Array[Vector2i]:
 	var cells: Array[Vector2i] = []
 	for other in fighters:
 		if other.is_alive() and other.team != fighter.team and other.last_seen != Fighter.NO_CELL \
 				and (other.shadow != fighter.shadow or other.is_invisible()):
 			cells.append(other.last_seen)
-		if other.is_alive() and fighter.shadow and not other.shadow:
+		if other.is_alive() and fighter.shadow and not other.shadow and not other.is_invisible():  # Un invisible n'a pas de lueur.
 			cells.append(other.cell)
 	return cells
 

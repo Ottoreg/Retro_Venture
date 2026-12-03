@@ -974,7 +974,8 @@ classe, filtre d'ambiance le 02/12/2026) :
   entité). S'il n'y a **aucune Ombre** dans la dimension, tous en sortent au bout d'**un seul tour**.
 - **Visibilité** (révisée le 17/11/2026) : depuis dehors, rien ne se voit en permanence ; quand une entité de la
   dimension **lance un sort**, son **ombre est projetée** dans le monde extérieur, sur sa case. Depuis dedans, des
-  **lueurs** marquent **en permanence** les cases occupées dehors, sans qu'on puisse savoir qui est qui.
+  **lueurs** marquent **en permanence** les cases occupées dehors, sans qu'on puisse savoir qui est qui ; un invisible
+  (de l'autre camp) n'a pas de lueur, comme un invisible qui lance un sort depuis les ombres ne projette pas d'ombre (03/12/2026).
 - Les **armes d'ombre à retardement** (accrochées aux entités) sont placées et **visibles dans le monde des
   ombres** : elles servent à « marquer » une cible pour la suivre.
 - **Sortie sur une case occupée** : la sortante **échange de place** avec l'entité de cette case hors de la

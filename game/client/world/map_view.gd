@@ -2238,8 +2238,12 @@ func viewer_in_shadow() -> bool:
 
 ## Un combattant se voit-il depuis la dimension du joueur ? Un invisible de l'autre camp ne se voit pas.
 func is_seen(actor: Dictionary) -> bool:
-	return actor.get("ombres", false) == viewer_in_shadow() and not (_has_named_state(actor, Spell.STATE_INVISIBLE)
-		and actor["team"] != _actors.get(world.player_id, {}).get("team", Fighter.TEAM_PLAYERS))
+	return actor.get("ombres", false) == viewer_in_shadow() and not _unseen_invisible(actor)
+
+
+## Invisible de l'autre camp que le joueur : ni vu, ni lueur dans les ombres.
+func _unseen_invisible(actor: Dictionary) -> bool:
+	return _has_named_state(actor, Spell.STATE_INVISIBLE) and actor["team"] != _actors.get(world.player_id, {}).get("team", Fighter.TEAM_PLAYERS)
 
 
 static func _has_named_state(actor: Dictionary, state_name: String) -> bool:
@@ -2423,7 +2427,7 @@ static func glyph_colors(glyph: Dictionary) -> Array[Color]:
 func _draw_ground_marks() -> void:
 	if viewer_in_shadow():  # Lueurs des cases occupées dehors, sans savoir qui est qui.
 		for actor: Dictionary in _actors.values():
-			if actor["alive"] and not actor.get("ombres", false):
+			if actor["alive"] and not actor.get("ombres", false) and not _unseen_invisible(actor):  # Un invisible adverse n'en a pas.
 				draw_colored_polygon(_ellipse(IsoGrid.grid_to_screen(actor["pos"]), 24, 12), Color(1.0, 1.0, 1.0, 0.55 + 0.15 * sin(_time * 2.0)))
 	var stacks := {}  # Images rémanentes : case électrique qui pulse, nombre d'images empilées.
 	for image: Dictionary in _images.values():
