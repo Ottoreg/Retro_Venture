@@ -604,6 +604,12 @@ func test_recolte_et_repousse() -> void:
 	assert_true(view.server.is_depleted(ash), "arbre coupé")
 	assert_true(view.server.character.job_reputation("bucheron") > 0, "réputation de bûcheron")
 
+	# Un arbre tout en haut de la carte : un clic sur son feuillage, au-dessus de la carte, le vise.
+	var top: Vector2i = map.cells().reduce(func(best: Vector2i, cell: Vector2i) -> Vector2i: return cell if IsoGrid.depth(cell) < IsoGrid.depth(best) else best)
+	map.resource_nodes[top] = map.resource_nodes[ash]
+	assert_eq(view._cell_at(IsoGrid.cell_to_screen(top) + Vector2(0, -40)), top, "feuillage au-dessus de la carte")
+	map.resource_nodes.erase(top)
+
 	# Déjà coupé : un message, pas de marche.
 	view._on_click(ash)
 	assert_false(view.is_busy(), "pas de marche vers un arbre coupé")

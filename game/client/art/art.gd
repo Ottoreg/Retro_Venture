@@ -163,3 +163,9 @@ static func draw(canvas: CanvasItem, image_name: String, position: Vector2, colo
 	# Retournée : taille négative, en partant du bord gauche de l'image retournée (miroir autour de l'ancre).
 	var rect := Rect2(position + Vector2(origin.x - size.x, -origin.y), Vector2(-size.x, size.y)) if flip else Rect2(position - origin, size)
 	canvas.draw_texture_rect_region(tex, rect, source, modulate)
+
+
+## Rectangle occupé par l'image posée en `position` (sans retournement), vide si elle n'existe pas.
+static func image_rect(image_name: String, position: Vector2) -> Rect2:
+	var tex := texture(image_name)
+	return Rect2() if tex == null else Rect2(position - anchor(image_name), tex.get_size() / Vector2(manifest()["images"][image_name].get("images", 1), 1) / SCALE)

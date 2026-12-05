@@ -577,12 +577,12 @@ func _unhandled_input(event: InputEvent) -> void:
 	if world == null:
 		return
 	if event is InputEventMouseMotion:
-		_set_hovered(IsoGrid.screen_to_cell(get_local_mouse_position()))
+		_set_hovered(_cell_at(get_local_mouse_position()))
 	elif event is InputEventMouseButton:
 		var button := event as InputEventMouseButton
 		if not button.pressed:
 			return
-		var cell := IsoGrid.screen_to_cell(get_local_mouse_position())
+		var cell := _cell_at(get_local_mouse_position())
 		if button.button_index == MOUSE_BUTTON_LEFT:
 			if not _dialogue.is_empty():
 				_next_dialogue_line()
@@ -595,6 +595,19 @@ func _unhandled_input(event: InputEvent) -> void:
 			_planned.clear()
 			combat_message.emit("Actions prévues annulées")
 			queue_redraw()
+
+
+## Case sous le point ; au-dessus de la carte, celle de la ressource (arbre…) qui y dépasse, la plus
+## en avant, pour pouvoir la récolter en cliquant sur son dessin.
+func _cell_at(point: Vector2) -> Vector2i:
+	var cell := IsoGrid.screen_to_cell(point)
+	if _map.is_inside(cell) or mode != Mode.EXPLORATION:
+		return cell
+	var found := cell
+	for node: Vector2i in _map.resource_nodes:
+		if Art.image_rect(_resource_image(node), IsoGrid.cell_to_screen(node)).has_point(point) and (found == cell or IsoGrid.depth(node) > IsoGrid.depth(found)):
+			found = node
+	return found
 
 
 func _on_click(cell: Vector2i) -> void:
@@ -2650,13 +2663,16 @@ func _draw_obstacle(cell: Vector2i, kind: String) -> void:
 ## Ressource récoltable (arbre, rocher à minerai, champ, plante, coin de pêche), ou ce qu'il en reste en
 ## attendant la repousse.
 func _draw_resource(cell: Vector2i, base: Vector2) -> void:
-	var node: Dictionary = world.resource_node(cell) if world.map == _map else {}
+	Art.draw(self, _resource_image(cell), base, {}, false, _fade_if_hiding(cell))
+
+
+func _resource_image(cell: Vector2i) -> String:
 	var manifest := Art.manifest()
 	var image: String = manifest.get("ressources", {}).get(_map.resource_nodes.get(cell, ""), "rocher")
 	if world.map == _map and world.is_depleted(cell):
 		var depleted: Dictionary = manifest.get("epuisees", {})  # d'abord propre à l'image (souche de chaque arbre), sinon à l'apparence
-		image = depleted.get(image, depleted.get(node.get("apparence", "rocher"), "minerai_vide"))
-	Art.draw(self, image, base, {}, false, _fade_if_hiding(cell))
+		image = depleted.get(image, depleted.get(world.resource_node(cell).get("apparence", "rocher"), "minerai_vide"))
+	return image
 
 
 ## Un arbre (ou une ressource) devient transparent quand un personnage se tient juste derrière.
