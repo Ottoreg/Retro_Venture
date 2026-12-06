@@ -302,6 +302,7 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
 - [ ] Combats d'essai façon Kanojedo de Dofus (GDD § 7.5) : niveau, caractéristiques, sorts et
   équipement au choix, mannequins et monstres déjà rencontrés, aucune récompense, tableau des dégâts
   par sort ; après l'alpha test 1, utile pour l'alpha test 2
+- [ ] Réfléchir au mana à la place des PA (GDD § 7.7, 1 PA = 20 mana, 120 au départ) : **non validé**, après les retours de l'alpha test 1.
 - [ ] Défis façon idoles de Dofus (GDD § 7.6) : Fétiches qui renforcent les monstres (jamais de
   malus ni de contrainte sur le joueur), score de difficulté → bonus d'XP et de prospection
   plafonné ; après l'alpha test 1

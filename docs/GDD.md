@@ -2057,6 +2057,71 @@ tour ») : la difficulté vient uniquement des **monstres renforcés**.
 - **Quand** : après l'alpha test 1 (l'équilibrage de base d'abord) ; peut servir à l'alpha test 2
   pour les joueurs qui trouvent le jeu trop facile.
 
+### 7.7 Piste : le mana à la place des PA (réflexion de l'auteur du 06/12/2026, **non validée, rien de codé**)
+
+**Idée** : remplacer les points d'action par une énergie plus fine, le **mana** (nom provisoire, « autre type
+d'énergie » possible). Conversion de base : **1 PA = 20 mana**, un personnage commence à **120 mana** (6 PA),
+les coûts actuels sont multipliés par 20 (2 PA → 40, 3 PA → 60…). On gagne des coûts intermédiaires
+(30 mana ≈ 1,5 PA, 56 mana pour un réglage très fin). Par défaut le mana revient **en entier à chaque tour**,
+comme les PA aujourd'hui ; d'autres règles de régénération restent à imaginer.
+
+**État des lieux** (06/12/2026) : 373 sorts, coûts de 1 à 5 PA (1 : 8, 2 : 96, 3 : 144, 4 : 100, 5 : 25) ; les 180
+sorts des 9 classes : 1 PA : 6, 2 : 66, 3 : 61, 4 : 33, 5 : 14. Champ `cout_pa`, `Fighter.max_pa` / `pa` / `pa_next`,
+modificateur `pa` des bonus, malus et retraits, ligne PA de la forge (`Forge.FIXED_STATS`, 100 points), Cristal
+(+PA), *Temps volé* (+1 PA), rangs de maîtrise « −1 PA ».
+
+**Régénérations possibles** (au choix, ou par classe) :
+
+- *Plein à chaque tour* (défaut) : identique aux PA, seul le grain change.
+- *Report partiel* : le mana non dépensé est gardé en partie (ex. 50 %, plafond 150 %) : récompense
+  l'économie, permet des tours « chargés ». Risque : tours d'attente puis rafale (burst).
+- *Régénération fixe sans remise à plein* : +X par tour, réserve qui se vide sur un long combat : gestion
+  d'endurance, mais combats longs punitifs et lisibilité moindre.
+- *Mécaniques de classe* : une ressource propre par classe (Rancune, Foi, Secondes existent déjà en crans)
+  pourrait convertir du mana, ou une classe régénérer différemment (le Démoniste paie en PV, le
+  Chronomancien vole du mana…).
+
+**Les plus**
+
+- **Réglage fin de l'équilibrage** : aujourd'hui un sort trop fort à 3 PA et trop faible à 4 n'a pas de juste
+  milieu ; avec 70 mana, si. Utile pour 180 sorts de classe dont beaucoup ont des valeurs provisoires.
+- **Rangs de maîtrise plus doux** : « −10 mana » au lieu de « −1 PA » (−1 PA = −17 % du budget du tour, très fort).
+- **Combinaisons de tour plus variées** : avec 120 mana, 40 + 50 + 30 tient, aujourd'hui 2 + 3 + 1 PA force
+  souvent les mêmes tours. Moins de « PA perdu » en fin de tour.
+- **Retraits et vols plus nuancés** : retirer 10 mana au lieu d'1 PA ; l'esquive des retraits pourrait passer par
+  points de 5 ou 10 mana.
+- **Équipement et forge** : la ligne PA (rare, 100 points, binaire) pourrait devenir +10 / +20 mana, plus facile à
+  doser, et la monture Cristal donnerait un bonus partiel par palier (aujourd'hui « 1 PA » ne se divise pas en
+  20/40/60/80/100 %).
+- **Thème** : le mana colle mieux à un jeu de sorts (et se parodie : « mana syndiqué » des gobelins…), et ouvre
+  des régénérations propres à chaque classe.
+
+**Les moins**
+
+- **Lisibilité** : « 3 PA » se compte d'un coup d'œil, « 60 / 120 » demande un calcul ; l'identité Dofus Rétro
+  (PA/PM) s'éloigne. Si presque tous les coûts restent des multiples de 20, on paie la complexité sans le gain.
+- **Coût de la refonte** : 373 sorts, rangs de maîtrise (`-1 PA`), effets `retrait_pa` / malus `pa`, passifs de race
+  (*Têtu comme une mule*), *Temps volé*, Cristal, forge, infusion (miroir Retrait PA ↔ PM), objets et panoplies
+  existants, IA des monstres (choix des sorts selon les PA restants), tous les tests de combat, documents générés
+  (`CATALOGUE.md`, `CLASSES.md`), guide des testeurs.
+- **Asymétrie PA / PM** : le mana devient fin, les PM restent entiers ; il faut décider si les PM suivent (endurance ?)
+  ou non. Garder les PM entiers est plus simple.
+- **Retraits** : un retrait de 10 mana est faible, un retrait de 20 vaut l'ancien 1 PA ; il faut refaire la règle
+  d'esquive (par point de 20 ? par tranche ?) sans la rendre opaque.
+- **Équilibrage à refaire** : une conversion ×20 exacte ne change rien ; dès qu'on profite du grain, chaque sort
+  doit être revu, alors que l'équilibrage de l'alpha 1 attend les retours des testeurs.
+- **Protocole et sauvegardes** : nouvelle version du protocole (champ `pa` → `mana` dans les instantanés, les
+  événements et les commandes), conversion des sauvegardes et des objets forgés existants (lignes PA).
+- **Interface** : barre de mana à la place des pastilles de PA, coûts affichés en nombres, sorts grisés quand le
+  mana manque, chronologie et fiche de personnage à refaire.
+
+**Avis** : intéressant pour l'équilibrage fin et les rangs de maîtrise, mais pas avant les retours de l'alpha
+test 1 (il bouleverse tous les coûts). Démarche proposée si l'auteur la retient : (1) conversion ×20 pure, sans
+autre changement, pour vérifier que rien ne casse (tests verts, protocole + 1) ; (2) affichage en mana dans
+l'interface ; (3) seulement ensuite, ajustement fin des coûts classe par classe, et décision sur les
+régénérations alternatives, les retraits et la ligne de forge. Variante plus légère : garder les PA et autoriser
+des **demi-PA** (×2 au lieu de ×20), qui donne l'essentiel du grain sans changer de nom.
+
 ---
 
 ## 8. Monstres, butin et raretés
