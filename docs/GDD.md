@@ -3170,6 +3170,51 @@ moment** ; elle remplace la destruction d'objets et les cicatrices du § 9.2.
   la quintessence d'une ressource), **Distillation** (l'alambic de l'artisan ; parodie possible :
   distillerie gobeline syndiquée).
 
+**Objets à effets** (idée de l'auteur du 06/12/2026, **non validée, rien n'est codé** ; nom à choisir, plus bas) :
+puisque l'équipement n'est pas conçu par le design mais forgé par les joueurs (forge personnalisée), les **effets
+particuliers** qu'aurait portés un objet prédéfini viennent d'**objets lâchés par les monstres**, aux effets choisis
+d'avance par le design, que l'artisan **intègre** à un objet.
+
+- **Effets** : ce que les lignes de statistiques ne savent pas faire, par exemple « Charge coûte 1 PA de moins »,
+  « +1 Portée à Flèche », « soigne 3 % des PV au début du tour », « le premier coup reçu du combat est réduit de
+  moitié », « pose un Collet à sa mort ». Chaque effet a un **thème** (famille, zone, boss, Voie) qui dit qui le lâche.
+- **Paliers 1 à 5** : chaque objet à effet a un **palier** (sa puissance), celui des monstres qui le lâchent ; un même
+  effet peut exister à plusieurs paliers (« Charge coûte 1 PA de moins » au palier 4, « +1 case à Charge » au palier 2).
+  Proposition : l'artisan n'intègre que des effets de palier au plus égal à son **palier de forge**.
+- **Poids** (demande de l'auteur : cumuler 2 ou 3 petits effets, mais un seul gros par objet) : chaque effet a un
+  poids, chaque objet une **capacité**. Proposition : capacité **3** ; petit effet **1**, moyen **2**, gros **3**
+  (donc 3 petits, 1 moyen + 1 petit, ou 1 gros seul). Le même effet ne se pose **qu'une fois par objet** ; un gros
+  effet est **unique** (proposition : un seul exemplaire porté par personnage, comme un anneau unique).
+- **Budget à part** : les effets ne prennent rien sur les **100 points de score par ligne**, les plafonds de forge par
+  palier ni les **200 points de score d'exo** de l'infusion ; ils ne comptent pas dans les panoplies d'objets forgés.
+- **Intégration** (à trancher) : soit à l'**enclume**, dans une case dédiée au moment de forger (l'effet fait partie du
+  « plan » de l'objet, l'objet à effet est consommé), soit **après**, comme une infusion (ajout sur un objet déjà
+  forgé, avec une chance de réussite selon le poids ; échec : l'objet à effet est perdu, jamais l'objet).
+- **Chefs-d'œuvre** : piste, un chef-d'œuvre gagne **+1 de capacité** (2 gros effets impossibles, mais gros + petit oui).
+- **Rareté** : petits effets communs à rares, gros effets légendaires (≤ 1 % de butin, sur élites et boss), dans la
+  même harmonisation que les ressources (infusion d'essences).
+
+*Pour* : rend du **sens au butin** et aux boss (on chasse un effet précis) sans réintroduire d'équipement conçu ;
+garde la main du design sur les effets puissants (liste fermée, chiffrée) ; le poids empêche l'objet « tout-en-un » et
+crée des choix (un gros effet ou trois petits) ; marché multijoueur naturel (objets à effets échangeables) ; s'appuie
+sur l'existant (paliers, palier de forge, raretés, enclume ou onglet d'infusion) ; les effets liés aux sorts donnent
+de l'identité aux kits des classes.
+
+*Contre* : beaucoup de **contenu à concevoir et équilibrer** (chaque effet est une règle de combat, souvent à coder à
+part, comme les passifs) ; risque de **méta figée** (un gros effet obligatoire par classe) ; effets liés à un sort
+inutiles aux autres classes (marché étroit, butin « mort ») ; encore une couche de plus sur forge + infusion + panoplies
+(lisibilité pour un débutant, infobulles chargées) ; les effets uniques compliquent les combinaisons avec les
+panoplies et le mode héros ; en multijoueur, un gros effet trop rare pousse au farm et aux écarts de puissance.
+
+*Noms proposés* : **Grigris** (parodique, « un grigri d'orc graisseux »), **Sceaux** (« Sceau de la Charge »), **Reliques**
+(déjà employé par les donjons de l'Aube, § 12.7 : à éviter ou à fusionner), **Fétiches**, **Talismans** (risque de
+confusion avec un type d'objet), **Breloques** (ton léger, petits effets), **Âmes** (« Âme de loup cendreux », tirée du
+monstre), **Éclats de brume** (lien avec la monnaie et Brumagie). À éviter : *runes* (trop proche de la forgemagie de
+Dofus) et *glyphes* (déjà pris en combat).
+
+*Questions ouvertes* : intégration à l'enclume ou après ; effet retirable ou détruit au remplacement ; objets à effets
+liés ou échangeables ; effets uniques par objet ou par personnage ; capacité fixe ou selon le type d'objet (arme plus
+grande ?) ; place dans les outils de métier (effets de récolte ?).
 **Refonte du 29/10/2026 (alpha 2, § 4.5 et § 10.2) : à redéfinir avec la maîtrise** (demande de
 l'auteur ; proposition, non validée) :
 

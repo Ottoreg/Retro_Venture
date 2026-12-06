@@ -423,6 +423,8 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
   quand ils existeront
 - [ ] Équilibrer la forge après les retours de test (valeurs par palier, 8 ressources différentes, part du jet,
   dégâts des armes) ; dessins des objets forgés par type et par matière
+- [ ] **Objets à effets** (idée de l'auteur du 06/12/2026, GDD § 10.4, non validée) : objets lâchés aux effets choisis par
+  le design, intégrés aux objets forgés, par palier, avec un poids (2 ou 3 petits effets, un seul gros) ; nom à choisir
 - [x] Passif humain : +10 % d'XP de métier
 - [x] Ressources rares de récolte : 1 % par récolte, un exemplaire à la place de la récolte normale
   (`rare` dans les données, `Profession.RARE_CHANCE`) ; 10 ressources rares et 6 recettes améliorées
