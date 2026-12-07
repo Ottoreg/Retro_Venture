@@ -138,8 +138,8 @@ Phase 2 (alpha solo), en deux tests :
 jour, questionnaire Google Forms créé par `docs/creer_formulaire.gs` (référence
 `docs/FORMULAIRE_ALPHA1.md` ; le connecteur Drive ne lit pas les formulaires), lien vérifié dans le
 bouton « Donner son avis » (`Session.FEEDBACK_URL`). Checklist : TODO, Phase 2, « Lancement de
-l'alpha test 1 » : restent la passe de l'auteur dans chaque camp, le gel vu une fois contre Grondin
-(attendre la console du navigateur) et l'invitation des testeurs.
+l'alpha test 1 » : restent la passe de l'auteur dans chaque camp et l'invitation des testeurs
+(gel du jeu web corrigé le 07/12/2026 : tampons WebGL épuisés par un tracé par case, `MapView._draw_polygons`).
 
 **Multijoueur** : plan d'architecture dans le GDD § 16.5 (serveur Godot sans affichage qui
 fait autorité, WebSocket, comptes et PostgreSQL via Supabase, client web + natif, jalons M0 à M6).

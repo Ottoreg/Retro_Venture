@@ -2165,10 +2165,8 @@ func _draw() -> void:
 		_draw_cells(_range_hidden, COLOR_RANGE_HIDDEN)
 		_draw_cells(_range_visible, COLOR_RANGE)
 		_draw_cells(_enemy_reach, COLOR_ENEMY_REACH)
-		for cell in _enemy_reach:
-			var edge := _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.86)
-			edge.append(edge[0])
-			draw_polyline(edge, COLOR_ENEMY_REACH_EDGE, 1.5, true)
+		_draw_polygons(_enemy_reach.map(func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.86)), [],
+			[COLOR_ENEMY_REACH_EDGE], 1.5, true)
 		var fighter := player_fighter()
 		if selected_spell != "" and _hovered in _range_visible and fighter != null:
 			var spell: Spell = fighter.get_spell(selected_spell)
@@ -2185,8 +2183,7 @@ func _draw() -> void:
 	else:
 		_draw_exit_halos()
 		_draw_passage_halos(map)
-	for cell in _preview:
-		draw_colored_polygon(_scaled_diamond(IsoGrid.cell_to_screen(cell), 0.35), COLOR_PATH)
+	_draw_polygons(_preview.map(func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.35)), [COLOR_PATH])
 	if map.is_inside(_hovered):
 		var walkable: bool = (map.is_walkable_in_combat(_hovered) or _terrain.has(_hovered)) and _terrain.get(_hovered) != Combat.ICE_WALL if mode == Mode.COMBAT else map.is_walkable(_hovered)
 		var color := COLOR_HOVER_OK if walkable else COLOR_HOVER_KO
@@ -2348,24 +2345,25 @@ static func _range_text(sign_text: String, values: Array) -> String:
 ## Mode tactique : fond uni, cases à plat en damier, eau en trous, sans décor ni touffes.
 func _draw_tactical_ground(map: GameMap) -> void:
 	draw_rect(map.screen_rect(), TACTICAL_BACKGROUND)
+	var cells: Array = []
+	var colors: Array = []
+	var holes: Array = [[], []]  # Trous (sans liseré : une rivière fait une seule tranchée) : polygones, couleurs.
 	for cell: Vector2i in map.cells():
-		var center := IsoGrid.cell_to_screen(cell)
-		var diamond := IsoGrid.diamond(center)
+		var diamond := IsoGrid.diamond(IsoGrid.cell_to_screen(cell))
 		if not map.obstacles.has(cell) or _terrain.has(cell):
-			draw_colored_polygon(diamond, TACTICAL_ICE if _terrain.get(cell) in ["gel", Combat.ICE_WALL] else TACTICAL_CELLS[posmod(cell.x + cell.y, 2)])
+			cells.append(diamond)
+			colors.append(TACTICAL_ICE if _terrain.get(cell) in ["gel", Combat.ICE_WALL] else TACTICAL_CELLS[posmod(cell.x + cell.y, 2)])
 		elif map.obstacles[cell] in Combat.SEE_THROUGH_OBSTACLES:
-			_draw_hole(map, cell, diamond)
-			continue  # Sans liseré : une rivière fait une seule tranchée.
-		else:
-			continue
-		diamond.append(diamond[0])
-		draw_polyline(diamond, TACTICAL_EDGE)
+			_add_hole(map, cell, diamond, holes)
+	_draw_polygons(cells, colors, [TACTICAL_EDGE])
+	_draw_polygons(holes[0], holes[1])
 
 
-## Trou du mode tactique (à la place de l'eau) : un fond noir, et la paroi du fond (bords haut-gauche
-## et haut-droite) éclairée là où la case voisine n'est pas un trou, comme une tranchée vue d'au-dessus.
-func _draw_hole(map: GameMap, cell: Vector2i, diamond: PackedVector2Array) -> void:
-	draw_colored_polygon(diamond, TACTICAL_HOLE)
+## Trou du mode tactique (à la place de l'eau), ajouté à `holes` (polygones, couleurs) : un fond noir, et la paroi du fond
+## (bords haut-gauche et haut-droite) éclairée là où la case voisine n'est pas un trou, comme une tranchée vue d'au-dessus.
+func _add_hole(map: GameMap, cell: Vector2i, diamond: PackedVector2Array, holes: Array) -> void:
+	holes[0].append(diamond)
+	holes[1].append(TACTICAL_HOLE)
 	# Haut, droite, bas, gauche ; le fond est un losange plus petit, un peu plus bas.
 	var center := (diamond[0] + diamond[2]) / 2.0
 	var bottom: Array[Vector2] = []
@@ -2373,9 +2371,11 @@ func _draw_hole(map: GameMap, cell: Vector2i, diamond: PackedVector2Array) -> vo
 		bottom.append(center + (corner - center) * 0.72 + Vector2(0, 3))
 	# Voisine du bord haut-gauche : (x − 1, y) ; du bord haut-droite : (x, y − 1).
 	if not _is_hole(map, cell + Vector2i(-1, 0)):
-		draw_colored_polygon(PackedVector2Array([diamond[3], diamond[0], bottom[0], bottom[3]]), TACTICAL_HOLE_WALLS[0])
+		holes[0].append(PackedVector2Array([diamond[3], diamond[0], bottom[0], bottom[3]]))
+		holes[1].append(TACTICAL_HOLE_WALLS[0])
 	if not _is_hole(map, cell + Vector2i(0, -1)):
-		draw_colored_polygon(PackedVector2Array([diamond[0], diamond[1], bottom[1], bottom[0]]), TACTICAL_HOLE_WALLS[1])
+		holes[0].append(PackedVector2Array([diamond[0], diamond[1], bottom[1], bottom[0]]))
+		holes[1].append(TACTICAL_HOLE_WALLS[1])
 
 
 func _is_hole(map: GameMap, cell: Vector2i) -> bool:
@@ -2446,11 +2446,9 @@ func _draw_ground_marks() -> void:
 	for image: Dictionary in _images.values():
 		if image["ombres"] == viewer_in_shadow():
 			stacks[image["case"]] = stacks.get(image["case"], 0) + 1
+	_draw_polygons(stacks.keys().map(func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.85)),
+		[Color(IMAGE_GLOW, 0.3 + 0.12 * sin(_time * 5.0))], [IMAGE_GLOW], 2.0, true)
 	for cell: Vector2i in stacks:
-		var diamond := _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.85)
-		draw_colored_polygon(diamond, Color(IMAGE_GLOW, 0.3 + 0.12 * sin(_time * 5.0)))
-		diamond.append(diamond[0])
-		draw_polyline(diamond, IMAGE_GLOW, 2.0, true)
 		if stacks[cell] > 1:
 			var spot := IsoGrid.cell_to_screen(cell) + Vector2(14, 12)
 			draw_string_outline(ThemeDB.fallback_font, spot, "×%d" % stacks[cell], HORIZONTAL_ALIGNMENT_LEFT, -1, 14, 4, Color.BLACK)
@@ -2467,13 +2465,11 @@ func _draw_ground_marks() -> void:
 		else:
 			draw_colored_polygon(_ellipse(center, 14, 7), Color("5a3e26") if _map.obstacles.get(cell) == "arbre" else Color("7a7068"))
 			draw_colored_polygon(_ellipse(center + Vector2(0, -3), 10, 5), Color("8a6a44") if _map.obstacles.get(cell) == "arbre" else Color("9a928a"))
-	for cell: Vector2i in _embers[int(viewer_in_shadow())]:  # Embrasement : orange de plus en plus vif, puis gris fumant.
-		var level: int = _embers[int(viewer_in_shadow())][cell]
-		var diamond := _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.9)
-		draw_colored_polygon(diamond, Color(0.1, 0.08, 0.08, 0.95) if level == Combat.CALCINED
-			else Color(1.0, 0.5 - 0.12 * level, 0.0, 0.5 + 0.15 * level + 0.05 * sin(_time * 4.0 + cell.x)))
-		diamond.append(diamond[0])
-		draw_polyline(diamond, Color(0.5, 0.45, 0.42) if level == Combat.CALCINED else Color(1.0, 0.85, 0.3, 0.8), 2.0)
+	var embers: Dictionary = _embers[int(viewer_in_shadow())]  # Embrasement : orange de plus en plus vif, puis gris fumant.
+	_draw_polygons(embers.keys().map(func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.9)),
+		embers.keys().map(func(cell: Vector2i) -> Color: return Color(0.1, 0.08, 0.08, 0.95) if embers[cell] == Combat.CALCINED \
+			else Color(1.0, 0.5 - 0.12 * embers[cell], 0.0, 0.5 + 0.15 * embers[cell] + 0.05 * sin(_time * 4.0 + cell.x))),
+		embers.values().map(func(level: int) -> Color: return Color(0.5, 0.45, 0.42) if level == Combat.CALCINED else Color(1.0, 0.85, 0.3, 0.8)), 2.0)
 	_draw_paladin_marks()
 	for projection in _projections:
 		draw_colored_polygon(_ellipse(IsoGrid.grid_to_screen(projection["pos"]), 16, 8), Color(0, 0, 0, 0.6 * (1.0 - projection["age"] / 1.5)))
@@ -2481,11 +2477,8 @@ func _draw_ground_marks() -> void:
 		if glyph.get("ombres", false) != viewer_in_shadow():
 			continue
 		var colors := glyph_colors(glyph)
-		for cell: Vector2i in glyph["cases"]:
-			var diamond := _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.92)
-			draw_colored_polygon(diamond, colors[0])
-			diamond.append(diamond[0])
-			draw_polyline(diamond, colors[1], 2.0)
+		_draw_polygons(glyph["cases"].map(func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.92)),
+			[colors[0]], [colors[1]], 2.0)
 		if glyph.has("centre"):
 			_draw_clock_hours(glyph["centre"], glyph["midi"], glyph["cases"])
 	for trap: Dictionary in _traps.values():
@@ -2510,11 +2503,9 @@ func _draw_paladin_marks() -> void:
 		var owner: Dictionary = _actors.get(aura["lanceur"], {})
 		if owner.is_empty() or not owner["alive"] or owner.get("ombres", false) != viewer_in_shadow():
 			continue
-		for cell in Spell.circle_cells(Vector2i(owner["pos"].round()), int(aura["taille"])):
-			var diamond := _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.9)
-			draw_colored_polygon(diamond, Color(AURA_COLOR, 0.3 + 0.06 * sin(_time * 2.0)))
-			diamond.append(diamond[0])
-			draw_polyline(diamond, Color(AURA_COLOR, 0.9), 2.0)
+		_draw_polygons(Spell.circle_cells(Vector2i(owner["pos"].round()), int(aura["taille"])).map(
+			func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.9)),
+			[Color(AURA_COLOR, 0.3 + 0.06 * sin(_time * 2.0))], [Color(AURA_COLOR, 0.9)], 2.0)
 	var points: Array = []
 	for beacon_id: int in _beacons:
 		var beacon: Dictionary = _beacons[beacon_id]
@@ -2568,8 +2559,34 @@ func _draw_placement_markers() -> void:
 
 
 func _draw_cells(cells: Array, color: Color) -> void:
-	for cell: Vector2i in cells:
-		draw_colored_polygon(IsoGrid.diamond(IsoGrid.cell_to_screen(cell)), color)
+	_draw_polygons(cells.map(func(cell: Vector2i) -> PackedVector2Array: return IsoGrid.diamond(IsoGrid.cell_to_screen(cell))), [color])
+
+
+## Polygones convexes en un seul tracé, de couleur `colors` (une par polygone, ou une pour tous ; aucune : sans fond), et leurs
+## contours de couleur `edge_colors` (de même ; aucune : sans contour). Godot web ne réutilise jamais les numéros des tampons
+## WebGL, et chaque polygone ou contour tracé en prend à chaque image : un tracé par case les épuisait au bout d'une heure de
+## jeu environ (« Invalid array length » dans _glGenBuffers, jeu gelé).
+func _draw_polygons(polygons: Array, colors: Array, edge_colors: Array = [], width := -1.0, antialiased := false) -> void:
+	var points := PackedVector2Array()
+	var indices := PackedInt32Array()
+	var fill := PackedColorArray()
+	var edges := PackedVector2Array()
+	var edge_fill := PackedColorArray()
+	for p in polygons.size():
+		var polygon: PackedVector2Array = polygons[p]
+		for i in range(2, polygon.size()):
+			indices.append_array([points.size(), points.size() + i - 1, points.size() + i])
+		for i in polygon.size():
+			edges.append_array([polygon[i], polygon[(i + 1) % polygon.size()]])
+			if not colors.is_empty():
+				fill.append(colors[p % colors.size()])
+			if not edge_colors.is_empty():
+				edge_fill.append(edge_colors[p % edge_colors.size()])
+		points.append_array(polygon)
+	if not indices.is_empty() and not fill.is_empty():
+		RenderingServer.canvas_item_add_triangle_array(get_canvas_item(), indices, points, fill)
+	if not edges.is_empty() and not edge_fill.is_empty():
+		draw_multiline_colors(edges, edge_fill, width, antialiased)
 
 
 func _draw_ground(map: GameMap) -> void:
@@ -2587,8 +2604,7 @@ func _draw_ground(map: GameMap) -> void:
 		var tile := Vector2(64, grass.get_height())
 		for cell: Vector2i in map.cells():
 			draw_texture_rect_region(grass, Rect2(IsoGrid.cell_to_screen(cell) - tile / 2, tile), Rect2(Vector2(posmod((cell.x * 73856093) ^ (cell.y * 19349663), grass.get_width() / 64) * 64, 0), tile))
-	for polygon in _border_polygons:
-		draw_colored_polygon(polygon, Color("2b2118") if indoor else Color(0, 0, 0, 0.12))
+	_draw_polygons(_border_polygons, [Color("2b2118") if indoor else Color(0, 0, 0, 0.12)])
 	var water: Array[Vector2i] = []
 	for cell: Vector2i in map.cells():
 		var center := IsoGrid.cell_to_screen(cell)
@@ -2627,10 +2643,7 @@ func _draw_ground(map: GameMap) -> void:
 		Art.draw(self, "eau", IsoGrid.cell_to_screen(cell))
 	# La grille n'apparaît qu'en combat, comme dans Dofus.
 	if mode == Mode.COMBAT or indoor:
-		for cell: Vector2i in map.cells():
-			var outline := IsoGrid.diamond(IsoGrid.cell_to_screen(cell))
-			outline.append(outline[0])
-			draw_polyline(outline, COLOR_GRID)
+		_draw_polygons(map.cells().map(func(cell: Vector2i) -> PackedVector2Array: return IsoGrid.diamond(IsoGrid.cell_to_screen(cell))), [], [COLOR_GRID])
 
 
 func _draw_obstacle(cell: Vector2i, kind: String) -> void:
@@ -2923,11 +2936,8 @@ func _draw_passage_halos(map: GameMap) -> void:
 func _draw_exit_halos() -> void:
 	var pulse := 0.5 + 0.5 * sin(_time * 2.0)
 	for direction: String in _exit_cells:
-		for cell: Vector2i in _exit_cells[direction]:
-			var diamond := _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.86)
-			draw_colored_polygon(diamond, Color(1, 1, 1, 0.1 + 0.06 * pulse))
-			diamond.append(diamond[0])
-			draw_polyline(diamond, Color(1, 1, 1, 0.35 + 0.15 * pulse), 1.5)
+		_draw_polygons(_exit_cells[direction].map(func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.86)),
+			[Color(1, 1, 1, 0.1 + 0.06 * pulse)], [Color(1, 1, 1, 0.35 + 0.15 * pulse)], 1.5)
 
 
 ## Flèche au bord de l'écran pour chaque sortie, en face de la case de sortie praticable la plus
