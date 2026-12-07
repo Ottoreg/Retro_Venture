@@ -2176,10 +2176,10 @@ func _draw() -> void:
 					if entry.has("arrivee"):
 						var arrival := _scaled_diamond(IsoGrid.cell_to_screen(entry["arrivee"]), 0.8)
 						arrival.append(arrival[0])
-						draw_polyline(arrival, element_color("impie"), 3.0)
+						_lines(arrival, element_color("impie"), 3.0)
 		for command in _planned:
 			if command.has("cible"):
-				draw_colored_polygon(_scaled_diamond(IsoGrid.cell_to_screen(command["cible"]), 0.6), COLOR_PLANNED)
+				_fill(_scaled_diamond(IsoGrid.cell_to_screen(command["cible"]), 0.6), COLOR_PLANNED)
 	else:
 		_draw_exit_halos()
 		_draw_passage_halos(map)
@@ -2187,7 +2187,7 @@ func _draw() -> void:
 	if map.is_inside(_hovered):
 		var walkable: bool = (map.is_walkable_in_combat(_hovered) or _terrain.has(_hovered)) and _terrain.get(_hovered) != Combat.ICE_WALL if mode == Mode.COMBAT else map.is_walkable(_hovered)
 		var color := COLOR_HOVER_OK if walkable else COLOR_HOVER_KO
-		draw_colored_polygon(IsoGrid.diamond(IsoGrid.cell_to_screen(_hovered)), color)
+		_fill(IsoGrid.diamond(IsoGrid.cell_to_screen(_hovered)), color)
 
 	# Objets en relief et personnages, du fond vers l'avant.
 	var drawables: Array = []
@@ -2410,11 +2410,11 @@ func _draw_tactical_pieces(map: GameMap) -> void:
 		var color: Color = COLOR_TEAM[clampi(data["team"], 0, 1)]
 		color.a = 1.0
 		if drawable[1] == current_turn:
-			draw_colored_polygon(_ellipse(base, 22, 11), Color(1, 1, 1, 0.35))
-		draw_colored_polygon(_ellipse(base, 15, 7.5), color.darkened(0.45))
+			_fill(_ellipse(base, 22, 11), Color(1, 1, 1, 0.35))
+		_fill(_ellipse(base, 15, 7.5), color.darkened(0.45))
 		var head := base + Vector2(0, -16)
-		draw_circle(head, 12, color)
-		draw_arc(head, 12, 0, TAU, 24, Color(0, 0, 0, 0.7), 2.0)
+		_fill(_ellipse(head, 12, 12), color)
+		_ring(head, 12, 12, Color(0, 0, 0, 0.7), 2.0)
 		var initial := str(data.get("name", "?")).left(1).to_upper()
 		draw_string(font, head + Vector2(-12, 6), initial, HORIZONTAL_ALIGNMENT_CENTER, 24, 16, Color.WHITE)
 		var ratio := clampf(float(data["hp"]) / maxf(1.0, data["max_hp"]), 0.0, 1.0)
@@ -2441,7 +2441,7 @@ func _draw_ground_marks() -> void:
 	if viewer_in_shadow():  # Lueurs des cases occupées dehors, sans savoir qui est qui.
 		for actor: Dictionary in _actors.values():
 			if actor["alive"] and not actor.get("ombres", false) and not _unseen_invisible(actor):  # Un invisible adverse n'en a pas.
-				draw_colored_polygon(_ellipse(IsoGrid.grid_to_screen(actor["pos"]), 24, 12), Color(1.0, 1.0, 1.0, 0.55 + 0.15 * sin(_time * 2.0)))
+				_fill(_ellipse(IsoGrid.grid_to_screen(actor["pos"]), 24, 12), Color(1.0, 1.0, 1.0, 0.55 + 0.15 * sin(_time * 2.0)))
 	var stacks := {}  # Images rémanentes : case électrique qui pulse, nombre d'images empilées.
 	for image: Dictionary in _images.values():
 		if image["ombres"] == viewer_in_shadow():
@@ -2459,12 +2459,12 @@ func _draw_ground_marks() -> void:
 			_draw_block(center, 26, Color(0.7, 0.88, 1.0, 0.85))
 		elif _terrain[cell] == "gel":
 			var ice := _scaled_diamond(center, 0.96)
-			draw_colored_polygon(ice, TACTICAL_ICE)
+			_fill(ice, TACTICAL_ICE)
 			ice.append(ice[0])
-			draw_polyline(ice, Color(0.95, 1.0, 1.0, 0.9), 2.0)
+			_lines(ice, Color(0.95, 1.0, 1.0, 0.9), 2.0)
 		else:
-			draw_colored_polygon(_ellipse(center, 14, 7), Color("5a3e26") if _map.obstacles.get(cell) == "arbre" else Color("7a7068"))
-			draw_colored_polygon(_ellipse(center + Vector2(0, -3), 10, 5), Color("8a6a44") if _map.obstacles.get(cell) == "arbre" else Color("9a928a"))
+			_fill(_ellipse(center, 14, 7), Color("5a3e26") if _map.obstacles.get(cell) == "arbre" else Color("7a7068"))
+			_fill(_ellipse(center + Vector2(0, -3), 10, 5), Color("8a6a44") if _map.obstacles.get(cell) == "arbre" else Color("9a928a"))
 	var embers: Dictionary = _embers[int(viewer_in_shadow())]  # Embrasement : orange de plus en plus vif, puis gris fumant.
 	_draw_polygons(embers.keys().map(func(cell: Vector2i) -> PackedVector2Array: return _scaled_diamond(IsoGrid.cell_to_screen(cell), 0.9)),
 		embers.keys().map(func(cell: Vector2i) -> Color: return Color(0.1, 0.08, 0.08, 0.95) if embers[cell] == Combat.CALCINED \
@@ -2472,7 +2472,7 @@ func _draw_ground_marks() -> void:
 		embers.values().map(func(level: int) -> Color: return Color(0.5, 0.45, 0.42) if level == Combat.CALCINED else Color(1.0, 0.85, 0.3, 0.8)), 2.0)
 	_draw_paladin_marks()
 	for projection in _projections:
-		draw_colored_polygon(_ellipse(IsoGrid.grid_to_screen(projection["pos"]), 16, 8), Color(0, 0, 0, 0.6 * (1.0 - projection["age"] / 1.5)))
+		_fill(_ellipse(IsoGrid.grid_to_screen(projection["pos"]), 16, 8), Color(0, 0, 0, 0.6 * (1.0 - projection["age"] / 1.5)))
 	for glyph: Dictionary in _glyphs.values():
 		if glyph.get("ombres", false) != viewer_in_shadow():
 			continue
@@ -2490,7 +2490,7 @@ func _draw_ground_marks() -> void:
 				var angle := TAU * i / 5.0
 				var tip := center + Vector2(cos(angle) * 11.0, sin(angle) * 5.5)
 				draw_line(center, tip, COLOR_TRAP if int(trap["equipe"]) == Fighter.TEAM_PLAYERS else COLOR_TRAP_FLASH, 2.0)
-			draw_colored_polygon(_ellipse(center, 4, 2), COLOR_TRAP)
+			_fill(_ellipse(center, 4, 2), COLOR_TRAP)
 	if not _trap_flash.is_empty():
 		var flash := COLOR_TRAP_FLASH
 		flash.a *= 1.0 - _trap_flash["age"] / 0.6
@@ -2518,10 +2518,10 @@ func _draw_paladin_marks() -> void:
 		var foot := IsoGrid.cell_to_screen(point["case"])
 		if point["porteur"] == "":  # Balise : un piquet bleu.
 			draw_line(foot, foot + Vector2(0, -26), Color(0.85, 0.88, 0.95), 3.0)
-			draw_circle(foot + Vector2(0, -27), 4.5, ARC_COLOR)
-			draw_colored_polygon(_ellipse(foot, 8, 4), Color(0.2, 0.25, 0.35, 0.7))
+			_fill(_ellipse(foot + Vector2(0, -27), 4.5, 4.5), ARC_COLOR)
+			_fill(_ellipse(foot, 8, 4), Color(0.2, 0.25, 0.35, 0.7))
 		else:
-			draw_arc(foot + Vector2(0, -60), 7.0, 0.0, TAU, 16, ARC_COLOR, 2.0)
+			_ring(foot + Vector2(0, -60), 7.0, 7.0, ARC_COLOR, 2.0)
 	for arc: Dictionary in Combat.link_beacons(points, current_map()):
 		if arc["ombres"] != viewer_in_shadow():
 			continue
@@ -2532,8 +2532,8 @@ func _draw_paladin_marks() -> void:
 			var normal := (to - from).orthogonal().normalized() * 5.0 * sin(_time * 18.0 + i * 2.1)
 			zigzag.append(from.lerp(to, i / 8.0) + normal)
 		zigzag.append(to)
-		draw_polyline(zigzag, Color(ARC_COLOR, 0.35), 6.0)
-		draw_polyline(zigzag, Color(1, 1, 1, 0.9), 2.0)
+		_lines(zigzag, Color(ARC_COLOR, 0.35), 6.0)
+		_lines(zigzag, Color(1, 1, 1, 0.9), 2.0)
 
 
 ## Heures d'une horloge (Chronomancien), écrites droites sur chaque case du cadran.
@@ -2552,41 +2552,41 @@ func _draw_clock_hours(center: Vector2i, noon: Vector2i, cells: Array) -> void:
 func _draw_placement_markers() -> void:
 	for cell in _placement:
 		var center := IsoGrid.cell_to_screen(cell)
-		draw_colored_polygon(_ellipse(center, 15, 7.5), Color(COLOR_PLACEMENT, 0.3))
-		var ring := _ellipse(center, 15, 7.5)
-		ring.append(ring[0])
-		draw_polyline(ring, COLOR_PLACEMENT, 2.5)
+		_fill(_ellipse(center, 15, 7.5), Color(COLOR_PLACEMENT, 0.3))
+		_ring(center, 15, 7.5, COLOR_PLACEMENT, 2.5)
 
 
 func _draw_cells(cells: Array, color: Color) -> void:
 	_draw_polygons(cells.map(func(cell: Vector2i) -> PackedVector2Array: return IsoGrid.diamond(IsoGrid.cell_to_screen(cell))), [color])
 
 
-## Polygones convexes en un seul tracé, de couleur `colors` (une par polygone, ou une pour tous ; aucune : sans fond), et leurs
-## contours de couleur `edge_colors` (de même ; aucune : sans contour). Godot web ne réutilise jamais les numéros des tampons
-## WebGL, et chaque polygone ou contour tracé en prend à chaque image : un tracé par case les épuisait au bout d'une heure de
-## jeu environ (« Invalid array length » dans _glGenBuffers, jeu gelé).
+## Polygones convexes pleins de couleur `colors` (une par polygone, ou une pour tous ; aucune : sans fond), puis leurs contours
+## de couleur `edge_colors` (de même ; aucune : sans contour).
 func _draw_polygons(polygons: Array, colors: Array, edge_colors: Array = [], width := -1.0, antialiased := false) -> void:
-	var points := PackedVector2Array()
-	var indices := PackedInt32Array()
-	var fill := PackedColorArray()
-	var edges := PackedVector2Array()
-	var edge_fill := PackedColorArray()
-	for p in polygons.size():
-		var polygon: PackedVector2Array = polygons[p]
-		for i in range(2, polygon.size()):
-			indices.append_array([points.size(), points.size() + i - 1, points.size() + i])
-		for i in polygon.size():
-			edges.append_array([polygon[i], polygon[(i + 1) % polygon.size()]])
-			if not colors.is_empty():
-				fill.append(colors[p % colors.size()])
-			if not edge_colors.is_empty():
-				edge_fill.append(edge_colors[p % edge_colors.size()])
-		points.append_array(polygon)
-	if not indices.is_empty() and not fill.is_empty():
-		RenderingServer.canvas_item_add_triangle_array(get_canvas_item(), indices, points, fill)
-	if not edges.is_empty() and not edge_fill.is_empty():
-		draw_multiline_colors(edges, edge_fill, width, antialiased)
+	for p in polygons.size() if not colors.is_empty() else 0:
+		_fill(polygons[p], colors[p % colors.size()])
+	for p in polygons.size() if not edge_colors.is_empty() else 0:
+		_lines(polygons[p] + PackedVector2Array([polygons[p][0]]), edge_colors[p % edge_colors.size()], width, antialiased)
+
+
+## Polygone convexe plein, en triangles et quadrilatères. Seuls draw_primitive, draw_line, les rectangles et les images ne
+## créent aucun tampon WebGL : Godot web ne réutilise jamais leurs numéros, et la carte, redessinée à chaque image, les
+## épuisait avec draw_colored_polygon, draw_polyline, draw_circle ou draw_arc (« Invalid array length », jeu gelé).
+func _fill(polygon: PackedVector2Array, color: Color) -> void:
+	for i in range(1, polygon.size() - 1, 2):
+		draw_primitive(polygon.slice(0, 1) + polygon.slice(i, i + 3), [color], [])
+
+
+## Ovale tracé en traits simples (voir `_fill`).
+func _ring(center: Vector2, radius_x: float, radius_y: float, color: Color, width := -1.0) -> void:
+	var points := _ellipse(center, radius_x, radius_y)
+	_lines(points + PackedVector2Array([points[0]]), color, width)
+
+
+## Ligne brisée en traits simples (voir `_fill`).
+func _lines(points: PackedVector2Array, color: Color, width := -1.0, antialiased := false) -> void:
+	for i in points.size() - 1:
+		draw_line(points[i], points[i + 1], color, width, antialiased)
 
 
 func _draw_ground(map: GameMap) -> void:
@@ -2710,9 +2710,9 @@ func _scenery_tint() -> Color:
 func _draw_block(base: Vector2, height: float, color: Color) -> void:
 	var ground := IsoGrid.diamond(base)  # haut, droite, bas, gauche
 	var up := Vector2(0, -height)
-	draw_colored_polygon(PackedVector2Array([ground[3], ground[2], ground[2] + up, ground[3] + up]), color.darkened(0.25))
-	draw_colored_polygon(PackedVector2Array([ground[2], ground[1], ground[1] + up, ground[2] + up]), color.darkened(0.4))
-	draw_colored_polygon(PackedVector2Array([ground[0] + up, ground[1] + up, ground[2] + up, ground[3] + up]), color)
+	_fill(PackedVector2Array([ground[3], ground[2], ground[2] + up, ground[3] + up]), color.darkened(0.25))
+	_fill(PackedVector2Array([ground[2], ground[1], ground[1] + up, ground[2] + up]), color.darkened(0.4))
+	_fill(PackedVector2Array([ground[0] + up, ground[1] + up, ground[2] + up, ground[3] + up]), color)
 
 
 func _draw_actor(actor_id: String) -> void:
@@ -2722,11 +2722,9 @@ func _draw_actor(actor_id: String) -> void:
 	var phase: float = data["phase"]
 	var facing: float = data["facing"]
 	if mode == Mode.COMBAT:
-		var ring := _ellipse(base, 18, 9)
-		ring.append(ring[0])
-		draw_polyline(ring, COLOR_TEAM[clampi(data["team"], 0, 1)], 3.0)
+		_ring(base, 18, 9, COLOR_TEAM[clampi(data["team"], 0, 1)], 3.0)
 		if actor_id == current_turn:
-			draw_colored_polygon(_ellipse(base, 18, 9), Color(1, 1, 1, 0.25))
+			_fill(_ellipse(base, 18, 9), Color(1, 1, 1, 0.25))
 	var members: Array = data.get("members", [])
 	if mode == Mode.EXPLORATION and members.size() > 1:
 		# Tout le groupe est visible, serré sur sa case : les plus éloignés d'abord.
@@ -2747,9 +2745,9 @@ func _draw_actor(actor_id: String) -> void:
 		draw_texture_rect(InventoryWindow.item_icon(Paddock.TAMED_MOUNT), Rect2(base + Vector2(10, -14), Vector2(18, 18)), false)
 	if mode == Mode.COMBAT and data.get("etats", []).any(func(state: Dictionary) -> bool: return state["type"] == Spell.EFFECT_SHADOW_WEAPON):
 		# Arme d'obscurité accrochée à son ombre : une lame noire au-dessus de sa tête.
-		draw_colored_polygon(PackedVector2Array([base + Vector2(0, -112), base + Vector2(5, -98), base + Vector2(0, -92), base + Vector2(-5, -98)]),
+		_fill(PackedVector2Array([base + Vector2(0, -112), base + Vector2(5, -98), base + Vector2(0, -92), base + Vector2(-5, -98)]),
 			Color(0.08, 0.08, 0.12))
-		draw_polyline(PackedVector2Array([base + Vector2(0, -112), base + Vector2(5, -98), base + Vector2(0, -92), base + Vector2(-5, -98),
+		_lines(PackedVector2Array([base + Vector2(0, -112), base + Vector2(5, -98), base + Vector2(0, -92), base + Vector2(-5, -98),
 			base + Vector2(0, -112)]), Color(0.79, 0.8, 0.84), 1.2)
 	if mode == Mode.COMBAT:
 		var ratio := clampf(float(data["hp"]) / maxf(1.0, data["max_hp"]), 0.0, 1.0)
@@ -2796,17 +2794,15 @@ func _draw_figure(seed_id: String, look: Dictionary, kind: String, base: Vector2
 ## Halo doré sous les pieds d'un monstre élite, qui pulse doucement.
 func _draw_elite_aura(base: Vector2, offset: float) -> void:
 	var pulse := 0.5 + 0.5 * sin(_time * 3.0 + offset)
-	draw_colored_polygon(_ellipse(base, 24, 12), Color(1.0, 0.78, 0.25, 0.18 + 0.12 * pulse))
-	var ring := _ellipse(base, 24, 12)
-	ring.append(ring[0])
-	draw_polyline(ring, Color(1.0, 0.82, 0.3, 0.55 + 0.3 * pulse), 2.0)
+	_fill(_ellipse(base, 24, 12), Color(1.0, 0.78, 0.25, 0.18 + 0.12 * pulse))
+	_ring(base, 24, 12, Color(1.0, 0.82, 0.3, 0.55 + 0.3 * pulse), 2.0)
 
 
 ## Épées croisées d'un combat d'autres joueurs (dorées pendant le placement : on peut le rejoindre).
 func _draw_fight_swords(fight: Dictionary) -> void:
 	var base := IsoGrid.cell_to_screen(fight["case"])
 	var color := Color(1.0, 0.82, 0.3) if fight["placement"] else Color(0.75, 0.75, 0.8)
-	draw_colored_polygon(_ellipse(base, 16.0, 7.0), Color(0, 0, 0, 0.25))
+	_fill(_ellipse(base, 16.0, 7.0), Color(0, 0, 0, 0.25))
 	for outline in [true, false]:  # Contour sombre d'abord : lisibles sur l'herbe comme sur les arbres.
 		for side in [-1.0, 1.0]:
 			var tip := base + Vector2(20.0 * side, -48.0)
@@ -2841,8 +2837,8 @@ func _draw_npc_mark(base: Vector2, quest_mark: String) -> void:
 	var font := ThemeDB.fallback_font
 	if quest_mark.is_empty():
 		var mark := base + Vector2(14, -76)
-		draw_circle(mark, 8, Color(1, 1, 1, 0.9))
-		draw_arc(mark, 8, 0, TAU, 20, Color(0.23, 0.15, 0.09), 1.2)
+		_fill(_ellipse(mark, 8, 8), Color(1, 1, 1, 0.9))
+		_ring(mark, 8, 8, Color(0.23, 0.15, 0.09), 1.2)
 		draw_string(font, mark + Vector2(-6, 4), "…", HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(0.2, 0.2, 0.2))
 		return
 	var text := "!" if quest_mark == QuestBook.MARKER_AVAILABLE else "?"
@@ -2906,14 +2902,14 @@ func _draw_door_marks(map: GameMap) -> void:
 	for cell: Vector2i in map.doors:
 		var center := IsoGrid.cell_to_screen(cell)
 		var diamond := _scaled_diamond(center, 0.78)
-		draw_colored_polygon(diamond, Color(1.0, 0.82, 0.3, 0.16 + 0.12 * pulse))
+		_fill(diamond, Color(1.0, 0.82, 0.3, 0.16 + 0.12 * pulse))
 		diamond.append(diamond[0])
-		draw_polyline(diamond, Color(1.0, 0.85, 0.35, 0.65 + 0.3 * pulse), 2.0)
+		_lines(diamond, Color(1.0, 0.85, 0.35, 0.65 + 0.3 * pulse), 2.0)
 		for k in 2:
 			var tip := center + Vector2(0, -3.0 - 5.0 * k - 2.0 * pulse)
 			var chevron := PackedVector2Array([tip + Vector2(-7, 4), tip, tip + Vector2(7, 4)])
-			draw_polyline(chevron, Color(0.25, 0.16, 0.05, 0.9), 4.0)
-			draw_polyline(chevron, Color(1.0, 0.9, 0.5), 2.0)
+			_lines(chevron, Color(0.25, 0.16, 0.05, 0.9), 4.0)
+			_lines(chevron, Color(1.0, 0.9, 0.5), 2.0)
 
 
 ## Sous chaque Pierre de Passage : un losange bleu qui pulse doucement au sol, comme celui des
@@ -2924,11 +2920,11 @@ func _draw_passage_halos(map: GameMap) -> void:
 		if map.obstacles[cell] != GameMap.TRAVEL_STONE:
 			continue
 		var center := IsoGrid.cell_to_screen(cell)
-		draw_colored_polygon(_scaled_diamond(center, 1.15), Color(0.3, 0.6, 1.0, 0.1 + 0.08 * pulse))
+		_fill(_scaled_diamond(center, 1.15), Color(0.3, 0.6, 1.0, 0.1 + 0.08 * pulse))
 		var diamond := _scaled_diamond(center, 0.9)
-		draw_colored_polygon(diamond, Color(0.35, 0.65, 1.0, 0.2 + 0.14 * pulse))
+		_fill(diamond, Color(0.35, 0.65, 1.0, 0.2 + 0.14 * pulse))
 		diamond.append(diamond[0])
-		draw_polyline(diamond, Color(0.45, 0.75, 1.0, 0.65 + 0.3 * pulse), 2.0)
+		_lines(diamond, Color(0.45, 0.75, 1.0, 0.65 + 0.3 * pulse), 2.0)
 
 
 ## Halo blanc léger, qui respire doucement, sur les cases praticables du bord qui mènent à la
@@ -2963,9 +2959,9 @@ func _draw_exit_arrows(map: GameMap) -> void:
 			else Vector2(14, best.y) if direction == "gauche" else Vector2(rect.end.x - 14, best.y)
 		var side := Vector2(-forward.y, forward.x)
 		var points := PackedVector2Array([tip + forward * 9, tip - forward * 7 + side * 10, tip - forward * 7 - side * 10])
-		draw_colored_polygon(points, Color(1, 0.85, 0.3, 0.9))
+		_fill(points, Color(1, 0.85, 0.3, 0.9))
 		points.append(points[0])
-		draw_polyline(points, Color(0.3, 0.2, 0.05), 2.0)
+		_lines(points, Color(0.3, 0.2, 0.05), 2.0)
 
 
 # --- Bulle de dialogue -------------------------------------------------------------------------

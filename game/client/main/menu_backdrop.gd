@@ -27,7 +27,7 @@ func _draw() -> void:
 	# Un grand losange d'herbe, bordé d'une ombre.
 	var reach := Vector2(560, 280)
 	var ground := PackedVector2Array([center + Vector2(0, -reach.y), center + Vector2(reach.x, 0), center + Vector2(0, reach.y), center + Vector2(-reach.x, 0)])
-	draw_colored_polygon(ground, Art.color("herbe"))
+	draw_primitive(ground, [Art.color("herbe")], [])  # Redessiné à chaque image : rien qui crée des tampons WebGL (voir MapView._fill).
 	for i in 46:
 		var spot := center + Vector2(posmod(i * 137, 900) - 450, posmod(i * 71, 360) - 180) * Vector2(1, 0.9)
 		if absf(spot.x - center.x) / reach.x + absf(spot.y - center.y) / reach.y > 0.92:
@@ -55,5 +55,5 @@ func _draw() -> void:
 			Art.draw(self, item[1], item[0])
 	# Fondu vers le fond, en haut.
 	var fade := UiTheme.BACKDROP
-	draw_polygon(PackedVector2Array([Vector2(0, 0), Vector2(size.x, 0), Vector2(size.x, size.y * 0.62), Vector2(0, size.y * 0.62)]),
-		PackedColorArray([fade, fade, Color(fade, 0.0), Color(fade, 0.0)]))
+	draw_primitive(PackedVector2Array([Vector2(0, 0), Vector2(size.x, 0), Vector2(size.x, size.y * 0.62), Vector2(0, size.y * 0.62)]),
+		PackedColorArray([fade, fade, Color(fade, 0.0), Color(fade, 0.0)]), [])

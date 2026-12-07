@@ -146,8 +146,8 @@ Tout le contenu et les systèmes MVP de l'alpha 1 sont faits (chantiers 1, 3, 4 
   haut de la bande droite, carte posée sur la barre (plus grande sur un écran plus large que 16:9)
 - [x] Gel du jeu web (vu contre Grondin, puis à la pose d'une balise du Paladin le 07/12/2026, « Invalid array length » dans
   `_glGenBuffers`) : Godot web ne réutilise jamais les numéros de tampons WebGL et chaque polygone tracé en prend à chaque
-  image ; la grille et les cases, tracées une par une, les épuisaient au bout d'environ une heure. Cases, grille, bords,
-  auras, glyphes, braises et halos tracés d'un seul coup (`MapView._draw_polygons`) ; à confirmer par une longue partie
+  image ; la grille et les cases, tracées une par une, les épuisaient au bout d'environ une heure. Désormais la carte et le
+  fond du menu ne tracent plus qu'en primitives, traits et images, qui n'en créent aucun (`MapView._fill`, `_lines`, `_ring`)
 - [ ] Inviter les testeurs (5 au moins), avec le lien du jeu et le guide
 - [ ] Après le test : dépouiller les réponses, décider des ajustements d'équilibrage (ci-dessous,
   Monde) et des corrections, puis préparer l'alpha test 2
