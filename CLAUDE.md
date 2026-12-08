@@ -230,7 +230,7 @@ catalogue en paliers sans Conditions ni XP, guide et README des données ; champ
 monstres `donjon` sans élite, groupes de 4 (`GameMap.MAX_GROUP_SIZE`, 6 depuis le 25/11/2026), vol de vie (`"vol"` sur un
 effet de dégâts), état `exorcisme`, IA `corps_a_corps` et `chasseur`, sorts remplacés quand un monstre reste seul (champ `seul`), bond des monstres à sort de
 téléportation ; groupes revenus 5 à 10 s après le début du combat (`reapparition_au_combat`), clé `par_joueur`,
-Gardien des marches (`entree` sans clé) à chaque étage, réveil au parvis (champ `reveil` des cartes), Chœur de Raphaël (PNJ `don` : Calice toujours ruisselant) ; easter egg `secret` de Saint Pierrot (4 légendaires contre 1 million de brumes, à retirer avant la sortie) ;
+Gardien des marches (`entree` sans clé) à chaque étage, réveil au parvis (champ `reveil` des cartes), Chœur de Raphaël (PNJ `don` : Calice toujours ruisselant) ; easter egg `secret` de Saint Pierrot (4 légendaires contre 1 million de brumes, à retirer avant la sortie) ; vitrine de la bêta (08/12/2026, PNJ `vitrine` Ernest Prêtàporter près de la Pierre de Hautepierre : pièces des panoplies élémentaires gratuites, boutique sans vente, `World._in_showcase`, protocole v33, à retirer après les tests) ;
 12 ressources à `valeur` fixe à la forge, lignes Soins (`Fighter.soins`, `element_soins`),
 Dommages/Résistance Sacré et Impie, `degats_devastateurs` (`Combat._devastate`) ; données par `docs/design/tour_celeste/produire.py`. Valeurs provisoires.
 

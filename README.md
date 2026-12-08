@@ -49,7 +49,7 @@ l'enclume ; maîtres des Voies ; quêtes sans condition de niveau ; panoplies d'
 statistiques de métier ; instances de métier (le Cadastre de Hautepierre) ; mode admin pour les tests (options,
 mot de passe : objets, brumes, réputation et maîtrise, téléportation par la minicarte) ; donjons en instance et le
 premier d'entre eux, la Grange du Père Fauchard à Brumerive ; zones de chasse instanciées (une par famille de monstres,
-chez le chasseur de chaque zone, 500 brumes par participant).
+chez le chasseur de chaque zone, 500 brumes par participant) ; vitrine de la bêta à Hautepierre (Ernest Prêtàporter : panoplies élémentaires offertes pour essayer des builds).
 
 **Ensuite** : hôtel des ventes, art et son (une musique de fond déjà en place, réglable dans les options).
 

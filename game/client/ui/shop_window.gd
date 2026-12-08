@@ -1,7 +1,7 @@
 class_name ShopWindow
 extends CanvasLayer
 ## Boutique d'un marchand : onglets Acheter (tous les objets du jeu, prix selon la rareté) et Vendre
-## (objets de l'inventaire, à prix réduit). S'ouvre quand on parle à un marchand.
+## (objets de l'inventaire, à prix réduit). S'ouvre quand on parle à un marchand, ou à la vitrine de la bêta (gratuite, sans vente).
 
 const GOLD := Color(0.95, 0.76, 0.3)
 const BUY := "achat"
@@ -60,6 +60,7 @@ func open(event: Dictionary) -> void:
 	_greeting.text = "« %s »" % lines[0] if not lines.is_empty() else ""
 	_message.text = ""
 	_search.text = ""
+	_tabs.set_tab_hidden(1, event.get("vitrine", false))  # La vitrine de la bêta donne, elle n'achète rien.
 	_set_visible(true)
 	refresh()
 
@@ -87,7 +88,7 @@ func refresh() -> void:
 		var label: String = entry["nom"] if _mode == BUY else "%s%s%s" % [entry["nom"],
 			" ×%d" % entry["quantite"] if int(entry["quantite"]) > 1 else "", "   (porté)" if _is_worn(entry) else ""]
 		var index := _list.add_item(label, InventoryWindow.item_icon(entry["objet"]))
-		_prices.append("%d brumes" % _unit_price(entry))
+		_prices.append("Offert" if _shop.get("vitrine", false) else "%d brumes" % _unit_price(entry))
 		_list.set_item_custom_fg_color(index, Color(0.5, 0.5, 0.5) if _is_worn(entry) else InventoryWindow.rarity_color(entry["rarete"]))
 		_list.set_item_metadata(index, key)
 		_list.set_item_tooltip(index, ItemTooltipList.tooltip_text_for(entry, map_view.world.data, map_view.world.character, _show_ranges))

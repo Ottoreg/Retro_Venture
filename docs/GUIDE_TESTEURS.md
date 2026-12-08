@@ -250,6 +250,12 @@ Une zone, c'est 4 terrains de 3 groupes (2 à 5 monstres de la famille), à trav
 l'élite de la famille. Rien ne réapparaît ; vaincu, vous vous réveillez au premier terrain. Le rabatteur du premier
 terrain vous ramène au village, le porteur de trophées aussi une fois le repaire vidé ; sortir ferme la zone.
 
+### Vitrine de la bêta
+
+À Hautepierre, à droite de la Pierre de Passage, **Ernest Prêtàporter** donne gratuitement, autant que vous voulez,
+les pièces des panoplies élémentaires (Acier, Flamme, Givre, Tempête, Sacré, Impie) : essayez des builds et dites-nous
+lesquels marchent. Il ne rachète rien, et ces panoplies disparaîtront après les tests.
+
 ### Mode admin (pour tester vite)
 
 En partie, touche **F2** (ou **Échap → Options → Mode admin (tests) → Ouvrir…**), puis le mot de passe **1234**. La fenêtre permet de

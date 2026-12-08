@@ -27,7 +27,7 @@
     " ::::::::::::::::::",
     ":::::::::#:::::::::",
     " ::::::::::::::::::",
-    ".......::*::.......",
+    ".......::*::.g.....",
     " .......a:::.......",
     "........:::........",
     " M...#b.::::..#...M",
@@ -138,6 +138,16 @@
           "carte": "chasse_olifant_de_guerre_1",
           "nom": "Olifant de guerre (palier 4)"
         }
+      ]
+    },
+    {
+      "marqueur": "g",
+      "id": "vitrine_beta",
+      "nom": "Ernest Prêtàporter, vitrine de la bêta",
+      "vitrine": true,
+      "repliques": [
+        "Servez-vous, c'est gratuit ! Enfin, c'est la bêta qui paie. Essayez donc une panoplie, et dites-moi laquelle vous va le mieux.",
+        "Je n'achète rien, moi. Je donne : ces panoplies partiront quand la bêta sera finie."
       ]
     }
   ],

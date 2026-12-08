@@ -1,0 +1,15 @@
+{
+  "pnj": {
+    "vitrine_beta": {
+      "rig": "humain",
+      "couleurs": {
+        "tunique": "8a2a4a",
+        "manches": "c8a040",
+        "pantalon": "2a2a3a",
+        "cheveux": "d0d0c8",
+        "ceinture": "c8a040"
+      },
+      "accessoires": []
+    }
+  }
+}

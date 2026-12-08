@@ -859,16 +859,10 @@ func _talk(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	if npc.get("enclos", false) and data != null:
 		events.append(_paddock_event(p, npc["id"]))
 		return events
-	if npc.get("marchand", false) and data != null:
-		events.append({
-			"type": Protocol.EVT_SHOP,
-			"pnj": npc["id"],
-			"nom": npc["nom"],
-			"case": npc_cell,
-			"repliques": npc["repliques"].duplicate(),
-			"articles": _shop_articles(p.character),
-			"taux_revente": Item.RESALE_RATE,
-		})
+	if (npc.get("marchand", false) or npc.get("vitrine", false)) and data != null:
+		# Vitrine de la bêta (à retirer avec les panoplies prédéfinies) : les panoplies élémentaires offertes, sans vente.
+		events.append({"type": Protocol.EVT_SHOP, "pnj": npc["id"], "nom": npc["nom"], "case": npc_cell, "repliques": npc["repliques"].duplicate(),
+			"articles": _shop_articles(p.character, npc.get("vitrine", false)), "taux_revente": Item.RESALE_RATE, "vitrine": npc.get("vitrine", false)})
 		return events
 	events.append({
 		"type": Protocol.EVT_DIALOGUE,
@@ -2072,24 +2066,22 @@ func buy_price(character: Character, template: Dictionary) -> int:
 	return maxi(1, Item.buy_price(template) * (100 - data.passive_value(character, "prix_marchands")) / 100)
 
 
-## Tous les objets du jeu en vente (voir `Item.is_sold`), avec leur prix d'achat pour ce personnage.
-func _shop_articles(character: Character) -> Array:
+## Tous les objets du jeu en vente (voir `Item.is_sold`), avec leur prix d'achat pour ce personnage ;
+## à la vitrine de la bêta (`showcase`), les objets des panoplies élémentaires, gratuits.
+func _shop_articles(character: Character, showcase := false) -> Array:
 	var articles: Array = []
 	for template: Dictionary in data.items.values():
-		if not Item.is_sold(template):
-			continue
-		articles.append({
-			"objet": template["id"],
-			"nom": template["nom"],
-			"type": template["type"],
-			"rarete": template["rarete"],
-			"niveau": int(template.get("niveau", 1)),
-			"description": template.get("description", ""),
-			"bonus": template.get("bonus", {}).duplicate(true),
-			"prix": buy_price(character, template),
-		})
+		if Item.is_sold(template) and (not showcase or _in_showcase(template["id"])):
+			articles.append({"objet": template["id"], "nom": template["nom"], "type": template["type"], "rarete": template["rarete"],
+				"niveau": int(template.get("niveau", 1)), "description": template.get("description", ""),
+				"bonus": template.get("bonus", {}).duplicate(true), "prix": 0 if showcase else buy_price(character, template)})
 	articles.sort_custom(_article_order)
 	return articles
+
+
+## Vrai si la vitrine de la bêta offre cet objet : une pièce d'une panoplie à orientation élémentaire.
+func _in_showcase(item_id: String) -> bool:
+	return data.item_sets.has(item_id) and data.sets[data.item_sets[item_id]].get("orientation") in Spell.ELEMENTS
 
 
 ## Tri de la boutique : équipements puis ressources, par rareté, niveau et nom.
@@ -2109,14 +2101,14 @@ static func _article_order(a: Dictionary, b: Dictionary) -> bool:
 
 ## Raison de refuser un achat ou une vente auprès du PNJ `pnj` de la commande ("" si tout va bien) : il
 ## doit être sur la carte et marchand, et le joueur doit se tenir à côté de lui.
-func _service_refusal(p: PlayerState, command: Dictionary) -> String:
+func _service_refusal(p: PlayerState, command: Dictionary, showcase := false) -> String:
 	var npc_id: Variant = command.get("pnj")
 	if typeof(npc_id) != TYPE_STRING:
 		return Protocol.REASON_INVALID_COMMAND
 	if data == null:
 		return Protocol.REASON_WRONG_PHASE
 	var npc := p.map.get_npc(npc_id)
-	if npc.is_empty() or not npc.get("marchand", false):
+	if npc.is_empty() or not npc.get("marchand", false) and not (showcase and npc.get("vitrine", false)):
 		return Protocol.REASON_UNKNOWN_ENTITY
 	if not GameMap.is_adjacent(p.cell, npc["case"]):
 		return Protocol.REASON_TOO_FAR
@@ -2135,14 +2127,15 @@ func _buy(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	var quantity := _trade_quantity(command)
 	if not _is_player_command(p, command) or typeof(item_id) != TYPE_STRING or quantity == 0:
 		return _refused(command, Protocol.REASON_INVALID_COMMAND)
-	var reason := _service_refusal(p, command)
+	var reason := _service_refusal(p, command, true)
 	if not reason.is_empty():
 		return _refused(command, reason)
-	if not data.items.has(item_id) or not Item.is_sold(data.items[item_id]):
+	var showcase: bool = p.map.get_npc(command["pnj"]).get("vitrine", false)
+	if not data.items.has(item_id) or not Item.is_sold(data.items[item_id]) or showcase and not _in_showcase(item_id):
 		return _refused(command, Protocol.REASON_UNKNOWN_ITEM)
 	var template: Dictionary = data.items[item_id]
 	var inventory := p.character.inventory
-	var price := buy_price(p.character, template) * quantity
+	var price := 0 if showcase else buy_price(p.character, template) * quantity
 	if price > inventory.ecus:
 		return _refused(command, Protocol.REASON_NOT_ENOUGH_ECUS)
 	# Chaque équipement prend une place ; une ressource s'ajoute à sa pile si on en a déjà.

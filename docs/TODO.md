@@ -777,6 +777,8 @@ classes (option écartée et compromis gardés en piste, GDD § 5.2).
   pendant les tests (valeurs provisoires) ; simulation (`docs/design/tour_celeste/simulation.md`) : étages 2, 4 et 5
   durs pour un trio guerrier + rôdeur + théologue à leur niveau ; Cupidon fuit trop bien pour un guerrier seul joué par l'IA
 - [ ] **Avant la sortie** : retirer l'easter egg de Saint Pierrot (champ `secret` : 4 légendaires de la tour contre 1 million de brumes)
+- [x] Vitrine de la bêta (08/12/2026) : Ernest Prêtàporter à Hautepierre donne les pièces des panoplies élémentaires (champ `vitrine` des PNJ, GDD § 9.3)
+- [ ] **Après les tests** : retirer la vitrine de la bêta (PNJ `vitrine_beta` de `hautepierre_2_2`, champ `vitrine`) avec les panoplies prédéfinies
 - [ ] Tour céleste : salles en instance de groupe et sauvegarde de l'avancée (pour l'instant salles partagées, sortie sans sauvegarde)
 - [ ] Compagnons PNJ pour aider en solo
 - [ ] Tour céleste : reporter dans les données Raphaël à 250 PV et la *Griffe de Juda* à 25-50, et passer la

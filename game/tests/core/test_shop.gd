@@ -8,9 +8,10 @@ var _world: World
 
 
 func before_each() -> void:
-	var map := Fixtures.map({Fixtures.center(): "a", GameMap.plan_cell(8, 8): "b"}, [], {"pnj": [
+	var map := Fixtures.map({Fixtures.center(): "a", GameMap.plan_cell(8, 8): "b", Fixtures.center() + Vector2i(1, 0): "c"}, [], {"pnj": [
 		{"marqueur": "a", "id": MERCHANT, "nom": "Marchand", "marchand": true, "repliques": ["Bonjour !"]},
 		{"marqueur": "b", "id": "badaud", "nom": "Badaud", "repliques": ["Hm ?"]},
+		{"marqueur": "c", "id": "vitrine", "nom": "Vitrine", "vitrine": true, "repliques": ["Servez-vous !"]},
 	]})
 	_world = World.new(map, Fixtures.data(), Callable(), Fixtures.character())
 	_world.character.inventory.ecus = 1000
@@ -185,3 +186,16 @@ func test_marchand_invalide_dans_une_carte() -> void:
 		{"marqueur": "a", "id": "m", "nom": "M", "marchand": "oui", "repliques": ["…"]},
 	]}
 	assert_false(GameMap.validate(data).is_empty(), "« marchand » doit être un booléen")
+
+
+func test_vitrine_de_la_beta() -> void:
+	_world.data.sets["pano"] = {"id": "pano", "orientation": "flamme"}
+	_world.data.item_sets["bague"] = "pano"
+	var shop: Dictionary = _world.execute({"type": Protocol.CMD_TALK, "entite": World.PLAYER_ID, "pnj": "vitrine"}).filter(
+		func(e: Dictionary) -> bool: return e["type"] == Protocol.EVT_SHOP)[0]
+	assert_true(shop["vitrine"], "la vitrine se signale au client")
+	assert_eq(shop["articles"].map(func(a: Dictionary) -> Array: return [a["objet"], a["prix"]]), [["bague", 0]], "seules les panoplies élémentaires, gratuites")
+	assert_eq(_trade(Protocol.CMD_BUY, "bague", 1, "vitrine")[0]["prix"], 0)
+	assert_eq(_world.character.inventory.ecus, 1000, "rien n'est payé")
+	_assert_refused(_trade(Protocol.CMD_BUY, "dent", 1, "vitrine"), Protocol.REASON_UNKNOWN_ITEM, "le reste ne se prend pas")
+	_assert_refused(_trade(Protocol.CMD_SELL, _uid_of("bague"), 1, "vitrine"), Protocol.REASON_UNKNOWN_ENTITY, "la vitrine n'achète rien")

@@ -2291,6 +2291,11 @@ des **demi-PA** (×2 au lieu de ×20), qui donne l'essentiel du grain sans chang
 Pour l'alpha test, huit panoplies de départ qui permettent de tester chaque façon de jouer. Chaque panoplie a
 un **bonus de panoplie** qui grandit avec le nombre de pièces équipées (à partir de 2).
 
+**Vitrine de la bêta** (08/12/2026) : à Hautepierre, près de la Pierre de Passage, Ernest Prêtàporter (PNJ à
+`vitrine`) donne gratuitement, sans limite, toutes les pièces des 18 panoplies élémentaires (Acier, Flamme, Givre,
+Tempête, Sacré, Impie), pour que les testeurs essaient des builds. Il n'achète rien. Ces panoplies et la vitrine
+sont vouées à disparaître après les tests (demande de l'auteur du 08/12/2026).
+
 | Panoplie *(noms provisoires)* | Orientation | Pièces |
 |---|---|---|
 | Panoplie du Forgeron Hargneux | Acier (Force) | 6 |

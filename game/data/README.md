@@ -185,6 +185,10 @@ répliques (Raphaël et le Calice toujours ruisselant, au sommet de la Tour cél
 exemplaire de chacun de ces objets, le PNJ les lui reprend, lui donne `ecus` brumes et dit ces répliques
 (easter egg de l'alpha et de la bêta sur Saint Pierrot, **à retirer avant la sortie**).
 
+`vitrine` (facultatif, `true`) : la **vitrine de la bêta** (Ernest Prêtàporter, `hautepierre_2_2`). Lui parler ouvre la
+boutique avec les seules pièces des panoplies à `orientation` élémentaire, gratuites et sans limite, sans onglet Vendre
+(`World._in_showcase`). Posée à la main dans la carte (à remettre si un script refait Hautepierre) ; **à retirer après les tests**.
+
 `explication` (facultatif, liste de textes) : à la dernière réplique, la bulle propose « Oui,
 expliquez-moi » et montre ces textes si le joueur accepte (un clic ailleurs refuse). Les forgerons
 indiquent ainsi l'enclume de la maison et expliquent la forge.
