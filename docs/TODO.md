@@ -814,7 +814,6 @@ classes (option écartée et compromis gardés en piste, GDD § 5.2).
 - [ ] Les 8 Reliques (bagues) : 8 emplacements équipables en même temps en plus des 2 anneaux,
   pouvoirs uniques, une par Héraut Cendré (GDD § 3.3, § 9.1)
 - [ ] Objets légendaires à effets uniques (butin très rare et quêtes)
-- [ ] Archimonstres (variantes rares nommées)
 - [ ] ~~Essences (GDD § 9.2)~~ remplacées pour le moment par l'infusion (plus bas) : détruire un objet donne l'essence d'une de ses statistiques au hasard,
   qui sert à essayer d'améliorer un autre objet (puits d'équipement ; remplace les runes de forgemagie)
   ; greffe de la valeur exacte en un essai, chance affichée, trois cicatrices par objet, historique

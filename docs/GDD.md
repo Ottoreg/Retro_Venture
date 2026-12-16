@@ -2170,7 +2170,7 @@ des **demi-PA** (×2 au lieu de ×20), qui donne l'essentiel du grain sans chang
   les croise sur les cartes cendrées de Hautepierre, et dans chaque zone de départ une fois son
   mini-boss vaincu : la cendre gagne son repaire (loup cendreux chez Krasbouk, grouilleur de braise
   chez le Balourd, arbre calciné chez la Mère-Toile ; groupes `apres_boss` des cartes).
-- **Archimonstres** (long terme) : variantes rares nommées, au butin amélioré.
+- Pas d'archimonstres (abandonnés le 16/12/2026, demande de l'auteur) : les élites tiennent ce rôle.
 
 ### 8.2 Butin (drop)
 
@@ -4219,8 +4219,7 @@ ses objets) :
   - En groupe, **tous les joueurs du combat** comptent chaque monstre vaincu. Les monstres trop bas
     pour le joueur (plus de 10 niveaux en dessous, à régler) ne comptent pas.
   - Mini-boss : pas de compteur, une entrée « vaincu une fois / dix fois » avec titre et trophée.
-    Variantes cendrées : entrée à part. Archimonstres (long terme) : collection à la quête de
-    l'Ocre de Dofus.
+    Variantes cendrées : entrée à part.
   - Demande deux systèmes nouveaux : un **emplacement d'apparence** et des **familiers décoratifs**.
 
 Les fiches sont générées à partir des données du jeu (`game/data/`), sans texte à tenir à jour à
