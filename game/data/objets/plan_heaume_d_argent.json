@@ -8,12 +8,12 @@
   "description": "Plan de forge : Heaume d'argent. Le casque des officiers de Hautepierre. Les miliciens le saluent par réflexe.",
   "recette": {
     "nom": "Heaume d'argent",
-    "type": "coiffe",
+    "type": "coiffe_metal",
     "ressources": {
       "plume_de_corbac": 3,
       "carte_au_tresor_douteuse": 2,
       "crochet_d_araignee": 1,
-      "lin": 1
+      "minerai_d_argent": 1
     }
   }
 }

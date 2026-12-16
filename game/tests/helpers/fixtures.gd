@@ -183,6 +183,7 @@ static func forge_items() -> Array:
 	return [
 		{"id": "forge_anneau", "nom": "Anneau", "type": "anneau", "rarete": "commun", "boutique": false},
 		{"id": "forge_bottes", "nom": "Bottes", "type": "bottes", "rarete": "commun", "boutique": false},
+		{"id": "forge_coiffe_metal", "nom": "Heaume", "type": "coiffe", "rarete": "commun", "boutique": false},
 		{"id": "forge_epee", "nom": "Épée", "type": "arme", "rarete": "commun", "boutique": false,
 			"attaque": {"cout_pa": 4, "portee": {"min": 1, "max": 1}, "critique": 0, "effets": [{"type": "degats", "element": "acier", "min": 10, "max": 10}]}},
 		{"id": "forge_pioche", "nom": "Pioche", "type": "outil", "metier": "mineur", "rarete": "commun", "boutique": false},
@@ -198,6 +199,11 @@ static func forge_items() -> Array:
 		{"id": "plan_bague", "nom": "Plan : Bague du test", "type": "recette", "rarete": "rare",
 			"recette": {"nom": "Bague du test", "type": "anneau", "ressources": {"minerai": 1, "croc": 2}}},
 	]
+
+
+## Métiers de l'enclume (`Forge.JOBS`).
+static func anvil_jobs() -> Array:
+	return Forge.JOBS.map(func(id: String) -> Dictionary: return {"id": id, "nom": id.capitalize(), "type": "artisanat"})
 
 
 ## Données de test ; `passages` : Pierres de Passage (la race « testeur » part de la carte « test »).

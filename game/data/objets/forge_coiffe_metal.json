@@ -1,0 +1,9 @@
+{
+  "id": "forge_coiffe_metal",
+  "nom": "Heaume",
+  "type": "coiffe",
+  "rarete": "commun",
+  "niveau": 1,
+  "boutique": false,
+  "description": "Objet fabriqué à l'enclume."
+}

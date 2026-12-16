@@ -1,0 +1,9 @@
+{
+  "id": "forge_cape_cuir",
+  "nom": "Pelisse",
+  "type": "cape",
+  "rarete": "commun",
+  "niveau": 1,
+  "boutique": false,
+  "description": "Objet fabriqué à l'enclume."
+}

@@ -439,7 +439,7 @@ func _objective_text(objective: Dictionary, count: int) -> String:
 			Quest.OBJ_HARVEST:
 				base = "Récolter : %s" % data.items[objective["objet"]]["nom"]
 			Quest.OBJ_CRAFT:
-				base = "Fabriquer : %s" % (data.items[objective["objet"]]["nom"] if objective.has("objet") else "un objet (%s)" % data.jobs[objective["metier"]]["nom"])
+				base = "Fabriquer : %s" % (data.items[objective["objet"]]["nom"] if objective.has("objet") else "un objet" + (" (%s)" % data.jobs[objective["metier"]]["nom"] if objective.has("metier") else ""))
 			Quest.OBJ_BRING:
 				base = "Apporter à %s : %s" % [npc_short_name(objective["pnj"]), data.items[objective["objet"]]["nom"]]
 			Quest.OBJ_EQUIP:

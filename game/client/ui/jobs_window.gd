@@ -115,12 +115,13 @@ func refresh() -> void:
 				item.get("nom", node["objet"]), amount[0], amount[1], regrowth[0], regrowth[1], "" if not opened else " · instance : %s" % (
 				"débloquée" if node["marqueur"] in unlocked else "%d pt" % Plots.unlock_cost(int(node.get("niveau", 1))))],
 				str(item.get("rarete", "commun")), node["objet"])
-	elif job_id != Forge.JOB:  # Éleveur.
+	elif job_id not in Forge.JOBS:  # Éleveur.
 		_list_title.text = "Élevage : apprivoisez en combat avec un licol (Maître Plumard), dressez à l'enclos de Gaspard (Courses d'Ampas), montez depuis l'inventaire"
 	else:
-		_list_title.text = "Forge (à l'enclume de votre maison)"
-		_add_line("Caractéristiques des ressources lues : %s" % ("jusqu'au palier %d" % Forge.tier(character)
-			if Forge.reveals(character, 1) else "aucune (forgez une première fois)"), "commun", "forge_epee")
+		var types: Array = Forge.TYPES.keys().filter(func(type: String) -> bool: return Forge.job_of(type) == job_id)
+		_list_title.text = "Fabrication à l'enclume de votre maison : " + ", ".join(PackedStringArray(types.map(func(type: String) -> String: return Forge.TYPE_NAMES[type].to_lower())))
+		_add_line("Caractéristiques des ressources lues : %s" % ("jusqu'au palier %d" % Forge.tier(character, job_id)
+			if Forge.reveals(character, 1, job_id) else "aucune (fabriquez une première fois)"), "commun", Forge.template_id(types[0]))
 
 
 ## Ligne d'une compétence : rang, effet, et bouton pour y placer des points (rang n : n points).

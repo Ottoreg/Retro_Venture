@@ -104,6 +104,62 @@
         22,
         22
       ]
+    },
+    "objet_forge_coiffe_metal": {
+      "fichier": "objets/forge_coiffe_metal.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_forge_coiffe_cuir": {
+      "fichier": "objets/forge_coiffe_cuir.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_forge_cape_metal": {
+      "fichier": "objets/forge_cape_metal.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_forge_cape_cuir": {
+      "fichier": "objets/forge_cape_cuir.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_forge_ceinture_metal": {
+      "fichier": "objets/forge_ceinture_metal.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_forge_ceinture_tissu": {
+      "fichier": "objets/forge_ceinture_tissu.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_forge_bottes_metal": {
+      "fichier": "objets/forge_bottes_metal.svgt",
+      "ancre": [
+        22,
+        22
+      ]
+    },
+    "objet_forge_bottes_tissu": {
+      "fichier": "objets/forge_bottes_tissu.svgt",
+      "ancre": [
+        22,
+        22
+      ]
     }
   },
   "icones_armes": {

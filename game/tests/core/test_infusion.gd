@@ -11,7 +11,7 @@ var _anvil := GameMap.plan_cell(6, 6)
 func before_each() -> void:
 	var voies := [{"id": "test", "nom": "Test", "caracteristiques": {"pv": 50, "pa": 6, "pm": 3, "initiative": 100}, "sorts": ["frappe"]}]
 	var data := GameData.from_dicts(Fixtures.spells(), [], voies, [], Fixtures.items() + Fixtures.forge_items(),
-		[{"id": "forgeron", "nom": "Forgeron", "type": "artisanat"}])
+		Fixtures.anvil_jobs())
 	_world = World.new(Fixtures.map({_anvil: "&"}), data, Callable(), Fixtures.character())
 	var path := _world.map.approach_path(_world.position_of(World.PLAYER_ID), _anvil)
 	if not path.is_empty():

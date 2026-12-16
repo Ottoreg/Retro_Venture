@@ -2821,6 +2821,7 @@ func _forge(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	var resources: Variant = plan.get("ressources", command.get("ressources"))
 	if typeof(type) != TYPE_STRING or typeof(resources) != TYPE_DICTIONARY:
 		return _refused(command, Protocol.REASON_INVALID_COMMAND)
+	var job := Forge.job_of(type)
 	var preview := Forge.preview(type, resources, data.items, p.character, false, data.forge_boosts(p.character))
 	var places := {}
 	for key: String in preview["lieux"]:
@@ -2837,7 +2838,7 @@ func _forge(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 		if inventory.quantity_of(item_id) < int(resources[item_id]):
 			return _refused(command, Protocol.REASON_MISSING_INGREDIENTS)
 		for i in int(resources[item_id]):
-			if rng.randf() * 100 < p.character.tool_stat(Forge.JOB, "epargne"):
+			if rng.randf() * 100 < p.character.tool_stat(job, "epargne"):
 				spared[item_id] = spared.get(item_id, 0) + 1
 		freed += 1 if inventory.quantity_of(item_id) == int(resources[item_id]) - spared.get(item_id, 0) else 0
 	if inventory.entries.size() - freed + (2 if paper else 1) > inventory.capacity:
@@ -2848,14 +2849,14 @@ func _forge(p: PlayerState, command: Dictionary) -> Array[Dictionary]:
 	var uid := inventory.add(template, 1, Forge.roll(preview["bonus"], rng), false,
 		{"nom": item_name, "artisan": p.character.display_name, "palier": preview["palier"], "bonus": preview["bonus"],
 		"mots_cles": [] if plan or Forge.TYPES[type].has("metier") else Forge.keywords(command["mots"], type, preview["bonus"].keys(), places)})
-	var events: Array[Dictionary] = [{"type": Protocol.EVT_CRAFTED, "objet": template["id"], "nom": item_name, "quantite": 1, "metier": Forge.JOB,
+	var events: Array[Dictionary] = [{"type": Protocol.EVT_CRAFTED, "objet": template["id"], "nom": item_name, "quantite": 1, "metier": job,
 		"palier": preview["palier"], "jets": inventory.entries[uid]["jets"], "bonus": preview["bonus"], "patron": paper, "epargne": spared}]
 	if paper:  # Le patron note les ressources, les jets et les plages de l'objet forgé.
 		inventory.remove(Forge.PAPER)
 		inventory.add(data.items[Forge.PATTERN], 1, {}, false, {"nom": "Patron de " + item_name, "artisan": p.character.display_name,
 			"palier": preview["palier"], "bonus": {}, "patron": {"nom": item_name, "type": type, "palier": preview["palier"],
 			"ressources": resources.duplicate(), "jets": inventory.entries[uid]["jets"].duplicate(), "bonus": preview["bonus"].duplicate(true)}})
-	events.append(_job_event(p, Forge.JOB, preview["reputation"], int(preview["palier"]), true))
+	events.append(_job_event(p, job, preview["reputation"], int(preview["palier"]), true))
 	events.append_array(_inventory_events(p))
 	return events
 

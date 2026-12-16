@@ -772,7 +772,9 @@ passif de classe, débloqué au palier Apprenti, `{"id", "nom", "effet": "coup_e
 
 **Équipement** (02/11/2026, demande de l'auteur) : seules les **panoplies** restent des objets
 prédéfinis ; tout le reste se forge. `forge_<type>` sont les modèles des objets forgés (un par type
-de la forge, `boutique: false`), à ne pas donner tels quels. Les **outils** (type `outil`, emplacement `outil`, champ
+de la forge, `boutique: false`, une icône par matière pour l'armure : `docs/design/metiers/produire.py`), à ne pas donner
+tels quels. Chaque type de `Forge.TYPES` appartient à un métier (`artisan`, forgeron par défaut : `Forge.job_of`) : armes,
+outils et armure en métal (`*_metal`) au forgeron, armure en tissu et en cuir au costumier, anneaux et amulettes au joaillier. Les **outils** (type `outil`, emplacement `outil`, champ
 `metier` : le métier qu'ils servent ; `docs/design/forge/outils.py`) portent des statistiques de métier (`profusion`,
 `flair`, `dexterite`, `minutie`, `epargne`, `distillation`, `sagacite`) : à la forge, chaque ressource y donne la
 statistique de métier de sa caractéristique à score égal (`Forge.job_stat`), 60 points de score par palier et par outil.
@@ -924,7 +926,7 @@ Cendre reste gratuit et toujours connu.
 
 ## Métiers (`metiers/`)
 
-Un métier d'**artisanat** (`"type": "artisanat"`) n'a que `id`, `nom` et `description` : forgeron, et éleveur
+Un métier d'**artisanat** (`"type": "artisanat"`) n'a que `id`, `nom` et `description` : forgeron, costumier et joaillier (métiers de l'enclume, `Forge.JOBS`), et éleveur
 (24/11/2026), dont les compétences propres (Apprivoisement, Dressage) sont dans `Profession.SKILLS["eleveur"]`
 (`Profession.skill_set` : celles du métier s'il en a, sinon celles de son type).
 
@@ -957,7 +959,7 @@ case voisine. Une fois récoltée, elle repousse au bout d'un temps tiré dans `
   étain chantant, argent lunaire, obsidienne sanglante) ; tout futur métier de récolte en aura aussi.
 
 Un métier d'**artisanat** n'a plus de recettes (`{"id": "forgeron", "nom": "Forgeron", "type":
-"artisanat"}`) : le forgeron forge à l'enclume (voir « Forge »).
+"artisanat"}`) : forgeron, costumier et joaillier fabriquent à l'enclume (voir « Forge »).
 
 Plus de niveaux de métier (lot 4, GDD § 10.2) : réputation, points de maîtrise et compétences
 (`Profession.SKILLS`) par métier ; gain = base × 2 × facteur de difficulté du palier contre la
@@ -1012,7 +1014,7 @@ Objectifs (champ `texte` optionnel pour remplacer le texte affiché) :
 | `vaincre` | `monstre`, `nombre` | chaque monstre vaincu (combat gagné) ; l'élite compte pour sa famille |
 | `vaincre_groupe` | `monstre` (un boss) | la victoire contre son groupe |
 | `recolter` | `objet`, `nombre` | les récoltes faites pendant l'étape |
-| `fabriquer` | `objet` ou `metier`, `nombre` | les fabrications faites pendant l'étape |
+| `fabriquer` | `objet` ou `metier` (facultatifs : sans eux, tout objet fabriqué à l'enclume), `nombre` | les fabrications faites pendant l'étape |
 | `equiper` | `objet` ou `emplacement` | l'objet porté (tout de suite s'il l'est déjà) |
 | `aller` | `carte` | être sur cette carte |
 

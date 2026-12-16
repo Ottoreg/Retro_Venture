@@ -142,8 +142,6 @@ static func _validate_objective(objective: Variant) -> PackedStringArray:
 	for key: String in needs[type]:
 		if typeof(objective.get(key)) != TYPE_STRING or str(objective[key]).is_empty():
 			errors.append("objectif « %s » : « %s » attendu" % [type, key])
-	if type == OBJ_CRAFT and not (objective.has("objet") or objective.has("metier")):
-		errors.append("objectif « fabriquer » : « objet » ou « metier » attendu")
 	if type == OBJ_EQUIP and not (objective.has("objet") or objective.has("emplacement")):
 		errors.append("objectif « equiper » : « objet » ou « emplacement » attendu")
 	if type == OBJ_EQUIP and objective.has("emplacement") and objective["emplacement"] not in Inventory.SLOTS:

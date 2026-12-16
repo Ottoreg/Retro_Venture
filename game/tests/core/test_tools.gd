@@ -51,16 +51,16 @@ func test_effets_de_l_outil() -> void:
 func test_epargne_et_minutie_a_la_forge() -> void:
 	var anvil := GameMap.plan_cell(6, 6)
 	var voies := [{"id": "test", "nom": "Test", "caracteristiques": {"pv": 50, "pa": 6, "pm": 3, "initiative": 100}, "sorts": ["frappe"]}]
-	var data := GameData.from_dicts(Fixtures.spells(), [], voies, [], Fixtures.items() + Fixtures.forge_items(), [{"id": "forgeron", "nom": "Forgeron", "type": "artisanat"}])
+	var data := GameData.from_dicts(Fixtures.spells(), [], voies, [], Fixtures.items() + Fixtures.forge_items(), Fixtures.anvil_jobs())
 	var world := World.new(Fixtures.map({anvil: "&"}), data, Callable(), Fixtures.character())
 	var path := world.map.approach_path(world.position_of(World.PLAYER_ID), anvil)
 	world.execute({"type": Protocol.CMD_MOVE, "entite": World.PLAYER_ID, "cible": path[-1]})
 	var inventory := world.character.inventory
 	_tool(world.character, "forge_marteau_de_forgeron", {"epargne": 100, "minutie": 25})
-	assert_eq(Forge.preview("anneau", {"minerai": 1, "croc": 10}, data.items, world.character, false)["bonus"]["force"], [20, 20], "Minutie : plancher à 100 %")
+	assert_eq(Forge.preview("coiffe_metal", {"minerai": 1, "croc": 10}, data.items, world.character, false)["bonus"]["force"], [20, 20], "Minutie : plancher à 100 %")
 	inventory.add(data.items["minerai"], 1)
 	inventory.add(data.items["croc"], 2)
-	var events := world.execute({"type": Protocol.CMD_FORGE, "entite": World.PLAYER_ID, "case": anvil, "type_objet": "anneau",
-		"ressources": {"minerai": 1, "croc": 2}, "mots": ["Anneau"]})
+	var events := world.execute({"type": Protocol.CMD_FORGE, "entite": World.PLAYER_ID, "case": anvil, "type_objet": "coiffe_metal",
+		"ressources": {"minerai": 1, "croc": 2}, "mots": ["Heaume"]})
 	assert_eq(events[0]["epargne"], {"minerai": 1, "croc": 2}, "Épargne 100 % : rien n'est consommé")
 	assert_eq([inventory.quantity_of("minerai"), inventory.quantity_of("croc")], [1, 2])

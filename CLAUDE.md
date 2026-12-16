@@ -173,6 +173,11 @@ personnages liés tant qu'elle n'a pas réussi, sauvegardes une à une) ; protoc
 ventes et journal des transactions plus tard. La CI publie aussi, à chaque push sur `main`, le client natif
 (release « client-natif » ; le menu principal signale une nouvelle version, `Session.BUILD_COMMIT`) et l'image du serveur de staging (`ghcr.io/ottoreg/retro-venture-serveur:staging`).
 
+**Métiers de l'enclume** (16/12/2026, demande de l'auteur, GDD § 10.3) : forgeron (armes, outils, armure en métal :
+types `*_metal`), costumier (coiffe, cape, ceinture, bottes en tissu ou en cuir) et joaillier (anneau, amulette) ;
+`Forge.JOBS`, `Forge.job_of` (champ `artisan` des types), réputation, lecture des ressources (`Forge.reveals` avec métier)
+et Précision par métier ; une icône par matière ; objectif `fabriquer` sans `metier` = tout objet de l'enclume (tutoriels) ;
+données et icônes par `docs/design/metiers/produire.py`. Infusion et clé de donjon restent au forgeron.
 **Forge personnalisée (02/11/2026, GDD § 10.4)** : équipement prédéfini réduit aux panoplies (91 objets
 et les recettes du forgeron supprimés) ; enclume `&` dans les maisons, `Forge` (`core/items/forge.gd`),
 `ForgeWindow`, commande `forger` (protocole v10), objets forgés = modèle `forge_<type>` + champ `forge`

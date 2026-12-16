@@ -8,12 +8,12 @@
   "description": "Plan de forge : Casque cabossé. A appartenu à un garde de Hautepierre. Les bosses aussi.",
   "recette": {
     "nom": "Casque cabossé",
-    "type": "coiffe",
+    "type": "coiffe_metal",
     "ressources": {
       "poil_scintillant": 1,
       "fiche_de_paie_gobeline": 3,
       "aile_de_vampipistrelle": 2,
-      "lin": 1
+      "minerai_de_fer": 1
     }
   }
 }

@@ -37,7 +37,7 @@ a été ajouté depuis, avant de retravailler le fond des mécaniques, des class
 - **Sauvegarde solo** automatique, exportable et importable en image PNG chiffrée (menu principal).
 - **Mode héros (solo)** : jusqu'à 4 personnages joués ensemble, un seul visible, toute l'équipe en combat.
 - **Équipement et métiers** : forge personnalisée à l'enclume (l'équipement prédéfini se limite aux
-  panoplies), récolte avec temps selon le palier, agriculteur, herboriste et pêcheur.
+  panoplies) par trois métiers : forgeron (armes, outils, armure en métal), costumier (tissu, cuir), joaillier (bijoux) ; récolte avec temps selon le palier, agriculteur, herboriste et pêcheur.
 - **Quêtes** : tutoriels, actes I et II, quêtes secondaires, journal et suivi avec repères sur la carte.
 - **Multijoueur (prototype)** : serveur Godot qui fait autorité, comptes Supabase, groupes et combats de
   groupe, spectateurs, chat par canaux, amis et ignorés, signalement, échange entre joueurs (jalons M0 à M4).

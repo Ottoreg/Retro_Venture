@@ -848,10 +848,11 @@ classes (option écartée et compromis gardés en piste, GDD § 5.2).
   montures ; instances de métier ; ordre de production proposé. Questions ouvertes au § 10.3
 - [ ] Agriculteur et Boulanger (céréales, farines, pains : regain de vie et bonus pour N combats) : récolte de l'agriculteur faite (02/11/2026) ; reste le Boulanger
 - [ ] Herboriste et Maître des potions (plantes, élixirs, potions de rappel et d'oubli) : récolte de l'herboriste faite (02/11/2026) ; reste le Maître des potions
-- [ ] Pièces d'armure du Forgeron (heaumes, plastrons, ceinturons, solerets, dans les emplacements
-  existants, GDD § 10.3)
+- [x] Pièces d'armure du Forgeron (heaumes, plastrons, ceintures de mailles, solerets, dans les emplacements
+  existants, GDD § 10.3) : faites le 16/12/2026 (types `*_metal`, minerai obligatoire ; bouclier plus tard)
 - [ ] Costumier (coiffes, capes, ceintures, bottes en tissu et cuir) et Joaillier (anneaux, amulettes, gemmes) :
-  reprennent les recettes correspondantes du Forgeron
+  faits le 16/12/2026 à l'enclume (`Forge.job_of`, réputation par métier, une icône par matière, `docs/design/metiers/produire.py`) ;
+  restent les gemmes, perles et sertissage du Joaillier, les licols, selles et apparences du Costumier
 - [ ] Pêcheur (coins de pêche, alevins, perles) : coins de pêche faits (02/11/2026) ; restent alevins et perles
 - [ ] Outils de récolte (Forgeron) et produits intermédiaires (lingots, farines, toiles, gemmes taillées) : outils faits (11/11/2026) ; restent les produits intermédiaires
 - [x] Instances de métier (GDD § 10.3, conçu et validé le 03/11/2026, codé le 11/11/2026 sur `dev`) : débloquées à

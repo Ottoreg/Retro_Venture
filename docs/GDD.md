@@ -2698,11 +2698,13 @@ fait par la **matière** : le métal au Forgeron, le tissu et le cuir au Costumi
   du chapeau, plastron à la place de la cape, § 9.2).
 
 - En plus : **outils de récolte** (tous les métiers) et **lingots**.
-- **Bascule depuis le prototype** : le Forgeron fait aujourd'hui aussi anneaux, amulettes,
-  ceintures et bottes (23 recettes). Quand le Joaillier et le Costumier arrivent, les bijoux passent
-  au Joaillier et les pièces de cuir ou de corde au Costumier (objets et ingrédients inchangés) ; le
-  Forgeron garde ses armes et les pièces de métal (ceinturon riveté…) ; l'XP déjà gagnée reste au
-  Forgeron. Rien ne change pendant l'alpha test 1.
+- **Codé le 16/12/2026** (demande de l'auteur, `Forge.JOBS`, `Forge.job_of`, `tests/core/test_forge.gd`) : à l'enclume,
+  le Forgeron ne fait plus que les armes, les outils et l'armure en métal (types `coiffe_metal`, `cape_metal`,
+  `ceinture_metal`, `bottes_metal`, minerai obligatoire : heaume, plastron, ceinture de mailles, solerets) ; le Costumier
+  et le Joaillier ont leur réputation, leurs paliers de lecture des ressources et leurs points de maîtrise (Précision).
+  Une icône d'objet par matière (métal, cuir, tissu) pour chaque pièce d'armure ; liste des types de l'enclume rangée par
+  métier. Plans du Heaume d'argent et du Casque cabossé passés en métal (un minerai à la place du lin). Les pièces
+  forgées avant gardent leur réputation au Forgeron. Pas encore de bouclier ni de lingots.
 - **Chef-d'œuvre** : armes, pièces d'armure de métal et boucliers (question ouverte de § 10.4 sur les armes, qui sont des
   sorts : piste, les dégâts de base suivent le niveau, le score sert aux lignes de statistiques).
 
@@ -2718,6 +2720,9 @@ bottes** en tissu et en cuir (les versions de métal sont au Forgeron, tableau p
   coudre une apparence (sans statistiques) à poser par-dessus une pièce. Le ton : « haute couture
   héroïque », où les elfes jugent tout le monde.
 - **Chef-d'œuvre** : coiffes, capes, ceintures, bottes (en tissu et en cuir).
+- **Codé le 16/12/2026** à l'enclume de la maison (comme le Forgeron) : coiffe, cape, ceinture et bottes, chacune en
+  tissu ou en cuir (types `coiffe` / `coiffe_cuir`, `cape` / `cape_cuir`, `ceinture_tissu` / `ceinture`, `bottes_tissu` /
+  `bottes`). Licols, selles, apparences et toiles : pas encore.
 
 #### Joaillier (nouveau)
 
@@ -2731,6 +2736,8 @@ crocs et yeux de monstres.
   petite ligne en plus, une fois par bijou.
 - Les **Reliques** (bagues légendaires, § 3.3) ne se fabriquent pas.
 - **Chef-d'œuvre** : anneaux et amulettes.
+- **Codé le 16/12/2026** à l'enclume de la maison : anneaux et amulettes (minerai obligatoire). Gemmes, perles,
+  sertissage et clés de donjon : pas encore (la clé de la grange reste au Forgeron).
 
 #### Boulanger (nouveau)
 
@@ -2903,7 +2910,7 @@ une monture de départ, dans sa zone.
 
 1. **Agriculteur et Boulanger** : les plus simples, ils remplissent la barre d'objets hors combat.
 2. **Herboriste et Maître des potions** : potions de bonus et utilitaires (rappel, oubli).
-3. **Costumier et Joaillier** : reprennent les recettes de bijoux, ceintures et bottes du Forgeron.
+3. **Costumier et Joaillier** : reprennent les recettes de bijoux, ceintures et bottes du Forgeron (fait le 16/12/2026).
 4. **Pêcheur** : coins de pêche, tourtes et huiles.
 5. **Instances de métier** : champ, jardin, bosquet, étang, mine, débloqués par la réputation.
 6. **Éleveur et montures** : apprivoisement, enclos, emplacement monture.

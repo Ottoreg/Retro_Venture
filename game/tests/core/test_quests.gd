@@ -21,8 +21,7 @@ static func _jobs() -> Array:
 			{"marqueur": "F", "nom": "Frêne", "objet": "buche", "niveau": 1, "quantite": [2, 2], "xp": 10,
 				"repousse": [60, 120], "apparence": "arbre"},
 		]},
-		{"id": "forgeron", "nom": "Forgeron", "type": "artisanat"},
-	]
+	] + Fixtures.anvil_jobs()
 
 
 static func _quest_list() -> Array:
@@ -32,7 +31,7 @@ static func _quest_list() -> Array:
 			"etapes": [
 				{"objectifs": [{"type": "equiper", "objet": "bague"}]},
 				{"objectifs": [{"type": "vaincre", "monstre": "mannequin", "nombre": 2}]},
-				{"objectifs": [{"type": "recolter", "objet": "buche", "nombre": 2}, {"type": "fabriquer", "metier": "forgeron"}]},
+				{"objectifs": [{"type": "recolter", "objet": "buche", "nombre": 2}, {"type": "fabriquer"}]},
 				{"objectifs": [{"type": "parler", "pnj": "berger"}]},
 			],
 			"dialogues": {"berger": {"proposition": ["Aidez-moi !"], "en_cours": ["Alors ?"], "fin": ["Merci !"]}},

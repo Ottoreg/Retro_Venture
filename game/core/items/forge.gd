@@ -62,30 +62,45 @@ const RARE_FACTOR := 3
 ## Dégâts d'une arme forgée en plus par palier au-dessus du 1er (+160 % au palier 5).
 const WEAPON_BONUS_PER_TIER := 0.4
 const MATERIALS := ["cuir", "tissu", "minerai", "bois"]
-## Type d'objet à l'enclume (modèle `forge_<type>`) → matières obligatoires et noms proposés [nom, genre].
+## Métiers de l'enclume (GDD § 10.3) : le forgeron fait les armes, les outils et l'armure en métal, le costumier l'armure
+## en tissu et en cuir, le joaillier les anneaux et les amulettes (champ `artisan` des types, forgeron par défaut).
+const JOBS := ["forgeron", "costumier", "joaillier"]
+## Type d'objet à l'enclume (modèle `forge_<type>`) → matières obligatoires, noms proposés [nom, genre] et métier
+## (`artisan`) ; `metier` : métier qui se sert de l'outil.
 const TYPES := {
-	"coiffe": {"matieres": ["tissu"], "noms": [["Coiffe", "f"], ["Chapeau", "m"], ["Bonnet", "m"], ["Heaume", "m"]]},
-	"cape": {"matieres": ["tissu"], "noms": [["Cape", "f"], ["Manteau", "m"], ["Pèlerine", "f"]]},
-	"amulette": {"matieres": ["minerai"], "noms": [["Amulette", "f"], ["Médaillon", "m"], ["Pendentif", "m"]]},
-	"anneau": {"matieres": ["minerai"], "noms": [["Anneau", "m"], ["Bague", "f"], ["Chevalière", "f"]]},
-	"ceinture": {"matieres": ["cuir"], "noms": [["Ceinture", "f"], ["Ceinturon", "m"]]},
-	"bottes": {"matieres": ["cuir"], "noms": [["Bottes", "fp"], ["Souliers", "mp"], ["Sandales", "fp"]]},
 	"epee": {"matieres": ["minerai", "bois"], "noms": [["Épée", "f"], ["Lame", "f"], ["Glaive", "m"]]},
 	"arc": {"matieres": ["minerai", "bois"], "noms": [["Arc", "m"], ["Fronde", "f"]]},
 	"baton": {"matieres": ["minerai", "bois"], "noms": [["Bâton", "m"], ["Canne", "f"]]},
 	"dague": {"matieres": ["minerai", "bois"], "noms": [["Dague", "f"], ["Couteau", "m"], ["Surin", "m"]]},
 	"masse": {"matieres": ["minerai", "bois"], "noms": [["Masse", "f"], ["Marteau", "m"], ["Gourdin", "m"]]},
 	"sceptre": {"matieres": ["minerai", "bois"], "noms": [["Sceptre", "m"], ["Baguette", "f"]]},
+	"coiffe_metal": {"matieres": ["minerai"], "noms": [["Heaume", "m"], ["Casque", "m"]]},
+	"cape_metal": {"matieres": ["minerai"], "noms": [["Plastron", "m"], ["Cuirasse", "f"]]},
+	"ceinture_metal": {"matieres": ["minerai"], "noms": [["Ceinture de mailles", "f"], ["Tassettes", "fp"]]},
+	"bottes_metal": {"matieres": ["minerai"], "noms": [["Solerets", "mp"], ["Grèves", "fp"]]},
 	"pioche": {"matieres": ["minerai", "bois"], "noms": [["Pioche", "f"], ["Pic", "m"]], "metier": "mineur"},
 	"hache": {"matieres": ["minerai", "bois"], "noms": [["Hache", "f"], ["Cognée", "f"]], "metier": "bucheron"},
 	"faucille": {"matieres": ["minerai", "bois"], "noms": [["Faucille", "f"], ["Serpette", "f"]], "metier": "agriculteur"},
 	"serpe": {"matieres": ["minerai", "bois"], "noms": [["Serpe", "f"], ["Sécateur", "m"]], "metier": "herboriste"},
 	"canne_a_peche": {"matieres": ["minerai", "bois"], "noms": [["Canne à pêche", "f"], ["Gaule", "f"]], "metier": "pecheur"},
 	"marteau_de_forgeron": {"matieres": ["minerai", "bois"], "noms": [["Marteau de forgeron", "m"], ["Maillet", "m"]], "metier": "forgeron"},
+	"coiffe": {"matieres": ["tissu"], "noms": [["Coiffe", "f"], ["Chapeau", "m"], ["Bonnet", "m"]], "artisan": "costumier"},
+	"coiffe_cuir": {"matieres": ["cuir"], "noms": [["Capuche", "f"], ["Casquette", "f"]], "artisan": "costumier"},
+	"cape": {"matieres": ["tissu"], "noms": [["Cape", "f"], ["Manteau", "m"], ["Pèlerine", "f"]], "artisan": "costumier"},
+	"cape_cuir": {"matieres": ["cuir"], "noms": [["Pelisse", "f"], ["Caban", "m"]], "artisan": "costumier"},
+	"ceinture_tissu": {"matieres": ["tissu"], "noms": [["Écharpe", "f"], ["Cordelière", "f"]], "artisan": "costumier"},
+	"ceinture": {"matieres": ["cuir"], "noms": [["Ceinture", "f"], ["Ceinturon", "m"]], "artisan": "costumier"},
+	"bottes_tissu": {"matieres": ["tissu"], "noms": [["Chaussons", "mp"], ["Pantoufles", "fp"]], "artisan": "costumier"},
+	"bottes": {"matieres": ["cuir"], "noms": [["Bottes", "fp"], ["Souliers", "mp"], ["Sandales", "fp"]], "artisan": "costumier"},
+	"amulette": {"matieres": ["minerai"], "noms": [["Amulette", "f"], ["Médaillon", "m"], ["Pendentif", "m"]], "artisan": "joaillier"},
+	"anneau": {"matieres": ["minerai"], "noms": [["Anneau", "m"], ["Bague", "f"], ["Chevalière", "f"]], "artisan": "joaillier"},
 }
-const TYPE_NAMES := {"coiffe": "Coiffe", "cape": "Cape", "amulette": "Amulette", "anneau": "Anneau", "ceinture": "Ceinture",
-	"bottes": "Bottes", "epee": "Épée", "arc": "Arc", "baton": "Bâton", "dague": "Dague", "masse": "Masse", "sceptre": "Sceptre",
-	"pioche": "Pioche", "hache": "Hache", "faucille": "Faucille", "serpe": "Serpe", "canne_a_peche": "Canne à pêche", "marteau_de_forgeron": "Marteau de forgeron"}
+const TYPE_NAMES := {"epee": "Épée", "arc": "Arc", "baton": "Bâton", "dague": "Dague", "masse": "Masse", "sceptre": "Sceptre",
+	"coiffe_metal": "Coiffe en métal", "cape_metal": "Cape en métal", "ceinture_metal": "Ceinture en métal", "bottes_metal": "Bottes en métal",
+	"pioche": "Pioche", "hache": "Hache", "faucille": "Faucille", "serpe": "Serpe", "canne_a_peche": "Canne à pêche", "marteau_de_forgeron": "Marteau de forgeron",
+	"coiffe": "Coiffe en tissu", "coiffe_cuir": "Coiffe en cuir", "cape": "Cape en tissu", "cape_cuir": "Cape en cuir",
+	"ceinture_tissu": "Ceinture en tissu", "ceinture": "Ceinture en cuir", "bottes_tissu": "Bottes en tissu", "bottes": "Bottes en cuir",
+	"amulette": "Amulette", "anneau": "Anneau"}
 ## Adjectifs proposés par caractéristique : [masculin, féminin] (pluriel : + « s », sauf après s ou x).
 const WORDS := {
 	"force": [["costaud", "costaude"], ["massif", "massive"], ["rancunier", "rancunière"]],
@@ -154,6 +169,11 @@ static func template_id(type: String) -> String:
 	return "forge_" + type
 
 
+## Métier qui fabrique ce type d'objet à l'enclume (forgeron par défaut).
+static func job_of(type: String) -> String:
+	return TYPES.get(type, {}).get("artisan", JOB)
+
+
 ## Caractéristiques d'une ressource : `caracteristique` est un nom, ou une liste pour une ressource de
 ## haut palier qui en donne plusieurs (chacune à sa valeur pleine).
 static func stats_of(item: Dictionary) -> Array:
@@ -161,9 +181,9 @@ static func stats_of(item: Dictionary) -> Array:
 	return stats if typeof(stats) == TYPE_ARRAY else [stats]
 
 
-## Palier de forge de `character` (`MAX_TIER` sans personnage : plan ou outil).
-static func tier(character: Character) -> int:
-	return MAX_TIER if character == null else clampi(Character.tier_index(character.job_reputation(JOB)), 1, MAX_TIER)
+## Palier de forge de `character` dans le métier `job` (`MAX_TIER` sans personnage : plan ou outil).
+static func tier(character: Character, job := JOB) -> int:
+	return MAX_TIER if character == null else clampi(Character.tier_index(character.job_reputation(job)), 1, MAX_TIER)
 
 
 ## Multiplicateur de réputation d'un objet de palier `item_tier` au palier de forge `forge_tier`.
@@ -182,10 +202,11 @@ static func value(stat: String, tier: int, rare := false) -> int:
 	return 1 if stat in FIXED_STATS else maxi(1, roundi(tier * STAT_WEIGHTS[stat])) * (RARE_FACTOR if rare else 1)
 
 
-## Vrai si l'artisan voit la caractéristique des ressources de ce palier : il a déjà forgé, et son palier
-## de forgeron (`tier`, Inconnu compté 1) atteint le palier de la ressource.
-static func reveals(character: Character, tier: int) -> bool:
-	return character.job_reputation(JOB) > 0 and tier <= Forge.tier(character)
+## Vrai si l'artisan voit la caractéristique des ressources de ce palier : il a déjà fabriqué dans le métier `job`
+## (n'importe lequel de `JOBS` si vide), et son palier de ce métier (`tier`, Inconnu compté 1) atteint celui de la ressource.
+static func reveals(character: Character, tier: int, job := "") -> bool:
+	return (JOBS if job.is_empty() else [job]).any(func(id: String) -> bool:
+		return character.job_reputation(id) > 0 and tier <= Forge.tier(character, id))
 
 
 ## Aperçu de l'objet : { erreur (raison du protocole, "" si on peut forger), palier, bonus: { stat:
@@ -208,7 +229,8 @@ static func preview(type: String, resources: Dictionary, items: Dictionary, char
 	var totals := {}
 	var materials: Array = []
 	var places := {}
-	var forge_tier := tier(character)
+	var job := job_of(type)
+	var forge_tier := tier(character, job)
 	var tool: bool = TYPES[type].has("metier")
 	var budget := TOOL_SCORE_PER_TIER * forge_tier  # Outil : points de score au plus, les lignes en trop sont rognées.
 	for item_id: Variant in resources:
@@ -234,7 +256,7 @@ static func preview(type: String, resources: Dictionary, items: Dictionary, char
 				result["perdues"][item_id] = result["perdues"].get(item_id, {}).merged({stat: ceili(float(FIXED_STATS[stat]) / LINE_SCORE_PER_TIER)})
 			else:
 				lines[line] = maxi(1, Infusion.value_of(line, Infusion.score(stat, base))) if tool else base
-		if character != null and hide and item.has("caracteristique") and not reveals(character, tier):
+		if character != null and hide and item.has("caracteristique") and not reveals(character, tier, job):
 			result["cachees"] += quantity
 			continue
 		for line: String in lines:
@@ -250,8 +272,8 @@ static func preview(type: String, resources: Dictionary, items: Dictionary, char
 	result["reputation"] = maxi(REPUTATION_PER_TIER * result["palier"], REPUTATION_PER_RESOURCE_TIER * tiers)
 	var described := resources.keys().filter(func(id: Variant) -> bool: return items[id].has("famille")).size()
 	result["lieux"] = places.keys().filter(func(key: String) -> bool: return 2 * places[key] >= described)
-	var low := ROLL_LOW + ((Profession.skill_value(Profession.TYPE_CRAFT, "precision", character.job_rank(JOB, "precision"))
-		+ character.tool_stat(JOB, "minutie")) / 100.0 if character != null else 0.0)
+	var low := ROLL_LOW + ((Profession.skill_value(Profession.TYPE_CRAFT, "precision", character.job_rank(job, "precision"))
+		+ character.tool_stat(job, "minutie")) / 100.0 if character != null else 0.0)
 	for stat: String in totals:  # `boosts` : % de score en plus par ligne (`GameData.forge_boosts`).
 		var total: int = mini(line_cap(stat, forge_tier), roundi(totals[stat] * (100 + int(boosts.get(stat, 0))) / 100.0))
 		if tool:

@@ -10,7 +10,7 @@ objets et des monstres dans [CATALOGUE.md](CATALOGUE.md), les classes dans [CLAS
 Tous les métiers sont ouverts dès le début, sans niveau : on gagne de la **réputation de métier** à
 chaque récolte ou objet forgé, selon la difficulté (palier de ce qu'on fait contre niveau
 équivalent de sa réputation), et des **points de maîtrise** à placer dans des compétences qui
-améliorent la qualité, sans jamais faire échouer. Métiers codés : Agriculteur (recolte), Bûcheron (recolte), Éleveur (artisanat), Forgeron (artisanat), Herboriste (recolte), Mineur (recolte), Pêcheur (recolte).
+améliorent la qualité, sans jamais faire échouer. Métiers codés : Agriculteur (recolte), Bûcheron (recolte), Costumier (artisanat), Éleveur (artisanat), Forgeron (artisanat), Herboriste (recolte), Joaillier (artisanat), Mineur (recolte), Pêcheur (recolte).
 
 ## Réputation et maîtrise
 
@@ -222,26 +222,34 @@ la caractéristique pour un point de score (le tableau donne la valeur d'une res
 
 ### Types d'objets
 
-| Type | Matières obligatoires | Noms proposés | Attaque (dégâts selon le palier : × (1 + (P − 1) / 20) ; élément de la carac. élémentaire la plus forte, Sacré / Impie si leurs deux caracs sont à 10 % près) |
-|---|---|---|---|
-| coiffe | tissu | Coiffe, Chapeau, Bonnet, Heaume | — |
-| cape | tissu | Cape, Manteau, Pèlerine | — |
-| amulette | minerai | Amulette, Médaillon, Pendentif | — |
-| anneau | minerai | Anneau, Bague, Chevalière | — |
-| ceinture | cuir | Ceinture, Ceinturon | — |
-| bottes | cuir | Bottes, Souliers, Sandales | — |
-| epee | minerai, bois | Épée, Lame, Glaive | 4 PA, portée 1, 1/tour ; P1 : 7–11 Acier / P5 : 8–13 Acier / P10 : 10–16 Acier / P20 : 14–21 Acier / P30 : 17–27 Acier |
-| arc | minerai, bois | Arc, Fronde | 4 PA, portée 2–5, 1/tour ; P1 : 5–8 Tempête / P5 : 6–10 Tempête / P10 : 7–12 Tempête / P20 : 10–16 Tempête / P30 : 12–20 Tempête |
-| baton | minerai, bois | Bâton, Canne | 3 PA, portée 1–2, 1/tour ; P1 : 4–7 Givre / P5 : 5–8 Givre / P10 : 6–10 Givre / P20 : 8–14 Givre / P30 : 10–17 Givre |
-| dague | minerai, bois | Dague, Couteau, Surin | 3 PA, portée 1, 2/tour ; P1 : 5–8 Impie / P5 : 6–10 Impie / P10 : 7–12 Impie / P20 : 10–16 Impie / P30 : 12–20 Impie |
-| masse | minerai, bois | Masse, Marteau, Gourdin | 4 PA, portée 1, 1/tour ; P1 : 7–11 Sacré / P5 : 8–13 Sacré / P10 : 10–16 Sacré / P20 : 14–21 Sacré / P30 : 17–27 Sacré |
-| sceptre | minerai, bois | Sceptre, Baguette | 4 PA, portée 2–5, 1/tour ; P1 : 5–8 Flamme / P5 : 6–10 Flamme / P10 : 7–12 Flamme / P20 : 10–16 Flamme / P30 : 12–20 Flamme |
-| pioche | minerai, bois | Pioche, Pic | — |
-| hache | minerai, bois | Hache, Cognée | — |
-| faucille | minerai, bois | Faucille, Serpette | — |
-| serpe | minerai, bois | Serpe, Sécateur | — |
-| canne_a_peche | minerai, bois | Canne à pêche, Gaule | — |
-| marteau_de_forgeron | minerai, bois | Marteau de forgeron, Maillet | — |
+| Type | Métier | Matières obligatoires | Noms proposés | Attaque (dégâts selon le palier : × (1 + (P − 1) / 20) ; élément de la carac. élémentaire la plus forte, Sacré / Impie si leurs deux caracs sont à 10 % près) |
+|---|---|---|---|---|
+| epee | Forgeron | minerai, bois | Épée, Lame, Glaive | 4 PA, portée 1, 1/tour ; P1 : 7–11 Acier / P5 : 8–13 Acier / P10 : 10–16 Acier / P20 : 14–21 Acier / P30 : 17–27 Acier |
+| arc | Forgeron | minerai, bois | Arc, Fronde | 4 PA, portée 2–5, 1/tour ; P1 : 5–8 Tempête / P5 : 6–10 Tempête / P10 : 7–12 Tempête / P20 : 10–16 Tempête / P30 : 12–20 Tempête |
+| baton | Forgeron | minerai, bois | Bâton, Canne | 3 PA, portée 1–2, 1/tour ; P1 : 4–7 Givre / P5 : 5–8 Givre / P10 : 6–10 Givre / P20 : 8–14 Givre / P30 : 10–17 Givre |
+| dague | Forgeron | minerai, bois | Dague, Couteau, Surin | 3 PA, portée 1, 2/tour ; P1 : 5–8 Impie / P5 : 6–10 Impie / P10 : 7–12 Impie / P20 : 10–16 Impie / P30 : 12–20 Impie |
+| masse | Forgeron | minerai, bois | Masse, Marteau, Gourdin | 4 PA, portée 1, 1/tour ; P1 : 7–11 Sacré / P5 : 8–13 Sacré / P10 : 10–16 Sacré / P20 : 14–21 Sacré / P30 : 17–27 Sacré |
+| sceptre | Forgeron | minerai, bois | Sceptre, Baguette | 4 PA, portée 2–5, 1/tour ; P1 : 5–8 Flamme / P5 : 6–10 Flamme / P10 : 7–12 Flamme / P20 : 10–16 Flamme / P30 : 12–20 Flamme |
+| coiffe_metal | Forgeron | minerai | Heaume, Casque | — |
+| cape_metal | Forgeron | minerai | Plastron, Cuirasse | — |
+| ceinture_metal | Forgeron | minerai | Ceinture de mailles, Tassettes | — |
+| bottes_metal | Forgeron | minerai | Solerets, Grèves | — |
+| pioche | Forgeron | minerai, bois | Pioche, Pic | — |
+| hache | Forgeron | minerai, bois | Hache, Cognée | — |
+| faucille | Forgeron | minerai, bois | Faucille, Serpette | — |
+| serpe | Forgeron | minerai, bois | Serpe, Sécateur | — |
+| canne_a_peche | Forgeron | minerai, bois | Canne à pêche, Gaule | — |
+| marteau_de_forgeron | Forgeron | minerai, bois | Marteau de forgeron, Maillet | — |
+| coiffe | Costumier | tissu | Coiffe, Chapeau, Bonnet | — |
+| coiffe_cuir | Costumier | cuir | Capuche, Casquette | — |
+| cape | Costumier | tissu | Cape, Manteau, Pèlerine | — |
+| cape_cuir | Costumier | cuir | Pelisse, Caban | — |
+| ceinture_tissu | Costumier | tissu | Écharpe, Cordelière | — |
+| ceinture | Costumier | cuir | Ceinture, Ceinturon | — |
+| bottes_tissu | Costumier | tissu | Chaussons, Pantoufles | — |
+| bottes | Costumier | cuir | Bottes, Souliers, Sandales | — |
+| amulette | Joaillier | minerai | Amulette, Médaillon, Pendentif | — |
+| anneau | Joaillier | minerai | Anneau, Bague, Chevalière | — |
 
 ### Ressources
 
@@ -436,7 +444,7 @@ montre tout. Bonus calculés comme `Forge.preview` sans Précision (plage du jet
 | **Clé de la grange** | objet : Clé de la grange | 1 | 3 Paille ensorcelée, 3 Caillou de fronde, 2 Croc de loup | Agilité 5–6, Perception 4–5 | boutique |
 | **Cape en peau de loup** | cape | 1 | 1 Poil scintillant, 2 Dent de rat, 2 Glande acide, 1 Peau de loup, 1 Lin | Force 1, Agilité 2, Vitalité 6–8, Initiative 8–10, Prospection 1 | boutique |
 | **Ceinturon riveté** | ceinture | 1 | 1 Peau de loup, 3 Glande acide, 2 Carapace de grouilleur | Initiative 8–10, Vitalité 9–12, Force 2 | « Le verger de Mère Pomponne » |
-| **Casque cabossé** | coiffe | 1 | 1 Poil scintillant, 3 Fiche de paie gobeline, 2 Aile de vampipistrelle, 1 Lin | Force 2–3, Vitalité 9–12, Prospection 1 | boutique, « Inspection surprise » |
+| **Casque cabossé** | coiffe_metal | 1 | 1 Poil scintillant, 3 Fiche de paie gobeline, 2 Aile de vampipistrelle, 1 Minerai de fer | Force 3–4, Vitalité 9–12 | boutique, « Inspection surprise » |
 | **Couronne de ramure** | coiffe | 1 | 1 Poil scintillant, 3 Queue de rat, 2 Bois de cerf enchanté, 1 Lin | Force 1, Prospection 3–4, Intelligence 2 | « Coupe rase » |
 | **Dague du Mauvais Œil** | dague | 1 | 1 Minerai de fer, 1 Bois de chêne, 2 Écorce vivante, 2 Caillou de fronde | Force 2, Agilité 2, Perception 2 | boutique |
 | **Masse cerclée** | masse | 1 | 1 Minerai de fer, 1 Bois de chêne, 2 Aile de vampipistrelle, 2 Fiche de paie gobeline | Force 3–4, Vitalité 6–8 | boutique |
@@ -453,7 +461,7 @@ montre tout. Bonus calculés comme `Forge.preview` sans Précision (plage du jet
 | **Bottes de grand chemin** | bottes | 2 | 1 Aile de vampipistrelle, 2 Sifflet de contremaître, 2 Carte au trésor douteuse, 1 Bourse vide | Force 1, Agilité 3–4, Vitalité 18–24, Initiative 23–30 | « Le tampon officiel » |
 | **Cape de loup cendreux** | cape | 2 | 1 Soie de la Mère-Toile, 2 Sifflet de contremaître, 2 Carte au trésor douteuse, 1 Bourse vide, 1 Lin | PM 1, Agilité 3–4, Vitalité 18–24, Initiative 23–30, Prospection 1 | « Le convoi de Brokk » |
 | **Ceinture de troll** | ceinture | 3 | 1 Aile de vampipistrelle, 3 Carte au trésor douteuse, 2 Cendre tiède | Force 5–7, Vitalité 27–36 | « Droit de passage » |
-| **Heaume d'argent** | coiffe | 3 | 3 Plume de corbac, 2 Carte au trésor douteuse, 1 Crochet d'araignée, 1 Lin | Force 7–9, Vitalité 18–24, Prospection 2 | « Messages interceptés » |
+| **Heaume d'argent** | coiffe_metal | 3 | 3 Plume de corbac, 2 Carte au trésor douteuse, 1 Crochet d'araignée, 1 Minerai d'argent | Force 7–9, Vitalité 18–24, Prospection 1, Perception 2–3 | « Messages interceptés » |
 | **Ceinture d'écorce calcinée** | ceinture | 3 | 1 Aile de vampipistrelle, 2 Carte au trésor douteuse, 2 Plume de corbac, 1 Dent de troll | Force 5–7, Vitalité 18–24, Intelligence 2–3 | « Les arbres qui brûlent » |
 | **Brassard du délégué** | amulette | 3 | 1 Obsidienne, 2 Message intercepté, 2 Éclat de gargouille, 1 Crochet d'araignée | Force 9–12, Agilité 5–6, Perception 6–8, Prospection 1 | « Le registre des sacrifiés » |
 | **Insigne de la Vieille Garde** | amulette | 3 | 1 Obsidienne, 2 Plume de corbac, 2 Carte au trésor douteuse, 1 Crochet d'araignée | Force 14–18, Vitalité 18–24, Prospection 1 | « La vieille garde » |

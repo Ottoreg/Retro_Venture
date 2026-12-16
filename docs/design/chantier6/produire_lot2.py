@@ -87,7 +87,7 @@ def tutoriel(zone, camp, pnj, monstre, ressource, nombre, forgeron, textes, donn
             [{"type": "equiper", "objet": "bonnet_de_berger", "texte": equiper}],
             [{"type": "vaincre", "monstre": monstre, "nombre": 2}],
             [{"type": "recolter", "objet": ressource, "nombre": nombre}],
-            [{"type": "fabriquer", "metier": "forgeron", "texte": f"Fabriquer un objet chez {forgeron}"}],
+            [{"type": "fabriquer", "texte": f"Fabriquer un objet chez {forgeron}"}],
             [{"type": "parler", "pnj": pnj}],
         ],
         {pnj: textes["dialogues"]},

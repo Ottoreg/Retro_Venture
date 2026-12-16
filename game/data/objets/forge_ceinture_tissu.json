@@ -1,0 +1,9 @@
+{
+  "id": "forge_ceinture_tissu",
+  "nom": "Écharpe",
+  "type": "ceinture",
+  "rarete": "commun",
+  "niveau": 1,
+  "boutique": false,
+  "description": "Objet fabriqué à l'enclume."
+}

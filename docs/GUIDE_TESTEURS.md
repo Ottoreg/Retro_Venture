@@ -440,9 +440,12 @@ le **lit** de votre maison les rend tous d'un coup.
   six de 7 pièces arme comprise aux paliers 3 et 4, avec des PA, des PM et de la portée, deux de
   3 pièces à mélanger : plus on porte de pièces, plus le bonus grandit). **Tout le reste se forge.**
 - **Forge** : une **enclume** dans votre maison (les forgerons vous le disent, et vous l'expliquent
-  si vous acceptez). Choisissez le type d'objet, cliquez ou glissez les ressources du sac
+  si vous acceptez). Trois métiers s'y partagent les types d'objet, rangés par métier dans la liste :
+  **Forgeron** (armes, outils et armure en métal : heaume, plastron, ceinture de mailles, solerets),
+  **Costumier** (coiffes, capes, ceintures et bottes en tissu ou en cuir) et **Joaillier** (anneaux et
+  amulettes) ; chacun a sa réputation (fenêtre J). Choisissez le type d'objet, cliquez ou glissez les ressources du sac
   (à gauche) vers les 8 cases de la recette (8 ressources différentes au plus) : la matière obligatoire
-  (tissu pour coiffes et capes : lin ou chanvre, cuir pour ceintures et bottes, minerai pour anneaux et amulettes,
+  (tissu : lin ou chanvre, cuir, ou minerai selon la pièce d'armure, minerai pour anneaux et amulettes,
   minerai et bois pour les armes ; une arme frappe dans l'élément de sa caractéristique élémentaire la
   plus forte, Perception pour le Givre par exemple ; Force et Intelligence proches : Sacré, Agilité et
   Perception proches : Impie ; minerais et bois donnent un élément, prenez celui de l'objet voulu ;

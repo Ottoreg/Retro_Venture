@@ -1,0 +1,9 @@
+{
+  "id": "forge_coiffe_cuir",
+  "nom": "Capuche",
+  "type": "coiffe",
+  "rarete": "commun",
+  "niveau": 1,
+  "boutique": false,
+  "description": "Objet fabriqué à l'enclume."
+}

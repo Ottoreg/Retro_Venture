@@ -73,7 +73,7 @@ static func forge_lines(template: Dictionary, data: GameData, character: Charact
 	if template.has("caracteristique") and character != null:
 		var tier := int(template.get("niveau", 1))
 		lines.append("Forge : %s" % (", ".join(Forge.stats_of(template).map(func(s: String) -> String:
-			return "+%d %s" % [Forge.value(s, tier, template.get("rarete") == "rare"), Item.stat_name(s)])) if Forge.reveals(character, tier) else "caractéristique inconnue (réputation de forgeron trop basse pour le palier %d)" % tier))
+			return "+%d %s" % [Forge.value(s, tier, template.get("rarete") == "rare"), Item.stat_name(s)])) if Forge.reveals(character, tier) else "caractéristique inconnue (réputation d'artisan trop basse pour le palier %d)" % tier))
 	if template.has("matiere"):
 		lines.append("Matière : %s" % template["matiere"])
 	var plan: Dictionary = template.get("recette", template.get("patron", {}))
@@ -144,9 +144,10 @@ func refresh() -> void:
 		return
 	var world := map_view.world
 	var character := world.character
-	var reputation_value := character.job_reputation(Forge.JOB)
-	_job_label.text = "Forgeron %s (réputation %d)" % [Character.tier_name(Character.tier_index(reputation_value)), reputation_value]
-	_types.select(Forge.TYPES.keys().find(_type))
+	var job := Forge.job_of(_type)
+	var reputation_value := character.job_reputation(job)
+	_job_label.text = "%s %s (réputation %d)" % [world.data.jobs[job]["nom"], Character.tier_name(Character.tier_index(reputation_value)), reputation_value]
+	_types.select(_types.get_item_index(Forge.TYPES.keys().find(_type)))
 	_bag.clear()
 	for entry: Dictionary in character.inventory_sheet(world.data)["objets"]:
 		var template := Item.entry_template(character.inventory.entries.get(entry["uid"], entry), world.data.items)
@@ -311,12 +312,12 @@ func _warn_lost(lost: Dictionary, hidden: bool) -> void:
 	for slot: Button in _slots:
 		slot.modulate = Color(1.0, 0.45, 0.4) if lost.has(slot.get_meta("objet", "")) else Color.WHITE
 	for item_id: String in lost:
-		var known: bool = not hidden or Forge.reveals(map_view.world.character, int(items[item_id].get("niveau", 1)))
+		var known: bool = not hidden or Forge.reveals(map_view.world.character, int(items[item_id].get("niveau", 1)), Forge.job_of(_type))
 		for stat: String in lost[item_id]:
 			var what: String = Item.stat_name(stat) if known else "sa caractéristique"
 			lines.append("ATTENTION, perdu si vous forgez : %s ×%d ne donnera rien, %s %s." % [items[item_id]["nom"], _chosen.get(item_id, 0), what,
 				"ne sert pas à cet outil" if lost[item_id][stat] == 0 else "demande le palier de forge %d (vous êtes au palier %d)" % [
-				lost[item_id][stat], Forge.tier(map_view.world.character)]])
+				lost[item_id][stat], Forge.tier(map_view.world.character, Forge.job_of(_type))]])
 	_warning.text = "\n".join(lines)
 	_warning.visible = not lines.is_empty()
 
@@ -524,10 +525,12 @@ func _build() -> void:
 	center.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	lower.add_child(center)
 	_types = OptionButton.new()
-	for type: String in Forge.TYPES:
-		_types.add_item(Forge.TYPE_NAMES[type])
+	for type: String in Forge.TYPES:  # Types regroupés par métier, chacun sous son titre.
+		if _types.item_count == 0 or Forge.job_of(type) != Forge.job_of(Forge.TYPES.keys()[_types.get_item_id(_types.item_count - 1)]):
+			_types.add_separator(Forge.job_of(type).capitalize())
+		_types.add_item(Forge.TYPE_NAMES[type], Forge.TYPES.keys().find(type))
 	_types.item_selected.connect(func(index: int) -> void:
-		_type = Forge.TYPES.keys()[index]
+		_type = Forge.TYPES.keys()[_types.get_item_id(index)]
 		_plan = ""
 		_named = false
 		refresh())

@@ -101,11 +101,11 @@ func _process(_delta: float) -> bool:
 			window._selected = world.character.inventory.equipped["amulette"]
 			window.refresh()
 		elif _action == "forge":
-			# Forge à l'enclume : des bottes forgées (jet à droite), d'autres en cours, un plan dans le sac, forgeron qui lit les paliers 1 à 5.
+			# Forge à l'enclume : des bottes forgées (jet à droite), d'autres en cours, un plan dans le sac, costumier qui lit les paliers 1 à 5.
 			var world := view.server
 			for item_id: String in ["peau_de_loup", "croc_de_loup", "dent_de_rat", "corne_du_balourd", "plan_casque_cabosse", "fil_de_brume", "feuille_de_papier"]:
 				world.character.inventory.add(world.data.items[item_id], 3)
-			world.character.add_job_reputation("forgeron", 400)
+			world.character.add_job_reputation("costumier", 400)
 			view.refresh_state()
 			var forge: ForgeWindow = _scene.get_node("ForgeWindow")
 			forge.open({"case": Vector2i.ZERO})

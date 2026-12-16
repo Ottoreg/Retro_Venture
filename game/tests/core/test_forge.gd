@@ -13,7 +13,7 @@ func before_each() -> void:
 	var key := [{"id": "cle", "nom": "Clé", "type": "ressource", "rarete": "commun", "niveau": 2},
 		{"id": "plan_cle", "nom": "Plan : Clé", "type": "recette", "rarete": "commun", "recette": {"nom": "Clé", "objet": "cle", "ressources": {"croc": 2}}}]
 	var data := GameData.from_dicts(Fixtures.spells(), [], voies, [], Fixtures.items() + Fixtures.forge_items() + key,
-		[{"id": "forgeron", "nom": "Forgeron", "type": "artisanat"}])
+		Fixtures.anvil_jobs())
 	_world = World.new(Fixtures.map({_anvil: "&"}), data, Callable(), Fixtures.character())
 	var path := _world.map.approach_path(_world.position_of(World.PLAYER_ID), _anvil)
 	if not path.is_empty():
@@ -51,11 +51,12 @@ func test_caracteristiques_cachees_sans_reputation_d_artisan() -> void:
 	var hidden := Forge.preview("anneau", {"minerai": 1, "croc": 2}, _world.data.items, character)
 	assert_eq(hidden["cachees"], 2)
 	assert_eq(hidden["bonus"], {})
-	character.add_job_reputation("forgeron", 5000)
-	assert_true(Forge.reveals(character, 2), "forgeron Compagnon : palier 2 révélé")
+	character.add_job_reputation("joaillier", 5000)
+	assert_true(Forge.reveals(character, 2, "joaillier"), "joaillier Compagnon : palier 2 révélé")
 	assert_false(Forge.reveals(character, 3))
+	assert_false(Forge.reveals(character, 1, "forgeron"), "chaque métier de l'enclume lit selon sa propre réputation")
 	assert_eq(Forge.preview("anneau", {"minerai": 1, "croc": 2}, _world.data.items, character)["bonus"], {"force": [3, 4]})
-	character.jobs["forgeron"]["competences"]["precision"] = 5
+	character.jobs["joaillier"]["competences"]["precision"] = 5
 	assert_eq(Forge.preview("anneau", {"minerai": 1, "croc": 2}, _world.data.items, character)["bonus"], {"force": [4, 4]},
 		"Précision au rang 5 : jets au maximum")
 
@@ -116,7 +117,7 @@ func test_forger_a_l_enclume() -> void:
 	var events := _forge({"type_objet": "bottes", "ressources": {"peau": 1, "croc": 2}, "mots": ["Souliers", "costauds"]})
 	assert_eq(events[0]["type"], Protocol.EVT_CRAFTED)
 	assert_eq(events[0]["nom"], "Souliers costauds")
-	assert_eq(events[0]["metier"], "forgeron")
+	assert_eq(events[0]["metier"], "costumier", "les bottes en cuir sont l'affaire du costumier")
 	assert_eq(inventory.quantity_of("croc"), 0, "ressources consommées")
 	var entry: Dictionary = inventory.entries.values().filter(func(e: Dictionary) -> bool: return e["objet"] == "forge_bottes")[0]
 	assert_eq(entry["forge"]["artisan"], "Testeur")
@@ -243,6 +244,31 @@ func test_plafonds_selon_le_palier_de_forge() -> void:
 	assert_eq(preview["bonus"]["force"][1], 20, "20 points de score par ligne au palier 1")
 	assert_false(preview["bonus"].has("pa"), "PA perdu avant le palier 5")
 	assert_eq(preview["perdues"], {"corne": {"pa": 5}}, "ressource perdue et palier requis, même cachée")
-	character.add_job_reputation("forgeron", 100000)
-	assert_eq(Forge.tier(character), 5, "Légende : palier 5")
+	character.add_job_reputation("costumier", 100000)
+	assert_eq(Forge.tier(character, "costumier"), 5, "Légende : palier 5")
 	assert_eq(Forge.preview("bottes", {"peau": 1, "croc": 60, "corne": 2}, items, character, false)["bonus"]["pa"], [1, 1])
+
+
+## Métiers de l'enclume (GDD § 10.3) : armes, outils et armure en métal au forgeron, armure en tissu et en cuir au costumier,
+## bijoux au joaillier ; chaque objet rapporte la réputation de son métier.
+func test_metiers_de_l_enclume() -> void:
+	assert_eq([Forge.job_of("epee"), Forge.job_of("coiffe_metal"), Forge.job_of("pioche"), Forge.job_of("coiffe"), Forge.job_of("bottes_tissu"),
+		Forge.job_of("cape_cuir"), Forge.job_of("anneau"), Forge.job_of("amulette")],
+		["forgeron", "forgeron", "forgeron", "costumier", "costumier", "costumier", "joaillier", "joaillier"])
+	for type: String in Forge.TYPES:
+		var materials: Array = Forge.TYPES[type]["matieres"]
+		if Forge.job_of(type) == "costumier":
+			assert_true(materials == ["tissu"] or materials == ["cuir"], "%s : tissu ou cuir" % type)
+		elif type.get_slice("_", 0) in ["coiffe", "cape", "ceinture", "bottes", "amulette", "anneau"]:
+			assert_eq(materials, ["minerai"], "%s : métal" % type)
+	assert_eq(Forge.preview("coiffe_metal", {"peau": 1}, _world.data.items)["manquantes"], ["minerai"], "le heaume demande du minerai")
+	_give("minerai")
+	_give("croc", 2)
+	var events := _forge({"type_objet": "coiffe_metal", "ressources": {"minerai": 1, "croc": 2}, "mots": ["Heaume", "costaud"]})
+	assert_eq(events[0]["metier"], "forgeron")
+	assert_eq(Fixtures.of_type(events, Protocol.EVT_JOB)[0]["metier"], "forgeron")
+	_give("minerai")
+	_give("croc", 2)
+	events = _forge({"type_objet": "anneau", "ressources": {"minerai": 1, "croc": 2}, "mots": ["Bague"]})
+	assert_eq(events[0]["metier"], "joaillier")
+	assert_true(_world.character.job_reputation("joaillier") > 0, "réputation de joaillier")

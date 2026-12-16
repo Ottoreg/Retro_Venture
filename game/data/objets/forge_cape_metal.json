@@ -1,0 +1,9 @@
+{
+  "id": "forge_cape_metal",
+  "nom": "Plastron",
+  "type": "cape",
+  "rarete": "commun",
+  "niveau": 1,
+  "boutique": false,
+  "description": "Objet fabriqué à l'enclume."
+}

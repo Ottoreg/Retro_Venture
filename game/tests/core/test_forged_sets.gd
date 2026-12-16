@@ -63,7 +63,7 @@ func test_forge_enregistre_les_mots_cles() -> void:
 	var data := _data()
 	var anvil := GameMap.plan_cell(6, 6)
 	var voies := [{"id": "test", "nom": "Test", "caracteristiques": {"pv": 50, "pa": 6, "pm": 3, "initiative": 100}, "sorts": ["frappe"]}]
-	data = GameData.from_dicts(Fixtures.spells(), data.monsters.values(), voies, [], data.items.values(), [{"id": "forgeron", "nom": "Forgeron", "type": "artisanat"}])
+	data = GameData.from_dicts(Fixtures.spells(), data.monsters.values(), voies, [], data.items.values(), Fixtures.anvil_jobs())
 	var world := World.new(Fixtures.map({anvil: "&"}), data, Callable(), Fixtures.character())
 	var path := world.map.approach_path(world.position_of(World.PLAYER_ID), anvil)
 	world.execute({"type": Protocol.CMD_MOVE, "entite": World.PLAYER_ID, "cible": path[-1]})
