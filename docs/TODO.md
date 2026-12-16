@@ -183,15 +183,15 @@ Tout le contenu et les systèmes MVP de l'alpha 1 sont faits (chantiers 1, 3, 4 
 - [x] **(MVP)** Effet « bouclier » (absorbe des dégâts jusqu'au prochain tour) pour le Rempart de foi
 - [x] Soins et boucliers ont un élément et grandissent avec sa caractéristique (plus avec
   l'Intelligence seule) ; même règle pour tous les effets chiffrés à venir (poisons, pièges…)
-- [ ] **(MVP)** *(alpha 2)* Compléter jusqu'à environ 10 à 12 sorts par classe, débloqués par niveau (1 à 30)
+- [x] **(MVP)** *(alpha 2)* Compléter jusqu'à environ 10 à 12 sorts par classe, débloqués par niveau (1 à 30) : remplacé par 20 sorts par classe, tous disponibles dès le début (12/11 et 23/11/2026)
 - [x] **(MVP)** Caractéristiques, points à répartir (fiche, touche C), statistiques dérivées (PV, initiative, dégâts, soins, XP)
 - [x] **(MVP)** XP, montée de niveau (courbe 60·n + 20·n²)
-- [ ] Points de sort (avec le système des Voies)
+- [x] Points de sort (avec le système des Voies) : points de maîtrise par classe (refonte, GDD § 4.5)
 - [x] Vitesse d'XP de l'alpha 1 : XP de combat ×3,5 (`Character.XP_RATE`), tout le contenu en 4 à 5 h ;
   à remettre à 1.0 pour l'alpha 2
 - [ ] ~~*(alpha 2)* Rendement décroissant des caractéristiques~~ (remplacé par les plafonds, GDD § 4.5)
-- [ ] **(MVP)** *(alpha 2)* Modèle de sort avec `voie` et `rang` (préparation du système des Voies) :
-  sorti de l'alpha 1, qui teste les mécaniques et pas la progression
+- [x] **(MVP)** *(alpha 2)* Modèle de sort avec `voie` et `rang` (préparation du système des Voies) :
+  sorti de l'alpha 1, qui teste les mécaniques et pas la progression ; fait avec les Voies et les rangs de maîtrise (`Spell.mastered`, champ `maitrise`)
 - [ ] ~~Restat (objet ou PNJ)~~ (plus de remise à zéro avec la refonte, GDD § 4.5)
 - [x] **Mode héros en solo** (GDD § 4.6, 04/11/2026) : jusqu'à 4 héros, un contrôlé, les autres
   invisibles sur sa case ; combat de toute l'équipe joué tour à tour ; quête « Pour l'équipe » ;
@@ -281,7 +281,7 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
 - [x] **(MVP)** Glyphes (effets au début du tour de qui est dessus) et pièges invisibles pour
   l'adversaire (déclenchés en entrant sur la case) ; Cercle de sève de l'Arbre millénaire,
   Chausse-trape du Frondeur vétéran
-- [ ] États spéciaux (*Enraciné*, *Invisible*, *Porté*…) et invocations
+- [ ] États spéciaux (*Enraciné*, *Invisible*, *Porté*…) et invocations : Enraciné, Invisible et invocations (Démoniste) faits ; reste *Porté*
 - [x] **(MVP)** Cases de placement **prédéfinies par carte**, façon Dofus (GDD § 7.1) : calque
   `placement` (`j` joueurs, `m` monstres), obligatoire sur les cartes à groupes ; le combat démarre
   sur ces cases quel que soit l'endroit où le groupe est engagé (l'ancien placement près du groupe
@@ -589,7 +589,7 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
 - [x] Infobulles d'objets (sac, coffre, marchand) comparées à l'objet porté au même emplacement :
   gains en vert, pertes en rouge, plages pour les articles du marchand, dégâts moyens des armes
   (`client/ui/item_tooltip_list.gd`)
-- [ ] Infobulles de sorts (hors combat, grimoire)
+- [x] Infobulles de sorts (hors combat, grimoire) : fiche détaillée de chaque sort dans la fenêtre des sorts (`SpellsWindow.describe`)
 - [x] En combat, au survol d'un combattant : nom, niveau, PV, PA, PM et résistances à la place de la
   barre de sorts
 - [x] En combat, au survol d'un ennemi : ses cases de déplacement en rouge (PM de son prochain tour)
@@ -693,15 +693,15 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
 ## Phase 3 — Solo étendu (objectifs long terme)
 
 ### Races et classes
-- [ ] Race **Nain** (allié) : passif *Têtu comme une mule* et sort *Fureur des profondeurs* faits (26/11/2026), zone de départ et chaîne d'acte I
-- [ ] Race **Orc** (ennemi) : passif *Peau épaisse*, sort *Cri de guerre*, zone de départ et chaîne d'acte I
-- [ ] Race **Arkhé** (neutre, remplace le Semi-homme depuis le 19/11/2026) : *Cœur élémentaire* et *Éruption* faits (variante Flamme) ; 2e et 3e passifs définis le 26/11/2026 (*Brique première*, *Cœur qui s'emballe*, codés le 01/12/2026), variantes Acier, Tempête et Givre, sous-zone et quêtes de race
-- [ ] Race **Géant** (allié) : bonus, passif *Carrure*, sort *Coup de semelle*, assemblage agrandi (≈ 1,25×), zone de départ et chaîne d'acte I
-- [ ] Race **Squelette** (ennemi, mort-vivant) : passif *Déjà mort*, sort *Remonter les os*, assemblage squelette, zone de départ et chaîne d'acte I
+- [x] Race **Nain** (allié) : passif *Têtu comme une mule* et sort *Fureur des profondeurs* faits (26/11/2026), zone de départ et chaîne d'acte I : sous-zone et quêtes de race produites le 24/11/2026 (GDD § 3.5)
+- [x] Race **Orc** (ennemi) : passif *Peau épaisse*, sort *Cri de guerre*, zone de départ et chaîne d'acte I : sous-zone et quêtes de race produites le 24/11/2026 (GDD § 3.5)
+- [x] Race **Arkhé** (neutre, remplace le Semi-homme depuis le 19/11/2026) : *Cœur élémentaire* et *Éruption* faits (variante Flamme) ; 2e et 3e passifs définis le 26/11/2026 (*Brique première*, *Cœur qui s'emballe*, codés le 01/12/2026), variantes Acier, Tempête et Givre, sous-zone et quêtes de race : faits (variantes 20/11/2026, Sources primordiales et quêtes `sources_*` le 24/11/2026)
+- [x] Race **Géant** (allié) : bonus, passif *Carrure*, sort *Coup de semelle*, assemblage agrandi (≈ 1,25×), zone de départ et chaîne d'acte I : sous-zone et quêtes de race produites le 24/11/2026 (GDD § 3.5)
+- [x] Race **Squelette** (ennemi, mort-vivant) : passif *Déjà mort*, sort *Remonter les os*, assemblage squelette, zone de départ et chaîne d'acte I : sous-zone et quêtes de race produites le 24/11/2026 (GDD § 3.5)
 - [ ] Race **Mycélien** (neutre, remplace le Lutin depuis le 23/11/2026) : formes cèpe, girolle et amanite (à la place du choix mâle / femelle) ; **amanite (`mycelien`) et girolle (`mycelien_girolle`) jouables le 25/11/2026** (sprites PixelLab recoloriés par Voie, départ au Bois-Farceur, sans passif ni sort) ; *Sporée* et *Ragot* codés le 26/11/2026, 2e et 3e passifs définis (*Radio-mycélium*, *Repousse*, codés le 01/12/2026) ; reste le cèpe (sprites à déposer), quêtes de race du Bois-Farceur produites le 25/11/2026 (`sz_bois_farceur.py`)
 - [ ] Squelette : variantes selon la race d'avant la mort (petit squelette de taille humaine, grand squelette de taille du Géant) à la place du choix mâle / femelle (23/11/2026)
 - [ ] Différencier les races proches (Nain / Orc) et valider leurs noms de peuple (GDD § 4.2)
-- [ ] Voies de corps à corps : **Paladin** (guerrier sacré) et **Myrmidon** (guerrier tank)
+- [x] Voies de corps à corps : **Paladin** (guerrier sacré) et **Myrmidon** (guerrier tank) : faites le 21/11/2026
 - [x] Voie de corps à corps **Myrmidon** (21/11/2026, GDD § 4.3) : provocation et passif Point de mire, Blindage,
   Gelures, assommer, arbres et rochers démolis, eau gelée, Garde ; valeurs provisoires (l'auteur ajustera après ses tests)
 - [ ] Myrmidon : geler les trous quand des cartes en auront ; animations PixelLab de ses sorts ; IA si un monstre joue la classe
@@ -734,7 +734,7 @@ Lots 0 (conception dans le GDD), 1 (personnage, poussé sur `main` à la demande
 - [ ] Démoniste : revoir le passif Pacte de feu (il ne convient pas complètement à l'auteur) ; planches PixelLab des
   serviteurs (`assets/demoniste/PROMPTS.md`) et animations de ses sorts
 - [ ] Mécaniques de ces Voies : invisibilité, poisons et dégâts sur la durée, provocation (faite, Myrmidon), auras,
-  invocations, sacrifice de PV, résurrection (multi)
+  invocations, sacrifice de PV, résurrection (multi) : tout fait sauf la résurrection
 - [ ] Étendre la progression jusqu'au niveau 100
 
 ### Système des Voies
@@ -744,8 +744,8 @@ classes (option écartée et compromis gardés en piste, GDD § 5.2).
   à 5 rangs à Apprenti, Arcaniste 12 + 8 utilitaires ; 2es Voies Guerrier Impie, Théologue Flamme, Rôdeur Flamme
 - [x] Coder le rythme des points décidé le 15/11/2026 (fait le 03/12/2026) : 30 par palier (150 à Légende), puis 1 par 800 (GDD § 4.5)
 - [x] Guerrier complet (23/11/2026, GDD § 4.3) : 20 sorts, passif Rancune, Voie Impie « Prix du sang » ; valeurs provisoires
-- [ ] Concevoir les classes dans l'ordre : Guerrier (fait), Rôdeur (fait), Théologue, Chronomancien, Arcaniste, Myrmidon,
-  Paladin, Ombre, Démoniste (fiches de travail : `docs/design/classes/`) ; 145 sorts et 9 passifs à concevoir
+- [x] Concevoir les classes dans l'ordre : Guerrier (fait), Rôdeur (fait), Théologue, Chronomancien, Arcaniste, Myrmidon,
+  Paladin, Ombre, Démoniste (fiches de travail : `docs/design/classes/`) ; 145 sorts et 9 passifs à concevoir : les 9 classes conçues et codées le 23/11/2026
 - [ ] Rangs I / II / III des sorts de sa Voie
 - [ ] Barre de sorts limitée et préréglages de barres
 - [ ] Quêtes de Voie (déblocage du rang III)
@@ -847,14 +847,14 @@ classes (option écartée et compromis gardés en piste, GDD § 5.2).
 - [x] Conception des onze métiers (GDD § 10.3) : récolte (mineur, bûcheron, agriculteur, herboriste,
   pêcheur), artisanat (forgeron, costumier, joaillier, boulanger, maître des potions), éleveur de
   montures ; instances de métier ; ordre de production proposé. Questions ouvertes au § 10.3
-- [ ] Agriculteur et Boulanger (céréales, farines, pains : regain de vie et bonus pour N combats)
-- [ ] Herboriste et Maître des potions (plantes, élixirs, potions de rappel et d'oubli)
+- [ ] Agriculteur et Boulanger (céréales, farines, pains : regain de vie et bonus pour N combats) : récolte de l'agriculteur faite (02/11/2026) ; reste le Boulanger
+- [ ] Herboriste et Maître des potions (plantes, élixirs, potions de rappel et d'oubli) : récolte de l'herboriste faite (02/11/2026) ; reste le Maître des potions
 - [ ] Pièces d'armure du Forgeron (heaumes, plastrons, ceinturons, solerets, dans les emplacements
   existants, GDD § 10.3)
 - [ ] Costumier (coiffes, capes, ceintures, bottes en tissu et cuir) et Joaillier (anneaux, amulettes, gemmes) :
   reprennent les recettes correspondantes du Forgeron
-- [ ] Pêcheur (coins de pêche, alevins, perles)
-- [ ] Outils de récolte (Forgeron) et produits intermédiaires (lingots, farines, toiles, gemmes taillées)
+- [ ] Pêcheur (coins de pêche, alevins, perles) : coins de pêche faits (02/11/2026) ; restent alevins et perles
+- [ ] Outils de récolte (Forgeron) et produits intermédiaires (lingots, farines, toiles, gemmes taillées) : outils faits (11/11/2026) ; restent les produits intermédiaires
 - [x] Instances de métier (GDD § 10.3, conçu et validé le 03/11/2026, codé le 11/11/2026 sur `dev`) : débloquées à
   2 500 de réputation, ressources par points de maîtrise, carte du Cadastre, état sauvegardé, temps simulé à l'entrée, interface de disposition,
   emplacements, paliers et bonus d'instance selon la réputation (`Plots`, commandes `disposer` et `debloquer`, protocole v17,
@@ -862,7 +862,7 @@ classes (option écartée et compromis gardés en piste, GDD § 5.2).
 - [ ] Instances de métier : engrais (éleveur), un Cadastre par capitale de camp, instances de guilde des exploitants,
   dessins des commis et des cartes (provisoires)
 - [ ] Éleveur et montures : apprivoisement (licol, sort *Apprivoiser*), enclos, dressage, énergie,
-  robes, reproduction, emplacement monture
+  robes, reproduction, emplacement monture : lots 1 à 6 faits (24/11-01/12/2026), restent robes et reproduction (lot 7)
 - [ ] Objets personnalisés des artisans de haut niveau (GDD § 10.4) : choisir le nom de la
   compétence (Chef-d'œuvre, Pièce de maître, Façonnage libre) ; score par statistique ; limites par
   ligne, par objet, par statistique et nombre de lignes, selon le niveau de l'objet ; coût en
@@ -872,7 +872,7 @@ classes (option écartée et compromis gardés en piste, GDD § 5.2).
   objets liés, forgemagie, niveau de métier requis)
 
 ### Monde
-- [ ] Zones de départ agrandies : une par camp, une sous-zone thématique par race (GDD § 3.5, décision du 19/11/2026) ; sous-zones des trois zones validées (Crasse-Roc 19/11, Brumerive et Sylvebrume 23/11/2026) ; Crasse-Roc d'abord (gobelin, orc, squelette déjà jouables) ; détail écrit (`docs/design/sous_zones/`) ; une sous-zone à la fois, validée avant la suivante : Ossuaire (squelettes), Fosse aux Braillards (orcs) Hauts-Perchés (géants), Barbe-Fendue (nains), Bois-Farceur (mycéliens, sans ses quêtes de race tant que la race n'existe pas) et Sources primordiales (arkhés) produits le 24/11/2026, à valider ; plus rien après : Bois-Farceur, Sources primordiales
+- [x] Zones de départ agrandies : une par camp, une sous-zone thématique par race (GDD § 3.5, décision du 19/11/2026) ; sous-zones des trois zones validées (Crasse-Roc 19/11, Brumerive et Sylvebrume 23/11/2026) ; Crasse-Roc d'abord (gobelin, orc, squelette déjà jouables) ; détail écrit (`docs/design/sous_zones/`) ; une sous-zone à la fois, validée avant la suivante : Ossuaire (squelettes), Fosse aux Braillards (orcs) Hauts-Perchés (géants), Barbe-Fendue (nains), Bois-Farceur (mycéliens, sans ses quêtes de race tant que la race n'existe pas) et Sources primordiales (arkhés) produits le 24/11/2026, à valider ; plus rien après : Bois-Farceur, Sources primordiales ; quêtes de race du Bois-Farceur produites le 25/11/2026
 - [ ] Régions : Sylvebrume, Forges de Durhal, Plaines d'Orvent, Marais Gris, Marches Cendrées / Nocthrône
 - [ ] Cycle jour/nuit (optionnel)
 - [ ] Familiers
@@ -953,7 +953,7 @@ Plan validé par l'auteur le 26/10/2026 : GDD § 16.5, jalons M0 (préparer le n
 - [ ] Passer les actes I et II pour commencer à l'acte III (choix définitif, confirmation qui
   rappelle la perte des récompenses de quêtes : XP, objets, brumes) (GDD § 13.2)
 - [ ] Rejoindre l'instance d'un ami
-- [ ] Instances privées de donjon par joueur ou par groupe, instance de guilde (GDD § 12)
+- [ ] Instances privées de donjon par joueur ou par groupe, instance de guilde (GDD § 12) : par joueur et par groupe faites (donjons, zones de chasse) ; reste l'instance de guilde
 - [ ] Maisons de joueurs instanciées : chaque joueur entre dans sa propre copie de `maison_joueur` (et des maisons de Crasse-Roc et Sylvebrume)
   (cartes marquées `"instance": "joueur"`), avec son coffre
 
